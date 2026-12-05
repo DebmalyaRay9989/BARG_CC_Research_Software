@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bargcc"
+version = "0.1.0"
+description = "BARG-CC: certified reliability gating and selective adoption for multi-view clustering"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "Debmalya Ray", email = "debmalya.ray9989@gmail.com"}]
+keywords = ["multi-view clustering", "reliability", "masked softmax", "certification", "neuro-symbolic"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Intended Audience :: Science/Research", "Topic :: Scientific/Engineering :: Artificial Intelligence"]
+dependencies = ["numpy>=1.24", "scikit-learn>=1.2"]
+
+[project.optional-dependencies]
+torch = ["torch>=2.1"]
+dev = ["pytest>=7", "build>=1"]
+
+[project.scripts]
+bargcc = "bargcc.cli:main"
+
+[project.urls]
+Repository = "https://huggingface.co/spaces/Debmalya/barg-cc-neural-workbench-static/tree/main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

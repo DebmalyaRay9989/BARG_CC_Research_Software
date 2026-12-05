@@ -1,0 +1,18 @@
+{
+  "samples": 1797,
+  "train_rows": 1437,
+  "heldout_rows": 360,
+  "seed": 42,
+  "kappa": 0.7,
+  "rho": 0.1,
+  "certified_floor": true,
+  "min_active_weight": 0.16032282658700867,
+  "score_error": 0.1,
+  "certified_rows": 229,
+  "sampled_checks": 36000,
+  "drift_bound_violations": 0,
+  "certified_label_changes": 0,
+  "max_observed_drift_to_bound_ratio": 0.9817018591987776,
+  "gated_ari": 0.1447569048140493,
+  "uniform_ari": 0.14347127791554234
+}

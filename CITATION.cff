@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the specific archived version used; a JOSS publication or DOI is not claimed."
+title: "BARG-CC Python research software"
+type: software
+authors:
+  - family-names: Ray
+    given-names: Debmalya
+version: 0.1.0
+license: MIT

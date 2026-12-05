@@ -1,0 +1,6 @@
+include README.md LICENSE PUBLISH_PYPI.md ARCHITECTURE_MAPPING.md WINDOWS_INSTALL.ps1 pyproject.toml
+recursive-include tests *.py
+recursive-include examples *.py
+
+recursive-include docs *.md
+include CONTRIBUTING.md CHANGELOG.md CITATION.cff
