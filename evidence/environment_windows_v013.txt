@@ -1,6 +1,6 @@
 ﻿attrs==26.1.0
 backports.tarfile==1.2.0
--e git+https://github.com/DebmalyaRay9989/BARG_CC_Research_Software.git@fdafe834385f1e893b6b2f6cf57020e0fdaba63e#egg=bargcc
+-e git+https://github.com/DebmalyaRay9989/BARG_CC_Research_Software.git@5b1980edb2b7252bc7bca847ae3ed37a591925c0#egg=bargcc
 build==1.6.1
 certifi==2026.11.20
 cffconvert==2.0.0
