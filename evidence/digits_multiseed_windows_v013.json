@@ -1,0 +1,390 @@
+{
+  "source": {
+    "kind": "constructed_digit_views",
+    "samples": 1797,
+    "widths": [
+      24,
+      24,
+      16
+    ],
+    "missingness": "independent simulated 20%, all-missing rows repaired",
+    "scores": "synthetic uniform [0.1,0.9]"
+  },
+  "software_version": "0.1.3",
+  "environment": {
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "sklearn": "1.9.1",
+    "platform": "Windows-10-10.0.26300-SP0"
+  },
+  "runs": [
+    {
+      "seed": 11,
+      "train_rows": 1437,
+      "heldout_rows": 360,
+      "kappa": 0.7,
+      "rho": 0.1,
+      "dimension_balance": false,
+      "draws": 20,
+      "metrics": {
+        "uniform": {
+          "min_active_weight": 0.3333333333333333,
+          "participation_floor_certified": false,
+          "ari": 0.13065988329987244,
+          "nmi": 0.28930038081893245
+        },
+        "gated": {
+          "min_active_weight": 0.14831012769758709,
+          "participation_floor_certified": true,
+          "ari": 0.15179122004633686,
+          "nmi": 0.32356077489110197
+        }
+      },
+      "audits": [
+        {
+          "score_error": 0.0,
+          "certified_rows": 360,
+          "coverage": 1.0,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.0,
+          "min_centroid_gap": 0.002068741675324115
+        },
+        {
+          "score_error": 0.05,
+          "certified_rows": 282,
+          "coverage": 0.7833333333333333,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.06013046467654754,
+          "min_centroid_gap": 0.002068741675324115
+        },
+        {
+          "score_error": 0.1,
+          "certified_rows": 207,
+          "coverage": 0.575,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.11456458887573082,
+          "min_centroid_gap": 0.002068741675324115
+        },
+        {
+          "score_error": 0.2,
+          "certified_rows": 41,
+          "coverage": 0.11388888888888889,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.23510005700249148,
+          "min_centroid_gap": 0.002068741675324115
+        }
+      ],
+      "scope": "fixed mask, frozen feature blocks, fixed fitted centroids; float64 diagnostics, not outward-rounded"
+    },
+    {
+      "seed": 23,
+      "train_rows": 1437,
+      "heldout_rows": 360,
+      "kappa": 0.7,
+      "rho": 0.1,
+      "dimension_balance": false,
+      "draws": 20,
+      "metrics": {
+        "uniform": {
+          "min_active_weight": 0.3333333333333333,
+          "participation_floor_certified": false,
+          "ari": 0.13275572482322953,
+          "nmi": 0.2660151546507166
+        },
+        "gated": {
+          "min_active_weight": 0.14580237199278884,
+          "participation_floor_certified": true,
+          "ari": 0.13468895474203682,
+          "nmi": 0.2679415241278773
+        }
+      },
+      "audits": [
+        {
+          "score_error": 0.0,
+          "certified_rows": 360,
+          "coverage": 1.0,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.0,
+          "min_centroid_gap": 0.0011751451180153083
+        },
+        {
+          "score_error": 0.05,
+          "certified_rows": 311,
+          "coverage": 0.8638888888888889,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.05744264941257676,
+          "min_centroid_gap": 0.0011751451180153083
+        },
+        {
+          "score_error": 0.1,
+          "certified_rows": 230,
+          "coverage": 0.6388888888888888,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.11540711270337009,
+          "min_centroid_gap": 0.0011751451180153083
+        },
+        {
+          "score_error": 0.2,
+          "certified_rows": 58,
+          "coverage": 0.16111111111111112,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.2285722986500164,
+          "min_centroid_gap": 0.0011751451180153083
+        }
+      ],
+      "scope": "fixed mask, frozen feature blocks, fixed fitted centroids; float64 diagnostics, not outward-rounded"
+    },
+    {
+      "seed": 42,
+      "train_rows": 1437,
+      "heldout_rows": 360,
+      "kappa": 0.7,
+      "rho": 0.1,
+      "dimension_balance": false,
+      "draws": 20,
+      "metrics": {
+        "uniform": {
+          "min_active_weight": 0.3333333333333333,
+          "participation_floor_certified": false,
+          "ari": 0.14347127791554234,
+          "nmi": 0.2958811941228627
+        },
+        "gated": {
+          "min_active_weight": 0.16032282658700867,
+          "participation_floor_certified": true,
+          "ari": 0.1447569048140493,
+          "nmi": 0.29055384926518546
+        }
+      },
+      "audits": [
+        {
+          "score_error": 0.0,
+          "certified_rows": 360,
+          "coverage": 1.0,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.0,
+          "min_centroid_gap": 0.0040531443555409385
+        },
+        {
+          "score_error": 0.05,
+          "certified_rows": 310,
+          "coverage": 0.8611111111111112,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.05722786105918044,
+          "min_centroid_gap": 0.0040531443555409385
+        },
+        {
+          "score_error": 0.1,
+          "certified_rows": 229,
+          "coverage": 0.6361111111111111,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.10806622440755476,
+          "min_centroid_gap": 0.0040531443555409385
+        },
+        {
+          "score_error": 0.2,
+          "certified_rows": 52,
+          "coverage": 0.14444444444444443,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.22228325669530188,
+          "min_centroid_gap": 0.0040531443555409385
+        }
+      ],
+      "scope": "fixed mask, frozen feature blocks, fixed fitted centroids; float64 diagnostics, not outward-rounded"
+    },
+    {
+      "seed": 47,
+      "train_rows": 1437,
+      "heldout_rows": 360,
+      "kappa": 0.7,
+      "rho": 0.1,
+      "dimension_balance": false,
+      "draws": 20,
+      "metrics": {
+        "uniform": {
+          "min_active_weight": 0.3333333333333333,
+          "participation_floor_certified": false,
+          "ari": 0.15514325103626547,
+          "nmi": 0.3300835894866598
+        },
+        "gated": {
+          "min_active_weight": 0.1511625035000277,
+          "participation_floor_certified": true,
+          "ari": 0.14079114728521316,
+          "nmi": 0.3178458241353547
+        }
+      },
+      "audits": [
+        {
+          "score_error": 0.0,
+          "certified_rows": 360,
+          "coverage": 1.0,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.0,
+          "min_centroid_gap": 0.0020005867247356868
+        },
+        {
+          "score_error": 0.05,
+          "certified_rows": 307,
+          "coverage": 0.8527777777777777,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.05799993107878694,
+          "min_centroid_gap": 0.0020005867247356868
+        },
+        {
+          "score_error": 0.1,
+          "certified_rows": 224,
+          "coverage": 0.6222222222222222,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.11161695083827942,
+          "min_centroid_gap": 0.0020005867247356868
+        },
+        {
+          "score_error": 0.2,
+          "certified_rows": 40,
+          "coverage": 0.1111111111111111,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.21827907891535225,
+          "min_centroid_gap": 0.0020005867247356868
+        }
+      ],
+      "scope": "fixed mask, frozen feature blocks, fixed fitted centroids; float64 diagnostics, not outward-rounded"
+    },
+    {
+      "seed": 59,
+      "train_rows": 1437,
+      "heldout_rows": 360,
+      "kappa": 0.7,
+      "rho": 0.1,
+      "dimension_balance": false,
+      "draws": 20,
+      "metrics": {
+        "uniform": {
+          "min_active_weight": 0.3333333333333333,
+          "participation_floor_certified": false,
+          "ari": 0.18009841639058755,
+          "nmi": 0.35304966490955497
+        },
+        "gated": {
+          "min_active_weight": 0.1622822118108471,
+          "participation_floor_certified": true,
+          "ari": 0.18603148993716057,
+          "nmi": 0.3543960852808829
+        }
+      },
+      "audits": [
+        {
+          "score_error": 0.0,
+          "certified_rows": 360,
+          "coverage": 1.0,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.0,
+          "min_centroid_gap": 0.0032904116048755316
+        },
+        {
+          "score_error": 0.05,
+          "certified_rows": 304,
+          "coverage": 0.8444444444444444,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.05650540110908787,
+          "min_centroid_gap": 0.0032904116048755316
+        },
+        {
+          "score_error": 0.1,
+          "certified_rows": 214,
+          "coverage": 0.5944444444444444,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.11305898683321046,
+          "min_centroid_gap": 0.0032904116048755316
+        },
+        {
+          "score_error": 0.2,
+          "certified_rows": 34,
+          "coverage": 0.09444444444444444,
+          "sampled_checks": 7200,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.23245537477647243,
+          "min_centroid_gap": 0.0032904116048755316
+        }
+      ],
+      "scope": "fixed mask, frozen feature blocks, fixed fitted centroids; float64 diagnostics, not outward-rounded"
+    }
+  ],
+  "summary": [
+    {
+      "score_error": 0.0,
+      "mean_coverage": 1.0,
+      "min_coverage": 1.0,
+      "max_coverage": 1.0,
+      "sampled_checks": 36000,
+      "observed_bound_violations": 0,
+      "certified_label_changes": 0
+    },
+    {
+      "score_error": 0.05,
+      "mean_coverage": 0.8411111111111111,
+      "min_coverage": 0.7833333333333333,
+      "max_coverage": 0.8638888888888889,
+      "sampled_checks": 36000,
+      "observed_bound_violations": 0,
+      "certified_label_changes": 0
+    },
+    {
+      "score_error": 0.1,
+      "mean_coverage": 0.6133333333333334,
+      "min_coverage": 0.575,
+      "max_coverage": 0.6388888888888888,
+      "sampled_checks": 36000,
+      "observed_bound_violations": 0,
+      "certified_label_changes": 0
+    },
+    {
+      "score_error": 0.2,
+      "mean_coverage": 0.125,
+      "min_coverage": 0.09444444444444444,
+      "max_coverage": 0.16111111111111112,
+      "sampled_checks": 36000,
+      "observed_bound_violations": 0,
+      "certified_label_changes": 0
+    }
+  ]
+}

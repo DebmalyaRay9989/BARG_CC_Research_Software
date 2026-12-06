@@ -1,4 +1,4 @@
-# Author review and eligibility checklist — 5 December 2026
+# Author review and eligibility checklist — 6 December 2026
 
 This is a **draft for author review**, not a submission-cleared JOSS paper.
 
@@ -7,7 +7,7 @@ This is a **draft for author review**, not a submission-cleared JOSS paper.
 - Complete the AI usage disclosure, including earlier tools/model versions and scope of assistance; personally verify all generated code, text, evidence and decisions. Only after performing the work, assert that human verification has been completed.
 - Check software ownership, licensing and redistribution permissions. The exact cost-budgeted verifier is excluded; do not claim or upload it as part of this core package without authorization.
 - Demonstrate >6 months of real, sustained public development and document actual research usage. This draft and synthetic/constructed example do not establish eligibility or external adoption.
-- Install independently, run CI, and check tests and the example. Confirm official JOSS PDF build, release tag and permanent source archive. No DOI or JOSS acceptance is claimed.
+- Install independently, run CI, and check tests and the example. Confirm official JOSS PDF build, release tag and permanent source archive. The previously published v0.1.2 DOI badge must be checked for version specificity; no new candidate DOI or JOSS acceptance is claimed.
 - Submit the actual public software repository URL (paper under `paper/`), not a separate manuscript-only repository. Do not resubmit while the mandatory gates remain unmet.
 
 Official guidance: https://joss.readthedocs.io/en/latest/paper.html ; https://joss.readthedocs.io/en/latest/submitting.html ; https://joss.readthedocs.io/en/latest/review_checklist.html

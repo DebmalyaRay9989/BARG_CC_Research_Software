@@ -1,10 +1,5 @@
-# Local validation — 5 December 2026
-Python 3.13.5, NumPy 2.3.5, scikit-learn 1.8.0, Linux
+# Local validation — 0.1.3 development candidate
 
-- Original core tests: 11 passed (including optional PyTorch test).
-- Reorganized core with two added CLI tests: 13 passed.
-- Editable local installation: successful (existing dependencies; no network).
-- Wheel build: successful.
-- Quickstart and CLI: successful.
+The input archive was exported from commit `fdafe834385f1e893b6b2f6cf57020e0fdaba63e`. Baseline: 13 tests passed. Candidate: 21 tests passed, including optional PyTorch forward test. Quickstart, neural reference and synthetic external NPZ path executed successfully. Five-seed digits audit: 144,000 sampled checks; zero observed bound violations or certified-label changes. The recorded environment and results are in `evidence/`.
 
-GitHub CI not remotely executed. The separate companion and paper are not in this archive.
+This is a local Linux validation, not a claim that remote GitHub CI, the official revised JOSS PDF, Windows testing, independent research use or human review have been completed. No FUNSD or RVL-CDIP data were supplied. No new version has been published.

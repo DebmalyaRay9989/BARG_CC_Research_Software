@@ -8,4 +8,4 @@
 6. Publish: `python -m twine upload dist/*` (requires your explicit approval and authentication).
 7. Verify index listing and installation `python -m pip install bargcc`.
 
-The package has NOT been published to PyPI. The downloadable ZIP includes locally installable distributions.
+Version 0.1.2 was previously published; 0.1.3 is an unreleased candidate. Confirm version availability and review the candidate before any upload.

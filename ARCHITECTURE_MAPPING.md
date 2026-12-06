@@ -17,3 +17,6 @@
 | Matched HSACC/ToRES official-code experiments | Not part of v0.1.0 | No official external implementations or results included |
 
 This package should not be cited as evidence that the neural gate beats masking. It provides reusable algorithmic primitives and a testable software basis for future experiments.
+
+## Development candidate 0.1.3
+`bargcc.audit.audit_partition` composes the existing gating, K-means and fixed-centroid primitives with disjoint split checks, optional ARI/NMI and repeated uncertainty-radius diagnostics. `examples/research_audit.py` provides constructed digits or aligned-feature NPZ inputs.

@@ -11,7 +11,7 @@ import numpy as np
 
 def _as_mask(mask, n=None, m=None):
     a = np.asarray(mask)
-    if a.ndim != 2 or (n is not None and a.shape != (n, m)):
+    if a.ndim != 2 or 0 in a.shape or (n is not None and a.shape != (n, m)):
         raise ValueError("availability must have shape (n_samples, n_views)")
     if a.dtype.kind not in "biu" or not np.isin(a, [0, 1]).all():
         raise ValueError("availability must be binary (0/1 or bool)")
@@ -83,7 +83,8 @@ def certified_weights(scores, availability, *, kappa: float = 0.0, rho: float | 
     centered = logits - np.max(logits, axis=1, keepdims=True)
     exp = np.where(mask, np.exp(centered), 0.0)
     alpha = exp / exp.sum(axis=1, keepdims=True)
-    lower = 1.0/(1.0+(m-1)*math.exp(min(2*kappa,700))) if m>1 else 1.0
+    tail = math.exp(-2*kappa)
+    lower = tail/(tail+m-1) if m>1 else 1.0
     certificate = ParticipationCertificate(float(rho) if rho is not None else math.nan,
         float(kappa), m, float(limit), lower, rho is not None and kappa <= limit+1e-12)
     return alpha, certificate
