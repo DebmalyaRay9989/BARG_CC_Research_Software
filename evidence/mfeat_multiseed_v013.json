@@ -1,0 +1,431 @@
+{
+  "dataset": {
+    "name": "UCI Multiple Features",
+    "doi": "10.24432/C5HC70",
+    "file_sha256": {
+      "mfeat-fou": "d2bed48a4d302efe77bd80d52e16a211e99efe6fee9baf1c28dcc199c43c50ad",
+      "mfeat-fac": "83be9bc9fd50c6dd0b0532f6b6101956f1cf51c71b33f22d3f0cd2b5befb31b5",
+      "mfeat-kar": "db832668544497d0c06a2c1d1bfa0e17ba672812b7cfa6ed19f0941e19e1d7fa",
+      "mfeat-pix": "70a1cd033add46614464a8740ddc23c3693765985bde52ccb6b702bff23b64f1",
+      "mfeat-zer": "d4a0e302f2f61e823b906f78818c7c0ef078c0bbc23022affd6607d60ecfe4f3",
+      "mfeat-mor": "8767b326d874f096de06d525a2df4e610f4e9dfe91e29c250d8a3054907e3b61"
+    },
+    "view_widths": {
+      "mfeat-fou": 76,
+      "mfeat-fac": 216,
+      "mfeat-kar": 64,
+      "mfeat-pix": 240,
+      "mfeat-zer": 47,
+      "mfeat-mor": 6
+    }
+  },
+  "protocol": {
+    "split": "seeded stratified 80/20; scaler fit on training only; labels for stratification and evaluation, not centroid fitting",
+    "preprocessing": "train-fitted standardization then per-row per-view norm scaling",
+    "missingness": "simulated independent 20%, all-missing rows repaired",
+    "scores": "synthetic uniform [0.1,0.9], not measured reliability",
+    "kappa": 0.6,
+    "rho": 0.05,
+    "draws": 20,
+    "seeds": [
+      11,
+      23,
+      42,
+      47,
+      59
+    ],
+    "radii": [
+      0.0,
+      0.05,
+      0.1,
+      0.2
+    ]
+  },
+  "software_version": "0.1.3",
+  "environment": {
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "sklearn": "1.9.1",
+    "platform": "Windows-10-10.0.26300-SP0"
+  },
+  "metrics": {
+    "uniform": {
+      "ari": 0.8499888856393779,
+      "nmi": 0.8836979473453445
+    },
+    "gated": {
+      "ari": 0.8755590606532717,
+      "nmi": 0.8944293939653516
+    }
+  },
+  "summary": [
+    {
+      "score_error": 0.0,
+      "mean_coverage": 1.0,
+      "min_coverage": 1.0,
+      "max_coverage": 1.0,
+      "sampled_checks": 40000,
+      "observed_bound_violations": 0,
+      "certified_label_changes": 0
+    },
+    {
+      "score_error": 0.05,
+      "mean_coverage": 0.9,
+      "min_coverage": 0.8825,
+      "max_coverage": 0.91,
+      "sampled_checks": 40000,
+      "observed_bound_violations": 0,
+      "certified_label_changes": 0
+    },
+    {
+      "score_error": 0.1,
+      "mean_coverage": 0.735,
+      "min_coverage": 0.71,
+      "max_coverage": 0.7575,
+      "sampled_checks": 40000,
+      "observed_bound_violations": 0,
+      "certified_label_changes": 0
+    },
+    {
+      "score_error": 0.2,
+      "mean_coverage": 0.2675,
+      "min_coverage": 0.225,
+      "max_coverage": 0.3,
+      "sampled_checks": 40000,
+      "observed_bound_violations": 0,
+      "certified_label_changes": 0
+    }
+  ],
+  "runs": [
+    {
+      "seed": 11,
+      "train_rows": 1600,
+      "heldout_rows": 400,
+      "kappa": 0.6,
+      "rho": 0.05,
+      "dimension_balance": false,
+      "draws": 20,
+      "metrics": {
+        "uniform": {
+          "min_active_weight": 0.16666666666666666,
+          "participation_floor_certified": false,
+          "ari": 0.8401200399849097,
+          "nmi": 0.8661091064081224
+        },
+        "gated": {
+          "min_active_weight": 0.08827772188340346,
+          "participation_floor_certified": true,
+          "ari": 0.8397930985616099,
+          "nmi": 0.8654932266748683
+        }
+      },
+      "audits": [
+        {
+          "score_error": 0.0,
+          "certified_rows": 400,
+          "coverage": 1.0,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.0,
+          "min_centroid_gap": 0.0005502126525087636
+        },
+        {
+          "score_error": 0.05,
+          "certified_rows": 362,
+          "coverage": 0.905,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.06410228855596135,
+          "min_centroid_gap": 0.0005502126525087636
+        },
+        {
+          "score_error": 0.1,
+          "certified_rows": 294,
+          "coverage": 0.735,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.13285037123552357,
+          "min_centroid_gap": 0.0005502126525087636
+        },
+        {
+          "score_error": 0.2,
+          "certified_rows": 110,
+          "coverage": 0.275,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.2601686325559891,
+          "min_centroid_gap": 0.0005502126525087636
+        }
+      ],
+      "scope": "fixed mask, frozen feature blocks, fixed fitted centroids; float64 diagnostics, not outward-rounded"
+    },
+    {
+      "seed": 23,
+      "train_rows": 1600,
+      "heldout_rows": 400,
+      "kappa": 0.6,
+      "rho": 0.05,
+      "dimension_balance": false,
+      "draws": 20,
+      "metrics": {
+        "uniform": {
+          "min_active_weight": 0.16666666666666666,
+          "participation_floor_certified": false,
+          "ari": 0.7846583254290944,
+          "nmi": 0.866876161178562
+        },
+        "gated": {
+          "min_active_weight": 0.08833696113035287,
+          "participation_floor_certified": true,
+          "ari": 0.8816559335270846,
+          "nmi": 0.9018618949694331
+        }
+      },
+      "audits": [
+        {
+          "score_error": 0.0,
+          "certified_rows": 400,
+          "coverage": 1.0,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.0,
+          "min_centroid_gap": 0.0011816160049171742
+        },
+        {
+          "score_error": 0.05,
+          "certified_rows": 362,
+          "coverage": 0.905,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.061364422755631316,
+          "min_centroid_gap": 0.0011816160049171742
+        },
+        {
+          "score_error": 0.1,
+          "certified_rows": 294,
+          "coverage": 0.735,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.1245076627060394,
+          "min_centroid_gap": 0.0011816160049171742
+        },
+        {
+          "score_error": 0.2,
+          "certified_rows": 107,
+          "coverage": 0.2675,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.26482910534134796,
+          "min_centroid_gap": 0.0011816160049171742
+        }
+      ],
+      "scope": "fixed mask, frozen feature blocks, fixed fitted centroids; float64 diagnostics, not outward-rounded"
+    },
+    {
+      "seed": 42,
+      "train_rows": 1600,
+      "heldout_rows": 400,
+      "kappa": 0.6,
+      "rho": 0.05,
+      "dimension_balance": false,
+      "draws": 20,
+      "metrics": {
+        "uniform": {
+          "min_active_weight": 0.16666666666666666,
+          "participation_floor_certified": false,
+          "ari": 0.8749170562228336,
+          "nmi": 0.8984963077652741
+        },
+        "gated": {
+          "min_active_weight": 0.08510159213694635,
+          "participation_floor_certified": true,
+          "ari": 0.8845102326096778,
+          "nmi": 0.9028623622121257
+        }
+      },
+      "audits": [
+        {
+          "score_error": 0.0,
+          "certified_rows": 400,
+          "coverage": 1.0,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.0,
+          "min_centroid_gap": 0.0011519381112512495
+        },
+        {
+          "score_error": 0.05,
+          "certified_rows": 353,
+          "coverage": 0.8825,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.06633160786818515,
+          "min_centroid_gap": 0.0011519381112512495
+        },
+        {
+          "score_error": 0.1,
+          "certified_rows": 284,
+          "coverage": 0.71,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.12424580218564359,
+          "min_centroid_gap": 0.0011519381112512495
+        },
+        {
+          "score_error": 0.2,
+          "certified_rows": 108,
+          "coverage": 0.27,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.25016945496744464,
+          "min_centroid_gap": 0.0011519381112512495
+        }
+      ],
+      "scope": "fixed mask, frozen feature blocks, fixed fitted centroids; float64 diagnostics, not outward-rounded"
+    },
+    {
+      "seed": 47,
+      "train_rows": 1600,
+      "heldout_rows": 400,
+      "kappa": 0.6,
+      "rho": 0.05,
+      "dimension_balance": false,
+      "draws": 20,
+      "metrics": {
+        "uniform": {
+          "min_active_weight": 0.16666666666666666,
+          "participation_floor_certified": false,
+          "ari": 0.8800763551602083,
+          "nmi": 0.8989051052198749
+        },
+        "gated": {
+          "min_active_weight": 0.08725445381814675,
+          "participation_floor_certified": true,
+          "ari": 0.9010961458853454,
+          "nmi": 0.913169922596442
+        }
+      },
+      "audits": [
+        {
+          "score_error": 0.0,
+          "certified_rows": 400,
+          "coverage": 1.0,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.0,
+          "min_centroid_gap": 0.0007660955477983844
+        },
+        {
+          "score_error": 0.05,
+          "certified_rows": 359,
+          "coverage": 0.8975,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.06253071645417362,
+          "min_centroid_gap": 0.0007660955477983844
+        },
+        {
+          "score_error": 0.1,
+          "certified_rows": 303,
+          "coverage": 0.7575,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.12994606334078088,
+          "min_centroid_gap": 0.0007660955477983844
+        },
+        {
+          "score_error": 0.2,
+          "certified_rows": 120,
+          "coverage": 0.3,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.24279846669090288,
+          "min_centroid_gap": 0.0007660955477983844
+        }
+      ],
+      "scope": "fixed mask, frozen feature blocks, fixed fitted centroids; float64 diagnostics, not outward-rounded"
+    },
+    {
+      "seed": 59,
+      "train_rows": 1600,
+      "heldout_rows": 400,
+      "kappa": 0.6,
+      "rho": 0.05,
+      "dimension_balance": false,
+      "draws": 20,
+      "metrics": {
+        "uniform": {
+          "min_active_weight": 0.16666666666666666,
+          "participation_floor_certified": false,
+          "ari": 0.8701726513998438,
+          "nmi": 0.8881030561548889
+        },
+        "gated": {
+          "min_active_weight": 0.08583928207257131,
+          "participation_floor_certified": true,
+          "ari": 0.8707398926826407,
+          "nmi": 0.8887595633738895
+        }
+      },
+      "audits": [
+        {
+          "score_error": 0.0,
+          "certified_rows": 400,
+          "coverage": 1.0,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.0,
+          "min_centroid_gap": 0.011030922290239165
+        },
+        {
+          "score_error": 0.05,
+          "certified_rows": 364,
+          "coverage": 0.91,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.06435140351547729,
+          "min_centroid_gap": 0.011030922290239165
+        },
+        {
+          "score_error": 0.1,
+          "certified_rows": 295,
+          "coverage": 0.7375,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.1238623100839242,
+          "min_centroid_gap": 0.011030922290239165
+        },
+        {
+          "score_error": 0.2,
+          "certified_rows": 90,
+          "coverage": 0.225,
+          "sampled_checks": 8000,
+          "observed_bound_violations": 0,
+          "certified_label_changes": 0,
+          "max_observed_drift": 0.26573509947825535,
+          "min_centroid_gap": 0.011030922290239165
+        }
+      ],
+      "scope": "fixed mask, frozen feature blocks, fixed fitted centroids; float64 diagnostics, not outward-rounded"
+    }
+  ]
+}
