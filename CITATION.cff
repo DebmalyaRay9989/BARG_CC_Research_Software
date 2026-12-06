@@ -1,9 +1,53 @@
+
 cff-version: 1.2.0
-message: "Please cite the specific archived version used; a JOSS publication or DOI is not claimed."
-title: "BARG-CC Python research software"
+message: "If you use BARG-CC in your research, please cite this software and the specific version used."
+title: "BARG-CC: Python Software for Reliability-Aware Multi-View Clustering and Conditional Stability Certification"
 type: software
+
 authors:
   - family-names: Ray
     given-names: Debmalya
-version: 0.1.0
+
+version: "0.1.2"
+date-released: "2026-12-06"
+
 license: MIT
+
+repository-code: "https://github.com/DebmalyaRay9989/BARG_CC_Research_Software"
+
+url: "https://pypi.org/project/bargcc/0.1.2/"
+
+abstract: >-
+  BARG-CC is an open-source Python research software package
+  for reliability-aware multi-view clustering, availability-masked
+  reliability gating, multi-view feature fusion, conditional
+  stability certification and fail-closed decision selection.
+  The software includes a PyTorch neural reference implementation,
+  command-line interfaces, automated tests and reproducible
+  computational experiments for uncertainty-aware multi-view learning.
+
+keywords:
+  - Artificial Intelligence
+  - Machine Learning
+  - Deep Learning
+  - Multi-View Clustering
+  - Reliability-Aware Learning
+  - Conditional Stability Certification
+  - Uncertainty Quantification
+  - Neural Networks
+  - Scientific Computing
+  - Reproducible Research
+  - Research Software
+  - Python
+
+identifiers:
+  - type: url
+    value: "https://pypi.org/project/bargcc/0.1.2/"
+    description: "Official PyPI software release"
+
+  - type: url
+    value: "https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/releases/tag/v0.1.2"
+    description: "Versioned GitHub software release"
+
+
+
