@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bargcc"
-version = "0.1.2"
+version = "0.1.3"
 description = "BARG-CC: certified reliability gating and selective adoption for multi-view clustering"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -22,7 +22,9 @@ dev = ["pytest>=7", "build>=1"]
 bargcc = "bargcc.cli:main"
 
 [project.urls]
-Repository = "https://huggingface.co/spaces/Debmalya/barg-cc-neural-workbench-static/tree/main"
+Repository = "https://github.com/DebmalyaRay9989/BARG_CC_Research_Software"
+Documentation = "https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/tree/main/docs"
+Issues = "https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

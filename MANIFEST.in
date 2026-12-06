@@ -4,3 +4,7 @@ recursive-include examples *.py
 
 recursive-include docs *.md
 include CONTRIBUTING.md CHANGELOG.md CITATION.cff
+
+recursive-include paper *.md *.bib *.png
+recursive-include evidence *.json *.txt *.md
+include LOCAL_VALIDATION.md

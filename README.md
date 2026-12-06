@@ -1,101 +1,71 @@
-# BARG-CC Python package (`bargcc`)
+# BARG-CC Python research software
 
-Installable research library built from the BARG-CC IEEE TNNLS architecture, **not** a reproduction of the manuscript's archived neural checkpoints or published experimental results. Main features:
-
-* Certified availability-masked softmax (no post-hoc probability flooring)
-* Guaranteed minimum participation share under the manuscript's restricted gate strength
-* Score-weighted block concatenation and transparent geometric controls
-* Fixed-mask / fixed-embedding perturbation and frozen-centroid assignment certificates
-* scikit-learn-compatible block transformer and training-only fitted K-means wrapper
-* Fail-closed selective-adoption decision when **externally justified** simultaneous lower bounds are supplied
-* Optional PyTorch per-view encoder and residual fusion reference scaffold
-* CLI, tests and examples
-
-
-
-## DOI
-
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24885149.svg)](https://doi.org/10.5281/zenodo.24885149)
 [![PyPI](https://img.shields.io/pypi/v/bargcc)](https://pypi.org/project/bargcc/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Tests](https://img.shields.io/badge/tests-13%20passed-brightgreen)](evidence/test_results_v012.txt)
-[![Python](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/)
+[![Python tests](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/workflows/ci.yml/badge.svg)](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/workflows/ci.yml)
 
+**Development candidate 0.1.3 — not a published release.** The previously published version is [0.1.2](https://pypi.org/project/bargcc/0.1.2/). Its repository lists [Zenodo DOI 10.5281/zenodo.24885149](https://doi.org/10.5281/zenodo.24885149); confirm the exact archived version before citing. No new DOI or JOSS publication is claimed.
 
-## Install
+BARG-CC investigates how user-supplied reliability scores and availability masks affect multi-view feature fusion and conditional nearest-centroid stability. The library provides bounded masked gating, weighted block fusion, train-only K-means fitting, fixed-centroid perturbation diagnostics, a fail-closed decision rule and an optional PyTorch reference architecture.
 
-From the unpacked release directory:
+## Installation
 
-```powershell
-python -m pip install .
+Published version:
+
+```bash
+python -m pip install bargcc==0.1.2
+python -m pip install "bargcc[torch]==0.1.2"
 ```
 
-Or install the prebuilt wheel locally:
+Development source (Python 3.10+; from repository root):
 
-```powershell
-python -m pip install ./dist/bargcc-0.1.0-py3-none-any.whl
+```bash
+python -m pip install -e ".[dev]"
+# Optional neural functionality and complete test suite:
+python -m pip install -e ".[dev,torch]"
+python -m pytest -q
 ```
-
-Optional neural module:
-
-```powershell
-python -m pip install '.\[torch]'
-```
-
-**IMPORTANT:** `pip install bargcc` from the public PyPI index will work **only after you publish** this project to PyPI; this release is a local pip-installable wheel and source package. The project name is not claimed to be available on PyPI.
 
 ## Quickstart
 
 ```python
 import numpy as np
-from bargcc import fuse\_blocks, certified\_strength, BARGCCKMeans
-
-rng=np.random.default\_rng(0)
-views=\[rng.normal(size=(100,144)),rng.normal(size=(100,128)),rng.normal(size=(100,16))]
-mask=np.ones((100,3),dtype=bool)
-mask\[::5,1]=False
-scores=rng.uniform(size=(100,3))
-kappa=certified\_strength(0.1,3)  # approximately 0.75204
-z,weights,certificate=fuse\_blocks(views,mask,scores,kappa=kappa,rho=0.1)
-print(z.shape,certificate.certified,weights\[mask].min())
-model=BARGCCKMeans(n\_clusters=4,kappa=kappa,rho=0.1,random\_state=0)
-model.fit((views,mask,scores))
-print(model.labels\_\[:5])
+from bargcc import fuse_blocks, certified_strength, BARGCCKMeans
+rng = np.random.default_rng(0)
+views = [rng.normal(size=(100, 12)), rng.normal(size=(100, 8)), rng.normal(size=(100, 4))]
+mask = np.ones((100, 3), dtype=bool)
+mask[::5, 1] = False
+scores = rng.uniform(size=(100, 3))
+kappa = certified_strength(0.1, 3)
+z, weights, certificate = fuse_blocks(views, mask, scores, kappa=kappa, rho=0.1)
+print(z.shape, certificate.certified)
+model = BARGCCKMeans(n_clusters=4, kappa=kappa, rho=0.1, random_state=0)
+model.fit((views, mask, scores))
+print(model.labels_[:5])
 ```
 
-`bargcc certify --rho 0.1 --views 3` prints the floor-constrained strength limit.
-
-### NPZ CLI
-
-Save `view\_0`, `view\_1`, ... matrices, `mask` (N by M binary), optional `scores` (N by M in \[0,1]) into `inputs.npz` and run:
-
-```powershell
-bargcc fuse inputs.npz output.npz --rho 0.1 --kappa 0.75 --dimension-balance
+```bash
+bargcc certify --rho 0.1 --views 3
+bargcc fuse inputs.npz output.npz --rho 0.1 --kappa 0.7 --dimension-balance
 ```
 
-The output contains `fused`, `weights` and `mask`. **Never pass a real dataset without checking access rights and provenance.**
+## Reproduce the research audit
 
-## Reproducibility and scientific scope
+```bash
+python examples/quickstart.py
+python examples/neural_reference.py
+python examples/digits_stability_audit.py
+python examples/research_audit.py --output evidence/digits_multiseed_replay.json
+```
 
-The certificate assumes a fixed view mask and frozen embeddings. The clustering certificate additionally assumes fixed centroids. If scores are estimated, you need an independently valid score-error bound; quality scores alone are not evidence of semantic clustering utility. The neural module is a reusable reference building block: it omits experiment-specific training loss recipes, quality-proxy fitting, token encoders and checkpoint weights. No FUNSD or other dataset is bundled. Normalization and dimensions must be controlled and fitted on training data only. The `conservative\_adopt` function accepts supplied lower confidence bounds but **does not establish their statistical coverage**.
+Five seeded runs on constructed pixel-block views of scikit-learn digits compare uniform and reliability-weighted fusion. See [recorded results](evidence/digits_multiseed_v013.json) and [audit protocol](docs/research_audit.md). On the recorded Linux environment, 21 automated tests passed and 144,000 sampled perturbation checks found no observed displacement violation or certified assignment change. This is a controlled functionality demonstration, not external research adoption, a natural multimodal benchmark or proof of floating-point correctness.
 
-No end-to-end benchmarks are claimed for this release. Before journal-level replication, conduct independent benchmarks and matched official-code comparisons.
+For FUNSD, RVL-CDIP or other datasets, supply authorized, aligned, pre-extracted feature matrices, explicit train/test indices and quality scores; see the [NPZ schema](docs/research_audit.md). No dataset, pretrained model or document encoder is bundled, and no results for these datasets are claimed.
 
-## Release guide
+## Scope and documentation
 
-See `PUBLISH\_PYPI.md` for instructions to publish publicly and enable `pip install bargcc` by name.
+- [API](docs/api.md), [research audit](docs/research_audit.md), [scope](docs/scope.md), [architecture mapping](ARCHITECTURE_MAPPING.md)
+- [Release checklist](docs/release_checklist.md), [changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md)
+- [JOSS draft](paper/paper.md), [author review gates](paper/BEFORE_SUBMISSION.md)
 
-## License
-
-MIT license applies to the *new package code only*. It is not a relicensing of any attached third-party model, original experiment, or dataset.
-
-## Development repository staging
-
-This is a reorganized local copy of the archived 0.1.0 implementation, not a new public release. The exact cost-budgeted refit verifier is a separate companion pending rights approval; it is not part of the MIT-licensed package. See [scope](docs/scope.md), [API](docs/api.md), [contribution guide](CONTRIBUTING.md), and [release checklist](docs/release_checklist.md).
-
-Run `python -m pip install -e ".\[dev]"` and `python -m pytest -q`. The optional neural test requires `.\[torch]`. The JOSS draft and private rights-pending companion are maintained separately until authorized.
-
-## JOSS paper draft and reproducible audit
-
-The `paper/` directory contains a draft for author review, not a cleared submission. Read `paper/BEFORE\_SUBMISSION.md`. Reproduce the derived-view digits demonstration with `python examples/digits\_stability\_audit.py`; see `evidence/README.md` and the recorded JSON output. The exact cost-budgeted companion remains outside the core repository. See the paper for limitations and AI disclosure.
-
+Certificates assume fixed masks, frozen features and fixed centroids. The score-error bound must be independently justified. The audit does not apply post-fusion row normalization, and it is not formally outward-rounded. The neural module is a reference building block, not a trained model. The exact finite-world refit verifier is excluded pending rights verification. MIT applies to the core package, not third-party datasets or models. The draft paper and AI-assisted changes require independent human review before release or submission.

@@ -10,3 +10,7 @@
 | `conservative_adopt` | Fail-closed selection | Externally justified simultaneous lower bounds; decision |
 
 Each input view has the same number of rows. Missing entries are indicated by the mask, not a numeric zero. All-missing records raise an error. Fit feature transforms on training data only. See `examples/quickstart.py` and `docs/scope.md`.
+
+## Research audit
+
+`bargcc.audit.audit_partition(views, mask, scores, train, test, *, n_clusters, kappa=.7, rho=.1, radii=(0., .05, .1, .2), draws=20, seed=42, labels=None, dimension_balance=False)` returns JSON-compatible per-method ARI/NMI (if labels supplied), minimum active weight, and per-radius coverage and sampled violations. It fits only on training rows and rejects duplicate, invalid or overlapping split indices. See [protocol and NPZ schema](research_audit.md).
