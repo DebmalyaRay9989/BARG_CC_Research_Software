@@ -9,3 +9,5 @@ dist/
 .coverage
 *.npz
 .env
+
+dist_v012/
