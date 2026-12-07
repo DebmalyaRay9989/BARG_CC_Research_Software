@@ -1,0 +1,1014 @@
+{
+  "scope": "Conditional centroid decisions on stored fused binary64 inputs, using conservative ideal-fusion bounds; no fusion-rounding or semantic reliability guarantee. Synthetic scores and masks. Not independent of prior dataset use.",
+  "dataset": "UCI Multiple Features (input identity requires source verification)",
+  "file_sha256": {
+    "mfeat-fou": "d2bed48a4d302efe77bd80d52e16a211e99efe6fee9baf1c28dcc199c43c50ad",
+    "mfeat-fac": "83be9bc9fd50c6dd0b0532f6b6101956f1cf51c71b33f22d3f0cd2b5befb31b5",
+    "mfeat-kar": "db832668544497d0c06a2c1d1bfa0e17ba672812b7cfa6ed19f0941e19e1d7fa",
+    "mfeat-pix": "70a1cd033add46614464a8740ddc23c3693765985bde52ccb6b702bff23b64f1",
+    "mfeat-zer": "d4a0e302f2f61e823b906f78818c7c0ef078c0bbc23022affd6607d60ecfe4f3",
+    "mfeat-mor": "8767b326d874f096de06d525a2df4e610f4e9dfe91e29c250d8a3054907e3b61"
+  },
+  "view_widths": {
+    "mfeat-fou": 76,
+    "mfeat-fac": 216,
+    "mfeat-kar": 64,
+    "mfeat-pix": 240,
+    "mfeat-zer": 47,
+    "mfeat-mor": 6
+  },
+  "seeds": [
+    11,
+    23,
+    42,
+    47,
+    59
+  ],
+  "radii": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "kappa": 0.6,
+  "rho": 0.05,
+  "missingness_probability": 0.2,
+  "protocol": "80/20 stratified split; train-only standardization; per-view row scaling; fixed fitted KMeans; rational check on seeded subset; integer reference on all rows",
+  "environment": {
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "sklearn": "1.9.1",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "package_version": "0.1.4"
+  },
+  "source_sha256": {
+    "core.py": "ccbc6ed358c000abdabe78d8fda560179cb06c807174418ff6f149cb503798c2",
+    "exact.py": "9b20df5ca49ba0d101dfb961a3c65237ecc4409f523335641ab9d1714428bfb5",
+    "exact_integer.py": "8883f2a81778aaeb3565a8b25ca1ceb611bdb9b0a78845cb9436cf73aa8b262a",
+    "hybrid.py": "9028efab0b35f35c2caac56d08e3f28ed702d969c817cf007190926e8fa7dc94",
+    "conservative_bounds.py": "1a4056ba6e3fa9787ba7804879efaddea2be32261b8a78d66a057d5f97fb4111"
+  },
+  "script_sha256": "0375f9e502dd488e9e18bae31e56b5bf22338597fcafb07e5881480ea0690afa",
+  "runs": [
+    {
+      "seed": 11,
+      "radius": 0.0,
+      "rows": 400,
+      "certified": 400,
+      "coverage": 1.0,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        70,
+        1076,
+        693,
+        13,
+        521,
+        294,
+        582,
+        323
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.9999803000027896,
+        "hybrid": 0.18425310000020545,
+        "float": 0.03187469999829773,
+        "rational_subset": 0.34428720000141766,
+        "conservative_bounds": 0.006748899999365676
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.5557454000008875,
+      "heldout_ari": 0.8397930985616099,
+      "heldout_nmi": 0.8654932266748683
+    },
+    {
+      "seed": 11,
+      "radius": 0.05,
+      "rows": 400,
+      "certified": 362,
+      "coverage": 0.905,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        70,
+        1076,
+        693,
+        13,
+        521,
+        294,
+        582,
+        323
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.9485308000002988,
+        "hybrid": 0.14420679999602726,
+        "float": 0.03039149999676738,
+        "rational_subset": 0.42533949999778997,
+        "conservative_bounds": 0.10200340000301367
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.5557454000008875,
+      "heldout_ari": 0.8397930985616099,
+      "heldout_nmi": 0.8654932266748683
+    },
+    {
+      "seed": 11,
+      "radius": 0.1,
+      "rows": 400,
+      "certified": 294,
+      "coverage": 0.735,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        70,
+        1076,
+        693,
+        13,
+        521,
+        294,
+        582,
+        323
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.6182986000058008,
+        "hybrid": 0.15100579999852926,
+        "float": 0.03116720000252826,
+        "rational_subset": 0.3173378999999841,
+        "conservative_bounds": 0.0968460999938543
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.5557454000008875,
+      "heldout_ari": 0.8397930985616099,
+      "heldout_nmi": 0.8654932266748683
+    },
+    {
+      "seed": 11,
+      "radius": 0.2,
+      "rows": 400,
+      "certified": 110,
+      "coverage": 0.275,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        70,
+        1076,
+        693,
+        13,
+        521,
+        294,
+        582,
+        323
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.6882231999989017,
+        "hybrid": 0.13647569999739062,
+        "float": 0.030890499998349696,
+        "rational_subset": 0.30339389999426203,
+        "conservative_bounds": 0.11006559999805177
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.5557454000008875,
+      "heldout_ari": 0.8397930985616099,
+      "heldout_nmi": 0.8654932266748683
+    },
+    {
+      "seed": 23,
+      "radius": 0.0,
+      "rows": 400,
+      "certified": 400,
+      "coverage": 1.0,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        934,
+        1780,
+        40,
+        1474,
+        1524,
+        187,
+        1642,
+        611
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.7189167000033194,
+        "hybrid": 0.1644495000000461,
+        "float": 0.03412260000186507,
+        "rational_subset": 0.31775419999758014,
+        "conservative_bounds": 0.005278199998429045
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.6532299000027706,
+      "heldout_ari": 0.8816559335270846,
+      "heldout_nmi": 0.9018618949694331
+    },
+    {
+      "seed": 23,
+      "radius": 0.05,
+      "rows": 400,
+      "certified": 362,
+      "coverage": 0.905,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        934,
+        1780,
+        40,
+        1474,
+        1524,
+        187,
+        1642,
+        611
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.5870180999991135,
+        "hybrid": 0.16129019999789307,
+        "float": 0.03186370000184979,
+        "rational_subset": 0.5608216999971773,
+        "conservative_bounds": 0.0921128999980283
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.6532299000027706,
+      "heldout_ari": 0.8816559335270846,
+      "heldout_nmi": 0.9018618949694331
+    },
+    {
+      "seed": 23,
+      "radius": 0.1,
+      "rows": 400,
+      "certified": 295,
+      "coverage": 0.7375,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        934,
+        1780,
+        40,
+        1474,
+        1524,
+        187,
+        1642,
+        611
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.6557251999984146,
+        "hybrid": 0.15508150000096066,
+        "float": 0.034941199999593664,
+        "rational_subset": 0.33966249999502907,
+        "conservative_bounds": 0.16591379999590572
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.6532299000027706,
+      "heldout_ari": 0.8816559335270846,
+      "heldout_nmi": 0.9018618949694331
+    },
+    {
+      "seed": 23,
+      "radius": 0.2,
+      "rows": 400,
+      "certified": 108,
+      "coverage": 0.27,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        934,
+        1780,
+        40,
+        1474,
+        1524,
+        187,
+        1642,
+        611
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.6009497999984887,
+        "hybrid": 0.19542720000026748,
+        "float": 0.03539950000413228,
+        "rational_subset": 0.3219366999983322,
+        "conservative_bounds": 0.08595029999560211
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.6532299000027706,
+      "heldout_ari": 0.8816559335270846,
+      "heldout_nmi": 0.9018618949694331
+    },
+    {
+      "seed": 42,
+      "radius": 0.0,
+      "rows": 400,
+      "certified": 400,
+      "coverage": 1.0,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        646,
+        1231,
+        322,
+        1436,
+        1142,
+        328,
+        454,
+        1757
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.6261798999985331,
+        "hybrid": 0.14204030000109924,
+        "float": 0.030621900004916824,
+        "rational_subset": 0.39840710000135005,
+        "conservative_bounds": 0.006580499997653533
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.7543455000050017,
+      "heldout_ari": 0.8845102326096778,
+      "heldout_nmi": 0.9028623622121257
+    },
+    {
+      "seed": 42,
+      "radius": 0.05,
+      "rows": 400,
+      "certified": 355,
+      "coverage": 0.8875,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        646,
+        1231,
+        322,
+        1436,
+        1142,
+        328,
+        454,
+        1757
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.703583599999547,
+        "hybrid": 0.19824480000534095,
+        "float": 0.031111899996176362,
+        "rational_subset": 0.328785899997456,
+        "conservative_bounds": 0.09457519999705255
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.7543455000050017,
+      "heldout_ari": 0.8845102326096778,
+      "heldout_nmi": 0.9028623622121257
+    },
+    {
+      "seed": 42,
+      "radius": 0.1,
+      "rows": 400,
+      "certified": 286,
+      "coverage": 0.715,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        646,
+        1231,
+        322,
+        1436,
+        1142,
+        328,
+        454,
+        1757
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.6327577999982168,
+        "hybrid": 0.15275470000051428,
+        "float": 0.035639800000353716,
+        "rational_subset": 0.31929369999852497,
+        "conservative_bounds": 0.09261479999986477
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.7543455000050017,
+      "heldout_ari": 0.8845102326096778,
+      "heldout_nmi": 0.9028623622121257
+    },
+    {
+      "seed": 42,
+      "radius": 0.2,
+      "rows": 400,
+      "certified": 110,
+      "coverage": 0.275,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        646,
+        1231,
+        322,
+        1436,
+        1142,
+        328,
+        454,
+        1757
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.6280072000008659,
+        "hybrid": 0.1448335999957635,
+        "float": 0.03169930000149179,
+        "rational_subset": 0.6856736000045203,
+        "conservative_bounds": 0.09249429999908898
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.7543455000050017,
+      "heldout_ari": 0.8845102326096778,
+      "heldout_nmi": 0.9028623622121257
+    },
+    {
+      "seed": 47,
+      "radius": 0.0,
+      "rows": 400,
+      "certified": 400,
+      "coverage": 1.0,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        1769,
+        911,
+        968,
+        1079,
+        87,
+        1077,
+        4,
+        1407
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.6361815999989631,
+        "hybrid": 0.1601483999984339,
+        "float": 0.033382800000254065,
+        "rational_subset": 0.305017400001816,
+        "conservative_bounds": 0.0055044000037014484
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.6206945000012638,
+      "heldout_ari": 0.9010961458853454,
+      "heldout_nmi": 0.913169922596442
+    },
+    {
+      "seed": 47,
+      "radius": 0.05,
+      "rows": 400,
+      "certified": 359,
+      "coverage": 0.8975,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        1769,
+        911,
+        968,
+        1079,
+        87,
+        1077,
+        4,
+        1407
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 1.1497889000020223,
+        "hybrid": 0.13446819999808213,
+        "float": 0.029893500002799556,
+        "rational_subset": 0.2859935999949812,
+        "conservative_bounds": 0.10298030000558356
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.6206945000012638,
+      "heldout_ari": 0.9010961458853454,
+      "heldout_nmi": 0.913169922596442
+    },
+    {
+      "seed": 47,
+      "radius": 0.1,
+      "rows": 400,
+      "certified": 304,
+      "coverage": 0.76,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        1769,
+        911,
+        968,
+        1079,
+        87,
+        1077,
+        4,
+        1407
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.7202284000013606,
+        "hybrid": 0.3035717000020668,
+        "float": 0.031309300000430085,
+        "rational_subset": 0.31438799999887124,
+        "conservative_bounds": 0.12938240000221413
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.6206945000012638,
+      "heldout_ari": 0.9010961458853454,
+      "heldout_nmi": 0.913169922596442
+    },
+    {
+      "seed": 47,
+      "radius": 0.2,
+      "rows": 400,
+      "certified": 121,
+      "coverage": 0.3025,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        1769,
+        911,
+        968,
+        1079,
+        87,
+        1077,
+        4,
+        1407
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.8692271000036271,
+        "hybrid": 0.143415599995933,
+        "float": 0.030488999997032806,
+        "rational_subset": 0.31577809999726014,
+        "conservative_bounds": 0.0905646000028355
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.6206945000012638,
+      "heldout_ari": 0.9010961458853454,
+      "heldout_nmi": 0.913169922596442
+    },
+    {
+      "seed": 59,
+      "radius": 0.0,
+      "rows": 400,
+      "certified": 400,
+      "coverage": 1.0,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        1139,
+        1822,
+        1304,
+        907,
+        670,
+        548,
+        53,
+        1353
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.6328149000037229,
+        "hybrid": 0.15031489999819314,
+        "float": 0.03492039999400731,
+        "rational_subset": 0.4763304000007338,
+        "conservative_bounds": 0.005978799999866169
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.4708467000018572,
+      "heldout_ari": 0.8707398926826407,
+      "heldout_nmi": 0.8887595633738895
+    },
+    {
+      "seed": 59,
+      "radius": 0.05,
+      "rows": 400,
+      "certified": 364,
+      "coverage": 0.91,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        1139,
+        1822,
+        1304,
+        907,
+        670,
+        548,
+        53,
+        1353
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.6105463999992935,
+        "hybrid": 0.14274509999813745,
+        "float": 0.03154270000231918,
+        "rational_subset": 0.39954450000368524,
+        "conservative_bounds": 0.09487819999776548
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.4708467000018572,
+      "heldout_ari": 0.8707398926826407,
+      "heldout_nmi": 0.8887595633738895
+    },
+    {
+      "seed": 59,
+      "radius": 0.1,
+      "rows": 400,
+      "certified": 295,
+      "coverage": 0.7375,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        1139,
+        1822,
+        1304,
+        907,
+        670,
+        548,
+        53,
+        1353
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.5850122000047122,
+        "hybrid": 0.14203380000253674,
+        "float": 0.03137859999696957,
+        "rational_subset": 0.39076529999874765,
+        "conservative_bounds": 0.15753569999651518
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.4708467000018572,
+      "heldout_ari": 0.8707398926826407,
+      "heldout_nmi": 0.8887595633738895
+    },
+    {
+      "seed": 59,
+      "radius": 0.2,
+      "rows": 400,
+      "certified": 90,
+      "coverage": 0.225,
+      "rational_subset_rows": 8,
+      "rational_subset_test_indices": [
+        1139,
+        1822,
+        1304,
+        907,
+        670,
+        548,
+        53,
+        1353
+      ],
+      "hybrid_diagnostics": {
+        "interval_rows": 400,
+        "exact_rows": 0,
+        "total_rows": 400
+      },
+      "hybrid_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "float_vs_integer": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "integer_vs_rational_subset": {
+        "decision_disagreements": 0,
+        "label_disagreements": 0,
+        "false_certificates": 0
+      },
+      "runtime_seconds_single_call": {
+        "integer": 0.6113333000030252,
+        "hybrid": 0.1426290999952471,
+        "float": 0.030154799998854287,
+        "rational_subset": 0.3145684999981313,
+        "conservative_bounds": 0.09596530000271741
+      },
+      "norm_precompute_seconds_shared_per_seed": 1.4708467000018572,
+      "heldout_ari": 0.8707398926826407,
+      "heldout_nmi": 0.8887595633738895
+    }
+  ]
+}
