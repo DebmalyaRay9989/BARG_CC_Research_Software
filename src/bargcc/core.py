@@ -186,8 +186,26 @@ def centroid_assignment_certificate(embeddings, centroids, error_bounds):
         eps = np.full(x.shape[0], eps.item())
     if eps.shape != (x.shape[0],) or not np.isfinite(eps).all() or (eps < 0).any():
         raise ValueError("error_bounds must be finite nonnegative scalar or length N")
-    distances = np.linalg.norm(x[:,None,:]-c[None,:,:], axis=2)
+    # Numerically safer Euclidean distance calculation.
+    with np.errstate(over="ignore", under="ignore",
+                     invalid="ignore"):
+        differences = x[:, None, :] - c[None, :, :]
+
+        distances = np.hypot.reduce(
+            differences,
+            axis=2,
+            initial=0.0,
+        )
+
+    if not np.isfinite(distances).all():
+        raise ValueError(
+            "Centroid distances exceed the representable "
+            "floating-point range. Rescale the input data."
+        )
     idx = np.argmin(distances, axis=1)
     top2 = np.partition(distances, 1, axis=1)[:,:2]
     gap = top2[:,1] - top2[:,0]
-    return gap > 2*eps, gap, idx
+    with np.errstate(over="ignore"):
+        certified = gap > 2.0 * eps
+
+    return certified, gap, idx
