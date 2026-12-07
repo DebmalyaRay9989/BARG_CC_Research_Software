@@ -120,12 +120,54 @@ def fuse_blocks(views, availability, scores=None, *, kappa=0.0, rho=None,
     return fused, alpha, cert
 
 
-def block_perturbation_bound(max_view_norm, n_available, kappa, score_error):
-    """R sqrt(M) min(κ δ, sqrt(2)), for frozen masks and embeddings."""
-    vals = np.asarray([max_view_norm, n_available, kappa, score_error], dtype=float)
-    if not np.isfinite(vals).all() or (vals < 0).any() or n_available < 1 or int(n_available) != n_available:
-        raise ValueError("nonnegative finite bounds and integer n_available>=1 required")
-    return float(max_view_norm * math.sqrt(n_available) * min(kappa*score_error, math.sqrt(2)))
+def block_perturbation_bound(
+    max_view_norm,
+    n_available,
+    kappa,
+    score_error,
+):
+    """Bound score-induced displacement for fixed masks and embeddings.
+
+    For one available view, the normalized masked-softmax weight
+    is identically one, giving an exact zero displacement bound.
+
+    For two or more available views:
+
+        epsilon = R * sqrt(M) * min(kappa * delta, sqrt(2))
+
+    The guarantee assumes frozen embeddings and availability masks.
+    It does not cover encoder retraining, changing masks, centroid
+    refitting or unrestricted post-fusion normalization.
+    """
+
+    vals = np.asarray(
+        [max_view_norm, n_available, kappa, score_error],
+        dtype=float,
+    )
+
+    if (
+        not np.isfinite(vals).all()
+        or (vals < 0).any()
+        or isinstance(n_available, (bool, np.bool_))
+        or n_available < 1
+        or int(n_available) != n_available
+    ):
+        raise ValueError(
+            "nonnegative finite bounds and "
+            "integer n_available>=1 required"
+        )
+
+    # Exact singleton-view invariance.
+    if n_available == 1:
+        return 0.0
+
+    # Preserve the existing multi-view perturbation bound.
+    return float(
+        max_view_norm
+        * math.sqrt(n_available)
+        * min(kappa * score_error, math.sqrt(2.0))
+    )
+
 
 
 def centroid_assignment_certificate(embeddings, centroids, error_bounds):
