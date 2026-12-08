@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "repeats": 3,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "source_sha256": {
+    "bargcc.exact": "9b20df5ca49ba0d101dfb961a3c65237ecc4409f523335641ab9d1714428bfb5",
+    "bargcc.exact_integer": "8883f2a81778aaeb3565a8b25ca1ceb611bdb9b0a78845cb9436cf73aa8b262a"
+  },
+  "results": [
+    {
+      "n": 100,
+      "k": 4,
+      "d": 24,
+      "rational_ms": 29.651410000042233,
+      "integer_ms": 2.5895360004142276,
+      "speedup": 11.450472206333155,
+      "decision_disagreements": 0,
+      "label_disagreements": 0
+    },
+    {
+      "n": 300,
+      "k": 4,
+      "d": 64,
+      "rational_ms": 221.05399500014755,
+      "integer_ms": 18.707595999330806,
+      "speedup": 11.816269445205837,
+      "decision_disagreements": 0,
+      "label_disagreements": 0
+    },
+    {
+      "n": 1000,
+      "k": 4,
+      "d": 169,
+      "rational_ms": 2018.6739370001305,
+      "integer_ms": 146.26878000035504,
+      "speedup": 13.801126508303621,
+      "decision_disagreements": 0,
+      "label_disagreements": 0
+    }
+  ]
+}
