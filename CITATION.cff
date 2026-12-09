@@ -1,41 +1,45 @@
-
-cff-version: 1.2.0
+﻿cff-version: 1.2.0
 message: "If you use BARG-CC in your research, please cite this software and the specific version used."
-title: "BARG-CC: Python Software for Reliability-Aware Multi-View Clustering and Conditional Stability Certification"
+title: "BARG-CC: Python Software for Reliability-Aware Multi-View Clustering and Numerically Verified Conditional Stability Audits"
 type: software
 
 authors:
   - family-names: Ray
     given-names: Debmalya
 
-version: "0.1.4"
-
+version: "0.1.5"
+date-released: 2026-12-07
 license: MIT
 
 repository-code: "https://github.com/DebmalyaRay9989/BARG_CC_Research_Software"
 
-url: "https://github.com/DebmalyaRay9989/BARG_CC_Research_Software"
+url: "https://pypi.org/project/bargcc/0.1.5/"
 
 abstract: >-
   BARG-CC is an open-source Python research software package
   for reliability-aware multi-view clustering, availability-masked
-  reliability gating, multi-view feature fusion, conditional
-  stability certification and fail-closed decision selection.
-  The software includes a PyTorch neural reference implementation,
-  command-line interfaces, automated tests and reproducible
-  computational experiments for uncertainty-aware multi-view learning.
+  reliability gating, dimension-balanced feature fusion and
+  numerically verified conditional stability certification.
+  The software incorporates conservative perturbation bounds,
+  exact rational arithmetic, optimized dyadic-integer certification,
+  hybrid interval filtering and exact arithmetic fallback.
+  It includes command-line interfaces, a PyTorch neural reference
+  implementation, automated regression tests and reproducible
+  computational experiments. Certification remains conditional
+  on fixed embeddings, availability masks, centroids and valid
+  displacement bounds.
 
 keywords:
   - Artificial Intelligence
   - Machine Learning
-  - Deep Learning
   - Multi-View Clustering
   - Reliability-Aware Learning
   - Conditional Stability Certification
+  - Exact Arithmetic
+  - Interval Arithmetic
+  - Numerical Verification
   - Uncertainty Quantification
-  - Neural Networks
   - Scientific Computing
   - Reproducible Research
   - Research Software
   - Python
-

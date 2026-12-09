@@ -1,0 +1,101 @@
+{
+  "seed": 42,
+  "repetitions": 5,
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "source_sha256": {
+    "bargcc.hybrid": "9028efab0b35f35c2caac56d08e3f28ed702d969c817cf007190926e8fa7dc94",
+    "bargcc.exact_integer": "8883f2a81778aaeb3565a8b25ca1ceb611bdb9b0a78845cb9436cf73aa8b262a"
+  },
+  "results": [
+    {
+      "samples": 100,
+      "dimensions": 24,
+      "centroids": 4,
+      "integer_ms": 2.561508999860962,
+      "hybrid_ms": 0.45978199977980694,
+      "speedup": 5.571138063446781,
+      "certification_disagreements": 0,
+      "label_disagreements": 0,
+      "interval_rows": 100,
+      "exact_rows": 0,
+      "total_rows": 100,
+      "raw_timings_ms": {
+        "integer": [
+          2.484755999830668,
+          2.502841999557859,
+          2.7044409998779884,
+          2.561508999860962,
+          2.8515189997051493
+        ],
+        "hybrid": [
+          0.45978199977980694,
+          0.5899549996684073,
+          0.43989200003125006,
+          0.457758999800717,
+          0.5065719997219276
+        ]
+      }
+    },
+    {
+      "samples": 300,
+      "dimensions": 64,
+      "centroids": 4,
+      "integer_ms": 17.585042000064277,
+      "hybrid_ms": 2.6903999996648054,
+      "speedup": 6.5362184070231875,
+      "certification_disagreements": 0,
+      "label_disagreements": 0,
+      "interval_rows": 300,
+      "exact_rows": 0,
+      "total_rows": 300,
+      "raw_timings_ms": {
+        "integer": [
+          17.15149899973767,
+          16.819767000015418,
+          18.433820000609558,
+          17.585042000064277,
+          18.129660000340664
+        ],
+        "hybrid": [
+          2.6903999996648054,
+          2.586556000096607,
+          2.7648810000755475,
+          2.5854749992504367,
+          2.9724079995503416
+        ]
+      }
+    },
+    {
+      "samples": 1000,
+      "dimensions": 169,
+      "centroids": 4,
+      "integer_ms": 165.56773200045427,
+      "hybrid_ms": 32.74959700047475,
+      "speedup": 5.055565477586003,
+      "certification_disagreements": 0,
+      "label_disagreements": 0,
+      "interval_rows": 1000,
+      "exact_rows": 0,
+      "total_rows": 1000,
+      "raw_timings_ms": {
+        "integer": [
+          150.45396100049402,
+          166.60376800064114,
+          162.66744099993957,
+          165.56773200045427,
+          167.8132729994104
+        ],
+        "hybrid": [
+          28.892375000395987,
+          46.0046770003828,
+          32.74959700047475,
+          33.887861000039265,
+          29.00762700028281
+        ]
+      }
+    }
+  ],
+  "scope": "synthetic normal-scale data; no guarantee of universal speedup"
+}
