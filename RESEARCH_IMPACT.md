@@ -1,70 +1,164 @@
-\# Research Impact of BARG-CC
+
+
+\# BARG-CC — Research Impact and Scientific Validation
 
 
 
-\## Research problem
+\## 1. Research Motivation
 
 
 
-BARG-CC supports investigations into the relationship between reliability-aware feature fusion, incomplete multi-view observations, and conditional clustering stability.
+BARG-CC provides an open-source computational framework for reliability-aware multi-view clustering, conditional stability certification and numerical decision assurance.
 
 
 
-\## Demonstrated research applications
+The software addresses research challenges involving incomplete representations, feature reliability, perturbation analysis and numerical verification.
 
 
 
-The software has been applied to three research benchmarks:
+\## 2. Scientific Contributions
 
 
 
-\- Digits: controlled multi-view stability evaluation.
+\- Reliability-aware feature fusion.
 
-\- UCI Multiple Features: six-view clustering and stability evaluation.
+\- Bounded reliability gating.
 
-\- FUNSD: document entity clustering, simulated missingness, representation geometry and reliability-score sensitivity.
+\- Exact rational arithmetic certification.
 
+\- Dyadic integer numerical verification.
 
+\- Hybrid interval filtering and exact fallback.
 
-\## Research-driven software development
+\- Conservative perturbation bounds.
 
+\- Reproducible clustering experiments.
 
-
-The FUNSD geometry investigation identified unnecessary conservatism in the perturbation bound for observations with exactly one available view.
-
-
-
-This finding motivated the singleton-aware certification improvement introduced in version 0.1.4.
+\- Optional neural reference implementations.
 
 
 
-At 40% simulated missingness and a score-error radius of 0.20, recorded certification coverage increased from 18.59% to 39.26%, without changing recorded ARI or NMI.
+\## 3. Documented Experimental Evidence
 
 
 
-\## Scientific limitations
+| Metric | Recorded result |
+
+|---|---:|
+
+| Regression tests | 270 |
+
+| v0.1.6 statement coverage | 96.45% |
+
+| Archived experimental configurations | 80 |
+
+| Archived dataset decisions | 147,920 |
+
+| Certified decisions | 86,006 |
+
+| Certification coverage | 58.14% |
+
+| Boundary stress cases | 2,412 |
+
+| Direct rational boundary checks | 1,512 |
+
+| Reported numerical disagreements in boundary audit | 0 |
 
 
 
-FUNSD semantic clustering performance remains weak. Certification coverage measures conditional assignment stability rather than semantic correctness.
+\## 4. Research Applications
 
 
 
-Reliability scores used in the controlled corruption experiments do not constitute empirically calibrated OCR confidence.
+The repository contains experimental workflows involving:
 
 
 
-The guarantees require fixed availability masks, frozen feature representations and fixed centroids.
+\- Multiple Features (MFEAT) dataset.
+
+\- FUNSD document understanding dataset.
+
+\- Handwritten digits dataset.
+
+\- Controlled numerical boundary stress experiments.
 
 
 
-\## Reproducibility
+\## 5. Reproducibility
 
 
 
-Experimental implementations and recorded evidence are available in the examples and evidence directories.
+The software provides automated tests, experimental scripts, archived numerical evidence, documentation and installable Python distributions.
 
 
 
-The reported experiments constitute developer-led research use. Independent external adoption has not yet been established.
+Archived dataset summaries have been checked for consistency. This does not constitute independent replication of all experiments.
+
+
+
+\## 6. Research Software Availability
+
+
+
+GitHub:
+
+https://github.com/DebmalyaRay9989/BARG\_CC\_Research\_Software
+
+
+
+PyPI:
+
+https://pypi.org/project/bargcc/
+
+
+
+Verified installation:
+
+
+
+`pip install bargcc==0.1.6.post1`
+
+
+
+License: MIT.
+
+
+
+\## 7. Research Limitations
+
+
+
+Certification is conditional on the mathematical assumptions and representation constraints documented in the software.
+
+
+
+Numerical verification does not establish semantic clustering correctness or universal superiority over alternative clustering methods.
+
+
+
+\## 8. External Research Validation
+
+
+
+Independent research adoption, external citations and third-party replication will be documented when verified.
+
+
+
+\## 9. Author and Maintainer
+
+
+
+Debmalya Ray
+
+
+
+International Institute of Information Technology Bangalore (IIIT Bangalore), India.
+
+
+
+
+
+
+
+
 

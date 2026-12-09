@@ -45,6 +45,12 @@ Certification remains conditional on fixed feature representations, availability
 
 https://github.com/DebmalyaRay9989/BARG_CC_Research_Software
 
+## Research Impact and Validation
+
+See [Research Impact and Scientific Validation](RESEARCH_IMPACT.md)
+for experimental evidence, reproducibility information,
+scientific limitations and research applications.
+
 ## Author and Maintainer
 
 Debmalya Ray
