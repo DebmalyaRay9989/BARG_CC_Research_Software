@@ -1,0 +1,495 @@
+{
+  "bargcc": "0.1.6.post1",
+  "sklearn": "1.9.1",
+  "numpy": "2.4.6",
+  "python": "3.11.18",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "rho": 0.1,
+  "kappa": 1.0986122886681098,
+  "samples": 1797,
+  "dimensions_per_view": 32,
+  "seeds": [
+    11,
+    23,
+    37,
+    47,
+    59
+  ],
+  "repetitions": 3,
+  "clusters": 10,
+  "noise_sd": 0.75,
+  "corruption_probability": 0.3,
+  "scope": "Transductive synthetic corruption of Digits; oracle corruption flags, not learned reliability; timing includes fusion and KMeans, excludes metrics and input preparation; no certification benchmark.",
+  "summary": [
+    {
+      "scenario": "clean",
+      "method": "concatenation",
+      "mean_ari": 0.667974349161709,
+      "sd_ari": 0.0015414166115818699,
+      "mean_nmi": 0.7428978084048827,
+      "median_ms": 49.0360999974655
+    },
+    {
+      "scenario": "clean",
+      "method": "uniform_fusion",
+      "mean_ari": 0.667747617509436,
+      "sd_ari": 0.001843413978107858,
+      "mean_nmi": 0.7427655307976234,
+      "median_ms": 46.201000004657544
+    },
+    {
+      "scenario": "clean",
+      "method": "reliability_fusion",
+      "mean_ari": 0.667747617509436,
+      "sd_ari": 0.001843413978107858,
+      "mean_nmi": 0.7427655307976234,
+      "median_ms": 48.259800001687836
+    },
+    {
+      "scenario": "corrupted",
+      "method": "concatenation",
+      "mean_ari": 0.5691254761799767,
+      "sd_ari": 0.011315219725138315,
+      "mean_nmi": 0.6358556865276548,
+      "median_ms": 54.020300005504396
+    },
+    {
+      "scenario": "corrupted",
+      "method": "uniform_fusion",
+      "mean_ari": 0.5688923996915494,
+      "sd_ari": 0.01126383713973088,
+      "mean_nmi": 0.6356427259052265,
+      "median_ms": 52.82630000147037
+    },
+    {
+      "scenario": "corrupted",
+      "method": "reliability_fusion",
+      "mean_ari": 0.5172929073565379,
+      "sd_ari": 0.028656034888256635,
+      "mean_nmi": 0.6306882618640882,
+      "median_ms": 49.583300002268516
+    }
+  ],
+  "results": [
+    {
+      "seed": 11,
+      "scenario": "clean",
+      "method": "reliability_fusion",
+      "corrupted_rows": 0,
+      "ari": 0.6679566543568779,
+      "nmi": 0.7423844905513652,
+      "median_ms": 42.039599997224286,
+      "raw_ms": [
+        52.18329999479465,
+        41.90940000262344,
+        42.039599997224286
+      ]
+    },
+    {
+      "seed": 11,
+      "scenario": "clean",
+      "method": "concatenation",
+      "corrupted_rows": 0,
+      "ari": 0.6679566543568779,
+      "nmi": 0.7423844905513652,
+      "median_ms": 39.94260000035865,
+      "raw_ms": [
+        40.85720000148285,
+        39.94260000035865,
+        39.05469999881461
+      ]
+    },
+    {
+      "seed": 11,
+      "scenario": "clean",
+      "method": "uniform_fusion",
+      "corrupted_rows": 0,
+      "ari": 0.6679566543568779,
+      "nmi": 0.7423844905513652,
+      "median_ms": 40.23830000369344,
+      "raw_ms": [
+        40.730400003667455,
+        40.23830000369344,
+        39.157999999588355
+      ]
+    },
+    {
+      "seed": 11,
+      "scenario": "corrupted",
+      "method": "reliability_fusion",
+      "corrupted_rows": 560,
+      "ari": 0.5376901381055388,
+      "nmi": 0.6477491340679802,
+      "median_ms": 49.583300002268516,
+      "raw_ms": [
+        47.73360000399407,
+        50.31819999567233,
+        49.583300002268516
+      ]
+    },
+    {
+      "seed": 11,
+      "scenario": "corrupted",
+      "method": "concatenation",
+      "corrupted_rows": 560,
+      "ari": 0.5715826842402625,
+      "nmi": 0.6365668378453072,
+      "median_ms": 55.22670000209473,
+      "raw_ms": [
+        56.648199999472126,
+        55.22670000209473,
+        53.950900000927504
+      ]
+    },
+    {
+      "seed": 11,
+      "scenario": "corrupted",
+      "method": "uniform_fusion",
+      "corrupted_rows": 560,
+      "ari": 0.5704173017981263,
+      "nmi": 0.6355020347331658,
+      "median_ms": 52.82630000147037,
+      "raw_ms": [
+        52.82630000147037,
+        54.526400002941955,
+        49.213899997994304
+      ]
+    },
+    {
+      "seed": 23,
+      "scenario": "clean",
+      "method": "reliability_fusion",
+      "corrupted_rows": 0,
+      "ari": 0.6654907713706444,
+      "nmi": 0.742215172770058,
+      "median_ms": 50.149500006227754,
+      "raw_ms": [
+        47.78749999968568,
+        50.708899994788226,
+        50.149500006227754
+      ]
+    },
+    {
+      "seed": 23,
+      "scenario": "clean",
+      "method": "concatenation",
+      "corrupted_rows": 0,
+      "ari": 0.666624429632009,
+      "nmi": 0.7428765608063548,
+      "median_ms": 49.80519999662647,
+      "raw_ms": [
+        50.203099999635015,
+        49.45099999895319,
+        49.80519999662647
+      ]
+    },
+    {
+      "seed": 23,
+      "scenario": "clean",
+      "method": "uniform_fusion",
+      "corrupted_rows": 0,
+      "ari": 0.6654907713706444,
+      "nmi": 0.742215172770058,
+      "median_ms": 46.71799999778159,
+      "raw_ms": [
+        50.49280000093859,
+        46.54529999970691,
+        46.71799999778159
+      ]
+    },
+    {
+      "seed": 23,
+      "scenario": "corrupted",
+      "method": "reliability_fusion",
+      "corrupted_rows": 521,
+      "ari": 0.5470447186936311,
+      "nmi": 0.6546862579581602,
+      "median_ms": 49.0944999983185,
+      "raw_ms": [
+        48.485299994354136,
+        49.0944999983185,
+        50.578199996380135
+      ]
+    },
+    {
+      "seed": 23,
+      "scenario": "corrupted",
+      "method": "concatenation",
+      "corrupted_rows": 521,
+      "ari": 0.5495821020131609,
+      "nmi": 0.6290208846230763,
+      "median_ms": 48.62950000097044,
+      "raw_ms": [
+        49.32109999936074,
+        48.23949999990873,
+        48.62950000097044
+      ]
+    },
+    {
+      "seed": 23,
+      "scenario": "corrupted",
+      "method": "uniform_fusion",
+      "corrupted_rows": 521,
+      "ari": 0.5495821020131609,
+      "nmi": 0.6290208846230763,
+      "median_ms": 52.4855000039679,
+      "raw_ms": [
+        52.4855000039679,
+        56.321500000194646,
+        50.27669999981299
+      ]
+    },
+    {
+      "seed": 37,
+      "scenario": "clean",
+      "method": "uniform_fusion",
+      "corrupted_rows": 0,
+      "ari": 0.6705729932663766,
+      "nmi": 0.7464508843330858,
+      "median_ms": 43.16799999651266,
+      "raw_ms": [
+        44.021599998814054,
+        43.16799999651266,
+        42.76769999705721
+      ]
+    },
+    {
+      "seed": 37,
+      "scenario": "clean",
+      "method": "reliability_fusion",
+      "corrupted_rows": 0,
+      "ari": 0.6705729932663766,
+      "nmi": 0.7464508843330858,
+      "median_ms": 45.252100004290696,
+      "raw_ms": [
+        45.67320000205655,
+        45.10880000452744,
+        45.252100004290696
+      ]
+    },
+    {
+      "seed": 37,
+      "scenario": "clean",
+      "method": "concatenation",
+      "corrupted_rows": 0,
+      "ari": 0.6705729932663766,
+      "nmi": 0.7464508843330858,
+      "median_ms": 45.9843999997247,
+      "raw_ms": [
+        45.68909999943571,
+        45.9843999997247,
+        47.11049999605166
+      ]
+    },
+    {
+      "seed": 37,
+      "scenario": "corrupted",
+      "method": "uniform_fusion",
+      "corrupted_rows": 544,
+      "ari": 0.5707613006856577,
+      "nmi": 0.6373957111730555,
+      "median_ms": 52.66470000060508,
+      "raw_ms": [
+        56.02940000244416,
+        52.66470000060508,
+        52.5398999961908
+      ]
+    },
+    {
+      "seed": 37,
+      "scenario": "corrupted",
+      "method": "reliability_fusion",
+      "corrupted_rows": 544,
+      "ari": 0.494106979069649,
+      "nmi": 0.6113643530796931,
+      "median_ms": 57.33769999642391,
+      "raw_ms": [
+        57.31260000175098,
+        66.31680000282358,
+        57.33769999642391
+      ]
+    },
+    {
+      "seed": 37,
+      "scenario": "corrupted",
+      "method": "concatenation",
+      "corrupted_rows": 544,
+      "ari": 0.5707613006856577,
+      "nmi": 0.6373957111730555,
+      "median_ms": 54.020300005504396,
+      "raw_ms": [
+        54.22960000578314,
+        52.89679999987129,
+        54.020300005504396
+      ]
+    },
+    {
+      "seed": 47,
+      "scenario": "clean",
+      "method": "reliability_fusion",
+      "corrupted_rows": 0,
+      "ari": 0.6676508929255905,
+      "nmi": 0.7430504797246867,
+      "median_ms": 52.443200002016965,
+      "raw_ms": [
+        51.42300000443356,
+        52.443200002016965,
+        57.94370000512572
+      ]
+    },
+    {
+      "seed": 47,
+      "scenario": "clean",
+      "method": "concatenation",
+      "corrupted_rows": 0,
+      "ari": 0.6676508929255905,
+      "nmi": 0.7430504797246867,
+      "median_ms": 56.699200002185535,
+      "raw_ms": [
+        56.699200002185535,
+        61.80389999644831,
+        47.8815999958897
+      ]
+    },
+    {
+      "seed": 47,
+      "scenario": "clean",
+      "method": "uniform_fusion",
+      "corrupted_rows": 0,
+      "ari": 0.6676508929255905,
+      "nmi": 0.7430504797246867,
+      "median_ms": 51.3068000000203,
+      "raw_ms": [
+        53.2074999937322,
+        51.3068000000203,
+        48.514299996895716
+      ]
+    },
+    {
+      "seed": 47,
+      "scenario": "corrupted",
+      "method": "reliability_fusion",
+      "corrupted_rows": 501,
+      "ari": 0.5270746694226671,
+      "nmi": 0.6384947742434213,
+      "median_ms": 53.03280000225641,
+      "raw_ms": [
+        53.40019999857759,
+        52.99180000292836,
+        53.03280000225641
+      ]
+    },
+    {
+      "seed": 47,
+      "scenario": "corrupted",
+      "method": "concatenation",
+      "corrupted_rows": 501,
+      "ari": 0.577880936947376,
+      "nmi": 0.6419612346978473,
+      "median_ms": 52.58999999932712,
+      "raw_ms": [
+        53.01830000098562,
+        51.79320000024745,
+        52.58999999932712
+      ]
+    },
+    {
+      "seed": 47,
+      "scenario": "corrupted",
+      "method": "uniform_fusion",
+      "corrupted_rows": 501,
+      "ari": 0.577880936947376,
+      "nmi": 0.6419612346978473,
+      "median_ms": 56.92840000119759,
+      "raw_ms": [
+        57.91460000182269,
+        55.8965000018361,
+        56.92840000119759
+      ]
+    },
+    {
+      "seed": 59,
+      "scenario": "clean",
+      "method": "reliability_fusion",
+      "corrupted_rows": 0,
+      "ari": 0.6670667756276906,
+      "nmi": 0.7397266266089213,
+      "median_ms": 48.259800001687836,
+      "raw_ms": [
+        50.962799999979325,
+        48.259800001687836,
+        45.37510000227485
+      ]
+    },
+    {
+      "seed": 59,
+      "scenario": "clean",
+      "method": "concatenation",
+      "corrupted_rows": 0,
+      "ari": 0.6670667756276906,
+      "nmi": 0.7397266266089213,
+      "median_ms": 49.0360999974655,
+      "raw_ms": [
+        49.0360999974655,
+        52.17120000452269,
+        48.860899994906504
+      ]
+    },
+    {
+      "seed": 59,
+      "scenario": "clean",
+      "method": "uniform_fusion",
+      "corrupted_rows": 0,
+      "ari": 0.6670667756276906,
+      "nmi": 0.7397266266089213,
+      "median_ms": 46.201000004657544,
+      "raw_ms": [
+        50.395900005241856,
+        44.76970000541769,
+        46.201000004657544
+      ]
+    },
+    {
+      "seed": 59,
+      "scenario": "corrupted",
+      "method": "reliability_fusion",
+      "corrupted_rows": 536,
+      "ari": 0.48054803149120356,
+      "nmi": 0.6011467899711865,
+      "median_ms": 44.65600000548875,
+      "raw_ms": [
+        45.0773000047775,
+        42.50930000125663,
+        44.65600000548875
+      ]
+    },
+    {
+      "seed": 59,
+      "scenario": "corrupted",
+      "method": "concatenation",
+      "corrupted_rows": 536,
+      "ari": 0.575820357013426,
+      "nmi": 0.6343337642989877,
+      "median_ms": 55.52799999713898,
+      "raw_ms": [
+        55.05940000148257,
+        55.9138000025996,
+        55.52799999713898
+      ]
+    },
+    {
+      "seed": 59,
+      "scenario": "corrupted",
+      "method": "uniform_fusion",
+      "corrupted_rows": 536,
+      "ari": 0.575820357013426,
+      "nmi": 0.6343337642989877,
+      "median_ms": 60.22320000192849,
+      "raw_ms": [
+        60.22320000192849,
+        59.54669999482576,
+        63.20330000016838
+      ]
+    }
+  ]
+}
