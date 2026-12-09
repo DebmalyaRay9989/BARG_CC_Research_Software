@@ -33,6 +33,17 @@ theme:
 
 plugins:
   - search
+  - mkdocstrings:
+      default_handler: python
+      handlers:
+        python:
+          paths: [src]
+          options:
+            show_source: true
+            show_root_heading: true
+            show_signature_annotations: true
+            show_if_no_docstring: true
+            members_order: source
 
 markdown_extensions:
   - admonition
