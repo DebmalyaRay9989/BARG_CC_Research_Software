@@ -1,7 +1,10 @@
-cff-version: 1.2.0
+
+version: "0.1.6.post1"
 message: "If you use BARG-CC in your research, please cite this software and the specific version used."
 title: "BARG-CC: Python Software for Reliability-Aware Multi-View Clustering and Numerically Verified Conditional Stability Audits"
-type: software
+date-released: "2026-12-09"
+repository-code: "https://github.com/DebmalyaRay9989/BARG_CC_Research_Software"
+url: "https://pypi.org/project/bargcc/0.1.6.post1/"
 
 authors:
   - family-names: Ray
