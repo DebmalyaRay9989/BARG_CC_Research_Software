@@ -1,4 +1,4 @@
-﻿site_name: BARG-CC Research Software
+site_name: BARG-CC Research Software
 site_description: Reliability-aware multi-view clustering and exact numerical certification
 site_author: Debmalya Ray
 
@@ -50,16 +50,5 @@ markdown_extensions:
   - tables
   - toc:
       permalink: true
-
-Tutorials:
-  - Overview: tutorials/index.md
-  - Getting Started: tutorials/01-quickstart.md
-  - Digits Stability Audit: tutorials/02-digits.md
-  - Exact Integer Certification: tutorials/03-exact-integer.md
-  - Hybrid Certification: tutorials/04-hybrid.md
-  - Boundary Stress Testing: tutorials/05-boundary.md
-  - MFEAT Research Audit: tutorials/06-mfeat.md
-  - FUNSD Research Audit: tutorials/07-funsd.md
-  - Neural Reference: tutorials/08-neural.md
 
 copyright: Copyright 2026 Debmalya Ray | MIT License
