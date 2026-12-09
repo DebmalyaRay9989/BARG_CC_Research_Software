@@ -1,0 +1,128 @@
+{
+  "version": "0.1.6.post1",
+  "python": "3.11.18",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "2.4.6",
+  "seed": 42,
+  "repetitions": 3,
+  "metric": "Peak Python-traced memory, not total RSS",
+  "results": [
+    {
+      "method": "rational",
+      "samples": 100,
+      "dimensions": 24,
+      "centroids": 4,
+      "median_peak_traced_mib": 0.01999187469482422,
+      "raw_peak_traced_mib": [
+        0.02002239227294922,
+        0.01999187469482422,
+        0.01999187469482422
+      ],
+      "numerical_agreement": true
+    },
+    {
+      "method": "integer",
+      "samples": 100,
+      "dimensions": 24,
+      "centroids": 4,
+      "median_peak_traced_mib": 0.021663665771484375,
+      "raw_peak_traced_mib": [
+        0.021663665771484375,
+        0.021663665771484375,
+        0.021663665771484375
+      ],
+      "numerical_agreement": true
+    },
+    {
+      "method": "hybrid",
+      "samples": 100,
+      "dimensions": 24,
+      "centroids": 4,
+      "median_peak_traced_mib": 0.36905670166015625,
+      "raw_peak_traced_mib": [
+        0.36978912353515625,
+        0.36905670166015625,
+        0.36905670166015625
+      ],
+      "numerical_agreement": true
+    },
+    {
+      "method": "rational",
+      "samples": 300,
+      "dimensions": 64,
+      "centroids": 4,
+      "median_peak_traced_mib": 0.04920482635498047,
+      "raw_peak_traced_mib": [
+        0.04920482635498047,
+        0.04920482635498047,
+        0.04920482635498047
+      ],
+      "numerical_agreement": true
+    },
+    {
+      "method": "integer",
+      "samples": 300,
+      "dimensions": 64,
+      "centroids": 4,
+      "median_peak_traced_mib": 0.053924560546875,
+      "raw_peak_traced_mib": [
+        0.053924560546875,
+        0.053924560546875,
+        0.053924560546875
+      ],
+      "numerical_agreement": true
+    },
+    {
+      "method": "hybrid",
+      "samples": 300,
+      "dimensions": 64,
+      "centroids": 4,
+      "median_peak_traced_mib": 1.2740364074707031,
+      "raw_peak_traced_mib": [
+        1.2740364074707031,
+        1.2740364074707031,
+        1.2740364074707031
+      ],
+      "numerical_agreement": true
+    },
+    {
+      "method": "rational",
+      "samples": 1000,
+      "dimensions": 169,
+      "centroids": 4,
+      "median_peak_traced_mib": 0.16231727600097656,
+      "raw_peak_traced_mib": [
+        0.16231727600097656,
+        0.16231727600097656,
+        0.16231727600097656
+      ],
+      "numerical_agreement": true
+    },
+    {
+      "method": "integer",
+      "samples": 1000,
+      "dimensions": 169,
+      "centroids": 4,
+      "median_peak_traced_mib": 0.16246986389160156,
+      "raw_peak_traced_mib": [
+        0.16246986389160156,
+        0.16246986389160156,
+        0.16246986389160156
+      ],
+      "numerical_agreement": true
+    },
+    {
+      "method": "hybrid",
+      "samples": 1000,
+      "dimensions": 169,
+      "centroids": 4,
+      "median_peak_traced_mib": 3.3316879272460938,
+      "raw_peak_traced_mib": [
+        3.3316879272460938,
+        3.3316879272460938,
+        3.3316879272460938
+      ],
+      "numerical_agreement": true
+    }
+  ]
+}
