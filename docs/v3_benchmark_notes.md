@@ -1,4 +1,4 @@
-# V3 benchmark evidence (author review)
+# V3 benchmark
 
 This update preserves the existing BARG-CC 0.1.3 software code. It includes a new paper revision and research example/evidence, not a new PyPI distribution. The original results are copied verbatim. The aggregate and exploratory statistics are in `evidence/statistical_summary_v3.json`; SDs use n-1; paired t intervals are unadjusted, and Wilcoxon tests are exact two-sided. Five overlapping splits are not independent samples. The zero-radius checks and Digits platform replay must not be counted as independent new evidence.
 
