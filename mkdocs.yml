@@ -1,0 +1,43 @@
+﻿site_name: BARG-CC Research Software
+site_description: Reliability-aware multi-view clustering and exact numerical certification
+site_author: Debmalya Ray
+
+site_url: https://debmalyaray9989.github.io/BARG_CC_Research_Software/
+
+repo_url: https://github.com/DebmalyaRay9989/BARG_CC_Research_Software
+repo_name: BARG-CC Research Software
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+
+copyright: Copyright 2026 Debmalya Ray | MIT License
