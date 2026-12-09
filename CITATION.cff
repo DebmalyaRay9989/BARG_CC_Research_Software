@@ -7,13 +7,12 @@ authors:
   - family-names: Ray
     given-names: Debmalya
 
-version: "0.1.5"
-date-released: 2026-12-07
+version: "0.1.6"
 license: MIT
 
 repository-code: "https://github.com/DebmalyaRay9989/BARG_CC_Research_Software"
 
-url: "https://pypi.org/project/bargcc/0.1.5/"
+url: "https://pypi.org/project/bargcc/"
 
 abstract: >-
   BARG-CC is an open-source Python research software package
@@ -43,5 +42,3 @@ keywords:
   - Reproducible Research
   - Research Software
   - Python
-
-doi: "10.5281/zenodo.24997018"

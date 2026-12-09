@@ -1,5 +1,32 @@
 # Changelog
 
+## [0.1.6] - Development candidate
+
+### Added
+- 42 additional behavioral regression tests.
+- Extended validation of statistical selection and neural components.
+- Windows regression and statement coverage evidence.
+
+### Changed
+- Synchronized package, runtime and citation version metadata.
+- Increased regression suite from 228 to 270 tests.
+- Increased statement coverage from 90.65% to 96.45%.
+
+### Verified
+- All 270 regression tests passed on Windows.
+- No broken package dependencies.
+- Exact rational, dyadic integer and hybrid certification source
+  hashes match the archived v0.1.5 boundary audit.
+- Original boundary experiment driver hash verified.
+
+### Limitations
+- Certification remains conditional on fixed representations,
+  availability masks, centroids and valid displacement bounds.
+- Statement coverage does not establish mathematical correctness.
+- Final release approval and human verification remain outstanding.
+
+
+
 
 
 \[0.1.4] — Unreleased

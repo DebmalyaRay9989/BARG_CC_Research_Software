@@ -52,3 +52,62 @@ Compare replay counts, source hashes and decisions to the archived validated rep
 ## Official typesetting
 
 Back up the paper directory and copy `paper/` into your reviewed manuscript branch. Copy the new audit and review documentation separately. Compile using your existing JOSS draft PDF GitHub Actions workflow. The accompanying preview uses Pandoc/XeLaTeX and is not official JOSS typesetting. Verify the resulting artifact before merge.
+
+
+## BARG-CC v0.1.6 validation
+
+### Windows environment
+
+- Python: 3.11.18
+- NumPy: 2.4.6
+- Scikit-learn: 1.9.1
+- PyTorch: 2.15.0+cpu
+
+### Regression validation
+
+- Tests passed: 270
+- Failed tests: 0
+- Statement coverage: 96.45%
+- Covered statements: 516 of 535
+- Broken dependencies: 0
+
+### Boundary stress audit
+
+- Stress cases: 2412
+- Certified cases: 925
+- Uncertified cases: 1487
+- Exact fallback rows: 2412
+- Direct rational reference checks: 1512
+- Observed disagreements: 0
+
+### Evidence files
+
+- evidence/boundary_audit_v016_windows.json
+- evidence/test_results_windows_v016.txt
+- evidence/test_coverage_v016_windows.json
+
+### Source integrity
+
+The exact rational, dyadic integer and hybrid numerical
+modules matched the SHA-256 hashes recorded in the archived
+v0.1.5 Windows boundary audit. The experimental driver
+also matched its recorded SHA-256 hash.
+
+### Reproduction of regression results
+
+    python -m pip install -e ".[dev,torch]"
+    python -m pip install pytest-cov
+    python -m pip check
+    python -m pytest -q
+    python -m pytest --cov=bargcc --cov-report=term-missing
+
+### Limitations
+
+Archived MFEAT and FUNSD dataset summaries contain 147920
+decisions across 80 configurations. These summaries were
+checked for consistency but the complete dataset experiments
+have not been independently rerun for this release.
+
+Numerical agreement and test coverage do not establish
+universal correctness, semantic clustering superiority
+or independent research adoption.
