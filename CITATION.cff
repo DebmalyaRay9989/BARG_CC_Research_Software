@@ -1,4 +1,4 @@
-﻿cff-version: 1.2.0
+cff-version: 1.2.0
 message: "If you use BARG-CC in your research, please cite this software and the specific version used."
 title: "BARG-CC: Python Software for Reliability-Aware Multi-View Clustering and Numerically Verified Conditional Stability Audits"
 type: software
@@ -43,3 +43,5 @@ keywords:
   - Reproducible Research
   - Research Software
   - Python
+
+doi: "10.5281/zenodo.24997018"
