@@ -1,6 +1,7 @@
 [![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://debmalyaray9989.github.io/BARG_CC_Research_Software/)
 [![PyPI](https://img.shields.io/pypi/v/bargcc)](https://pypi.org/project/bargcc/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![Public PyPI Validation](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/workflows/public-package.yml/badge.svg)](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/workflows/public-package.yml)
 
 # BARG-CC — Reliability-Aware Multi-View Clustering and Numerical Certification
 
