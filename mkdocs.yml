@@ -52,3 +52,12 @@ markdown_extensions:
       permalink: true
 
 copyright: Copyright 2026 Debmalya Ray | MIT License
+
+nav:
+  - BARG-CC Research Software: index.md
+  - BARG-CC API Reference: api-reference.md
+  - API guide: api.md
+  - Release checklist (not a certification of eligibility): release_checklist.md
+  - Research audit protocol: research_audit.md
+  - Scope and limitations: scope.md
+  - V3 benchmark: v3_benchmark_notes.md
