@@ -1,0 +1,449 @@
+{
+  "seed": 20261208,
+  "python": "3.11.18",
+  "numpy": "2.4.6",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "source_sha256": {
+    "bargcc.exact": "4cca51c6cf0f94e87e2a2be0f62f893525606df40139d41bc66092243244fa30",
+    "bargcc.exact_integer": "ec56deeec5d38785a58f07c2884f0a97329560c2826eaabd992e721e7b2a556d",
+    "bargcc.hybrid": "9ab7135bd4118b6c8c1237099f4a1d7fe2d594dc385b6625a2932badd7a96777"
+  },
+  "driver_sha256": "c116fa155f4547e1cd204a2855a3a4b31a4d833cb102070361a512a8e0d4af37",
+  "stress_cases": [
+    {
+      "name": "1d_boundary_2^-1000",
+      "rows": 300,
+      "certified": 100,
+      "comparisons": {
+        "integer_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "hybrid_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "exact_only_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "rational_vs_direct_1d": {
+          "certificates": 0,
+          "labels": 0
+        }
+      },
+      "interval_rows": 0,
+      "exact_rows": 300,
+      "total_rows": 300
+    },
+    {
+      "name": "1d_boundary_2^-500",
+      "rows": 300,
+      "certified": 100,
+      "comparisons": {
+        "integer_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "hybrid_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "exact_only_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "rational_vs_direct_1d": {
+          "certificates": 0,
+          "labels": 0
+        }
+      },
+      "interval_rows": 0,
+      "exact_rows": 300,
+      "total_rows": 300
+    },
+    {
+      "name": "1d_boundary_2^0",
+      "rows": 300,
+      "certified": 100,
+      "comparisons": {
+        "integer_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "hybrid_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "exact_only_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "rational_vs_direct_1d": {
+          "certificates": 0,
+          "labels": 0
+        }
+      },
+      "interval_rows": 0,
+      "exact_rows": 300,
+      "total_rows": 300
+    },
+    {
+      "name": "1d_boundary_2^500",
+      "rows": 300,
+      "certified": 100,
+      "comparisons": {
+        "integer_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "hybrid_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "exact_only_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "rational_vs_direct_1d": {
+          "certificates": 0,
+          "labels": 0
+        }
+      },
+      "interval_rows": 0,
+      "exact_rows": 300,
+      "total_rows": 300
+    },
+    {
+      "name": "1d_boundary_2^1000",
+      "rows": 300,
+      "certified": 100,
+      "comparisons": {
+        "integer_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "hybrid_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "exact_only_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "rational_vs_direct_1d": {
+          "certificates": 0,
+          "labels": 0
+        }
+      },
+      "interval_rows": 0,
+      "exact_rows": 300,
+      "total_rows": 300
+    },
+    {
+      "name": "ties_0x0.0000000000001p-1022",
+      "rows": 3,
+      "certified": 0,
+      "comparisons": {
+        "integer_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "hybrid_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "exact_only_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "rational_vs_direct_1d": {
+          "certificates": 0,
+          "labels": 0
+        }
+      },
+      "interval_rows": 0,
+      "exact_rows": 3,
+      "total_rows": 3
+    },
+    {
+      "name": "ties_0x1.0000000000000p+0",
+      "rows": 3,
+      "certified": 0,
+      "comparisons": {
+        "integer_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "hybrid_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "exact_only_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "rational_vs_direct_1d": {
+          "certificates": 0,
+          "labels": 0
+        }
+      },
+      "interval_rows": 0,
+      "exact_rows": 3,
+      "total_rows": 3
+    },
+    {
+      "name": "ties_0x1.0000000000000p+1000",
+      "rows": 3,
+      "certified": 0,
+      "comparisons": {
+        "integer_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "hybrid_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "exact_only_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "rational_vs_direct_1d": {
+          "certificates": 0,
+          "labels": 0
+        }
+      },
+      "interval_rows": 0,
+      "exact_rows": 3,
+      "total_rows": 3
+    },
+    {
+      "name": "overflow_threshold_and_distance",
+      "rows": 3,
+      "certified": 0,
+      "comparisons": {
+        "integer_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "hybrid_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "exact_only_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "rational_vs_direct_1d": {
+          "certificates": 0,
+          "labels": 0
+        }
+      },
+      "interval_rows": 0,
+      "exact_rows": 3,
+      "total_rows": 3
+    },
+    {
+      "name": "2d_near_boundary",
+      "rows": 300,
+      "certified": 143,
+      "comparisons": {
+        "integer_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "hybrid_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "exact_only_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        }
+      },
+      "interval_rows": 0,
+      "exact_rows": 300,
+      "total_rows": 300
+    },
+    {
+      "name": "9d_near_boundary",
+      "rows": 300,
+      "certified": 136,
+      "comparisons": {
+        "integer_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "hybrid_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "exact_only_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        }
+      },
+      "interval_rows": 0,
+      "exact_rows": 300,
+      "total_rows": 300
+    },
+    {
+      "name": "24d_near_boundary",
+      "rows": 300,
+      "certified": 146,
+      "comparisons": {
+        "integer_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "hybrid_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "exact_only_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        }
+      },
+      "interval_rows": 0,
+      "exact_rows": 300,
+      "total_rows": 300
+    }
+  ],
+  "timing_cases": [
+    {
+      "name": "controlled_fallback_0",
+      "rows": 512,
+      "certified": 512,
+      "comparisons": {
+        "integer_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "hybrid_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "exact_only_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        }
+      },
+      "interval_rows": 512,
+      "exact_rows": 0,
+      "total_rows": 512,
+      "raw_ms": {
+        "integer": [
+          10.1278000001912,
+          10.180200002650963,
+          10.216800001217052,
+          10.07720000052359,
+          10.049199998320546,
+          10.279999998601852,
+          9.609400000044843
+        ],
+        "hybrid": [
+          5.491999996593222,
+          5.353500000637723,
+          5.391899998357985,
+          5.300599998008693,
+          5.689699999493314,
+          5.375300002924632,
+          5.398699999204837
+        ]
+      },
+      "integer_ms": 10.1278000001912,
+      "hybrid_ms": 5.391899998357985
+    },
+    {
+      "name": "controlled_fallback_0.25",
+      "rows": 512,
+      "certified": 384,
+      "comparisons": {
+        "integer_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "hybrid_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "exact_only_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        }
+      },
+      "interval_rows": 384,
+      "exact_rows": 128,
+      "total_rows": 512,
+      "raw_ms": {
+        "integer": [
+          9.985699998651398,
+          9.91720000092755,
+          10.046800001873635,
+          8.840300000883872,
+          11.113799999293406,
+          8.815000001050066,
+          8.642799999506678
+        ],
+        "hybrid": [
+          7.729299999482464,
+          7.7003000005788635,
+          7.6685000021825545,
+          6.6490999997768085,
+          7.4838000000454485,
+          6.718399999954272,
+          6.904100002429914
+        ]
+      },
+      "integer_ms": 9.91720000092755,
+      "hybrid_ms": 7.4838000000454485
+    },
+    {
+      "name": "controlled_fallback_1",
+      "rows": 512,
+      "certified": 0,
+      "comparisons": {
+        "integer_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "hybrid_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        },
+        "exact_only_vs_rational": {
+          "certificates": 0,
+          "labels": 0
+        }
+      },
+      "interval_rows": 0,
+      "exact_rows": 512,
+      "total_rows": 512,
+      "raw_ms": {
+        "integer": [
+          8.734999999433057,
+          8.705699998245109,
+          8.967199999460718,
+          8.36449999769684,
+          8.455600000161212,
+          8.517899997968925,
+          9.101700001338031
+        ],
+        "hybrid": [
+          13.511000001017237,
+          13.632400001370115,
+          13.686099999176804,
+          13.024400002905168,
+          13.453499999741325,
+          13.775899999018293,
+          14.557299997250084
+        ]
+      },
+      "integer_ms": 8.705699998245109,
+      "hybrid_ms": 13.632400001370115
+    }
+  ],
+  "scope": "Synthetic stress cases; comparisons use shared predicate except direct 1D rational distances. Not independent dataset trials or a proof."
+}
