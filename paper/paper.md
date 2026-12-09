@@ -102,6 +102,48 @@ A new seeded stress audit of these archived modules evaluated 2,412 boundary, ti
 
 Hybrid execution is not universally faster: all-fallback workloads add interval overhead. The stress cases deliberately target difficult decisions and cannot estimate real-data error prevalence. The source and results accompany the review package. The new audit, `examples/audit_boundary_v015.py`, records module and driver hashes and raw timings; 162 archived integration tests also passed. Reproduction commands and dataset protocols are in `REPRODUCIBILITY_V5.md`. The [source repository](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software) is the intended home for these files; public v0.1.5 release and archival DOI remain unverified. These audits demonstrate a usable research workflow, not external adoption, independent replication or end-to-end floating-point assurance. Sustained public development and human verification remain necessary before submission.
 
+## Release validation for v0.1.6
+
+The v0.1.6 development candidate extends the automated
+regression suite from 228 to 270 tests. All 270 tests
+passed in the Windows validation environment, with
+96.45% statement coverage (516 of 535 statements).
+
+SHA-256 verification confirmed byte-for-byte agreement
+of the rational, dyadic integer and hybrid certification
+modules and the experimental driver with the sources
+recorded in the archived v0.1.5 Windows boundary audit.
+
+The v0.1.6 boundary audit evidence contains 2,412
+stress cases, including 1,512 direct one-dimensional
+rational reference comparisons. All stress cases
+required exact arithmetic fallback.
+
+| Validation metric | Result |
+|:---|---:|
+| Passing regression tests | 270 |
+| Statement coverage | 96.45% |
+| Boundary stress cases | 2,412 |
+| Certified stress cases | 925 |
+| Uncertified stress cases | 1,487 |
+| Exact fallback rows | 2,412 |
+| Direct rational reference checks | 1,512 |
+| Observed numerical disagreements | 0 |
+
+The archived MFEAT and FUNSD experiments contain
+147,920 decisions across 80 configurations, including
+86,006 certified decisions and 640 rational subset
+reference checks.
+
+The archived dataset summaries were checked for
+consistency but the complete dataset experiments have
+not been independently reproduced for v0.1.6.
+
+These findings establish observed numerical agreement
+under the evaluated conditions. They do not establish
+universal correctness, semantic clustering superiority
+or independent research adoption.
+
 # AI usage disclosure
 
 OpenAI ChatGPT assisted with software organization, code and test development, numerical predicates, interval and integer implementations, conservative-bound routines, experimental drivers, documentation, analysis and manuscript drafting. The developer's local execution reported passing regression tests and automated evidence checks. The draft uses the supplied Windows validation summary and archived sources rather than replaying the full dataset experiments. ChatGPT (GPT-6.2) also prepared the revised figure, API example, new stress audit, timing analysis and reproducibility instructions. The authors must personally verify the mathematics, implementation, evidence, references and licensing, confirm all AI tools and model versions used, and document their substantive human contributions before submission. Completion of independent human verification is not asserted here.
