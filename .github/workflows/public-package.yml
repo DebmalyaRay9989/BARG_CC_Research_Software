@@ -1,0 +1,51 @@
+﻿name: Public PyPI Package Validation
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/public-package.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.10", "3.11", "3.12"]
+
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - name: Checkout published release
+        uses: actions/checkout@v4
+        with:
+          ref: v0.1.6.post1
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install published package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install --no-cache-dir --index-url https://pypi.org/simple/ bargcc==0.1.6.post1
+          python -m pip check
+
+      - name: Verify installed version
+        working-directory: ${{ runner.temp }}
+        run: |
+          python -I -c "import bargcc; import importlib.metadata as m; assert bargcc.__version__ == m.version('bargcc') == '0.1.6.post1'; print(bargcc.__file__)"
+
+      - name: Execute quickstart
+        working-directory: ${{ runner.temp }}
+        run: python -I "${{ github.workspace }}/examples/quickstart.py"
+
+      - name: Execute digits stability audit
+        working-directory: ${{ runner.temp }}
+        run: python -I "${{ github.workspace }}/examples/digits_stability_audit.py"
