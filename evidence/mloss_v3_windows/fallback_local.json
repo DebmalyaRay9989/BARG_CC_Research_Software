@@ -1,0 +1,1146 @@
+{
+  "mode": "installed pinned distribution",
+  "tag": "v0.1.6.post1",
+  "module_git_blob_sha1": {
+    "exact": "7f2716c9f850e5b0baa4e1cc3a807b81ea5765a1",
+    "exact_integer": "e3ee10bbd0ec5b6d441e4dc4e73e8160aa342999",
+    "hybrid": "1c697a9ab5d68417c6b3281d51841b24881270e5"
+  },
+  "module_raw_git_blob_sha1": {
+    "exact": "628e311765c4d490fee35ef5d9d93f0985749bc8",
+    "exact_integer": "3b9461cfb900b786b139f856f91a250c6afd4beb",
+    "hybrid": "296e4367f20dc8f66cdae49722f3c25a49386dfd"
+  },
+  "module_raw_sha256": {
+    "exact": "4cca51c6cf0f94e87e2a2be0f62f893525606df40139d41bc66092243244fa30",
+    "exact_integer": "ec56deeec5d38785a58f07c2884f0a97329560c2826eaabd992e721e7b2a556d",
+    "hybrid": "9ab7135bd4118b6c8c1237099f4a1d7fe2d594dc385b6625a2932badd7a96777"
+  },
+  "module_line_endings": {
+    "exact": "CRLF",
+    "exact_integer": "CRLF",
+    "hybrid": "CRLF"
+  },
+  "python": "3.11.18",
+  "numpy": "2.4.6",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+  "seed": 20261210,
+  "timing_repeats": 5,
+  "memory_repeats": 3,
+  "memory_metric": "Python tracemalloc, not RSS",
+  "scope": "Artificial two-centroid workload; timing specific to this host; near-zero and exact-tie rows stress dyadic exponent range; not a general speedup claim.",
+  "threshold_checks": 3,
+  "results": [
+    {
+      "n": 256,
+      "d": 1,
+      "requested_fallback_fraction": 0,
+      "interval_rows": 256,
+      "exact_rows": 0,
+      "total_rows": 256,
+      "certified": 256,
+      "raw_ms": {
+        "rational": [
+          5.1665,
+          4.8111,
+          5.1298,
+          5.1309,
+          5.4166
+        ],
+        "integer": [
+          0.9527,
+          1.4219,
+          0.9568,
+          0.9983,
+          1.0203
+        ],
+        "hybrid": [
+          0.1407,
+          0.1376,
+          0.1377,
+          0.1267,
+          0.1668
+        ],
+        "hybrid_filter_off": [
+          0.9445,
+          0.9386,
+          0.971,
+          0.9389,
+          0.9177
+        ]
+      },
+      "median_ms": {
+        "rational": 5.1309,
+        "integer": 0.9983,
+        "hybrid": 0.1377,
+        "hybrid_filter_off": 0.9389
+      },
+      "raw_peak_traced_mib": {
+        "rational": [
+          0.016571044921875,
+          0.016571044921875,
+          0.016571044921875
+        ],
+        "integer": [
+          0.02825927734375,
+          0.02825927734375,
+          0.02825927734375
+        ],
+        "hybrid": [
+          0.02951812744140625,
+          0.02951812744140625,
+          0.02951812744140625
+        ],
+        "hybrid_filter_off": [
+          0.0338592529296875,
+          0.0338592529296875,
+          0.0338592529296875
+        ]
+      },
+      "median_peak_traced_mib": {
+        "rational": 0.016571044921875,
+        "integer": 0.02825927734375,
+        "hybrid": 0.02951812744140625,
+        "hybrid_filter_off": 0.0338592529296875
+      },
+      "decision_and_label_agreement": true
+    },
+    {
+      "n": 256,
+      "d": 1,
+      "requested_fallback_fraction": 0.25,
+      "interval_rows": 192,
+      "exact_rows": 64,
+      "total_rows": 256,
+      "certified": 234,
+      "raw_ms": {
+        "rational": [
+          6.4582,
+          6.3259,
+          6.4431,
+          6.4592,
+          6.3486
+        ],
+        "integer": [
+          1.1961,
+          1.1648,
+          1.2649,
+          1.2603,
+          1.177
+        ],
+        "hybrid": [
+          0.5719,
+          0.547,
+          0.5739,
+          0.5953,
+          0.5459
+        ],
+        "hybrid_filter_off": [
+          1.2142,
+          1.2146,
+          1.2474,
+          1.3157,
+          1.2048
+        ]
+      },
+      "median_ms": {
+        "rational": 6.4431,
+        "integer": 1.1961,
+        "hybrid": 0.5719,
+        "hybrid_filter_off": 1.2146
+      },
+      "raw_peak_traced_mib": {
+        "rational": [
+          0.020801544189453125,
+          0.020801544189453125,
+          0.020801544189453125
+        ],
+        "integer": [
+          0.0299835205078125,
+          0.0299835205078125,
+          0.0299835205078125
+        ],
+        "hybrid": [
+          0.033962249755859375,
+          0.033962249755859375,
+          0.033962249755859375
+        ],
+        "hybrid_filter_off": [
+          0.03558349609375,
+          0.03558349609375,
+          0.03558349609375
+        ]
+      },
+      "median_peak_traced_mib": {
+        "rational": 0.020801544189453125,
+        "integer": 0.0299835205078125,
+        "hybrid": 0.033962249755859375,
+        "hybrid_filter_off": 0.03558349609375
+      },
+      "decision_and_label_agreement": true
+    },
+    {
+      "n": 256,
+      "d": 1,
+      "requested_fallback_fraction": 0.5,
+      "interval_rows": 128,
+      "exact_rows": 128,
+      "total_rows": 256,
+      "certified": 213,
+      "raw_ms": {
+        "rational": [
+          6.0381,
+          5.9756,
+          6.0207,
+          6.1754,
+          6.0841
+        ],
+        "integer": [
+          1.087,
+          1.0773,
+          1.1392,
+          1.196,
+          1.1265
+        ],
+        "hybrid": [
+          0.7713,
+          0.7639,
+          0.8665,
+          0.835,
+          0.8065
+        ],
+        "hybrid_filter_off": [
+          1.099,
+          1.1101,
+          1.13,
+          1.1537,
+          1.1544
+        ]
+      },
+      "median_ms": {
+        "rational": 6.0381,
+        "integer": 1.1265,
+        "hybrid": 0.8065,
+        "hybrid_filter_off": 1.13
+      },
+      "raw_peak_traced_mib": {
+        "rational": [
+          0.020252227783203125,
+          0.020252227783203125,
+          0.020252227783203125
+        ],
+        "integer": [
+          0.0290374755859375,
+          0.0290374755859375,
+          0.0290374755859375
+        ],
+        "hybrid": [
+          0.036773681640625,
+          0.036773681640625,
+          0.036773681640625
+        ],
+        "hybrid_filter_off": [
+          0.034637451171875,
+          0.034637451171875,
+          0.034637451171875
+        ]
+      },
+      "median_peak_traced_mib": {
+        "rational": 0.020252227783203125,
+        "integer": 0.0290374755859375,
+        "hybrid": 0.036773681640625,
+        "hybrid_filter_off": 0.034637451171875
+      },
+      "decision_and_label_agreement": true
+    },
+    {
+      "n": 256,
+      "d": 1,
+      "requested_fallback_fraction": 0.75,
+      "interval_rows": 64,
+      "exact_rows": 192,
+      "total_rows": 256,
+      "certified": 192,
+      "raw_ms": {
+        "rational": [
+          6.683,
+          6.75,
+          7.1139,
+          6.8883,
+          6.9017
+        ],
+        "integer": [
+          1.2675,
+          1.2295,
+          1.3073,
+          1.26,
+          1.2832
+        ],
+        "hybrid": [
+          1.1445,
+          1.139,
+          1.1763,
+          1.174,
+          1.1468
+        ],
+        "hybrid_filter_off": [
+          1.2632,
+          1.3167,
+          1.2709,
+          1.2953,
+          1.2694
+        ]
+      },
+      "median_ms": {
+        "rational": 6.8883,
+        "integer": 1.2675,
+        "hybrid": 1.1468,
+        "hybrid_filter_off": 1.2709
+      },
+      "raw_peak_traced_mib": {
+        "rational": [
+          0.020709991455078125,
+          0.020709991455078125,
+          0.020709991455078125
+        ],
+        "integer": [
+          0.0298004150390625,
+          0.0298004150390625,
+          0.0298004150390625
+        ],
+        "hybrid": [
+          0.0440216064453125,
+          0.0440216064453125,
+          0.0440216064453125
+        ],
+        "hybrid_filter_off": [
+          0.035400390625,
+          0.035400390625,
+          0.035400390625
+        ]
+      },
+      "median_peak_traced_mib": {
+        "rational": 0.020709991455078125,
+        "integer": 0.0298004150390625,
+        "hybrid": 0.0440216064453125,
+        "hybrid_filter_off": 0.035400390625
+      },
+      "decision_and_label_agreement": true
+    },
+    {
+      "n": 256,
+      "d": 1,
+      "requested_fallback_fraction": 1,
+      "interval_rows": 0,
+      "exact_rows": 256,
+      "total_rows": 256,
+      "certified": 170,
+      "raw_ms": {
+        "rational": [
+          8.1308,
+          8.3655,
+          8.3713,
+          8.6307,
+          8.4188
+        ],
+        "integer": [
+          1.5566,
+          1.4723,
+          1.5598,
+          1.5581,
+          1.5466
+        ],
+        "hybrid": [
+          1.6809,
+          1.6291,
+          1.7616,
+          1.7128,
+          1.7049
+        ],
+        "hybrid_filter_off": [
+          1.5427,
+          1.5552,
+          1.5787,
+          1.6041,
+          1.5618
+        ]
+      },
+      "median_ms": {
+        "rational": 8.3713,
+        "integer": 1.5566,
+        "hybrid": 1.7049,
+        "hybrid_filter_off": 1.5618
+      },
+      "raw_peak_traced_mib": {
+        "rational": [
+          0.020755767822265625,
+          0.020755767822265625,
+          0.020755767822265625
+        ],
+        "integer": [
+          0.0298919677734375,
+          0.0298919677734375,
+          0.0298919677734375
+        ],
+        "hybrid": [
+          0.0508270263671875,
+          0.0508270263671875,
+          0.0508270263671875
+        ],
+        "hybrid_filter_off": [
+          0.035491943359375,
+          0.035491943359375,
+          0.035491943359375
+        ]
+      },
+      "median_peak_traced_mib": {
+        "rational": 0.020755767822265625,
+        "integer": 0.0298919677734375,
+        "hybrid": 0.0508270263671875,
+        "hybrid_filter_off": 0.035491943359375
+      },
+      "decision_and_label_agreement": true
+    },
+    {
+      "n": 256,
+      "d": 24,
+      "requested_fallback_fraction": 0,
+      "interval_rows": 256,
+      "exact_rows": 0,
+      "total_rows": 256,
+      "certified": 256,
+      "raw_ms": {
+        "rational": [
+          41.6029,
+          43.6387,
+          45.8149,
+          221.5177,
+          43.4031
+        ],
+        "integer": [
+          3.2809,
+          3.3144,
+          3.3263,
+          3.3293,
+          3.9165
+        ],
+        "hybrid": [
+          1.393,
+          1.3143,
+          1.544,
+          1.6188,
+          1.5975
+        ],
+        "hybrid_filter_off": [
+          3.3186,
+          3.3246,
+          3.6169,
+          3.4012,
+          3.9625
+        ]
+      },
+      "median_ms": {
+        "rational": 43.6387,
+        "integer": 3.3263,
+        "hybrid": 1.544,
+        "hybrid_filter_off": 3.4012
+      },
+      "raw_peak_traced_mib": {
+        "rational": [
+          0.009242057800292969,
+          0.009242057800292969,
+          0.009242057800292969
+        ],
+        "integer": [
+          0.01074981689453125,
+          0.01074981689453125,
+          0.01074981689453125
+        ],
+        "hybrid": [
+          0.25417327880859375,
+          0.25417327880859375,
+          0.25417327880859375
+        ],
+        "hybrid_filter_off": [
+          0.03882026672363281,
+          0.03882026672363281,
+          0.03882026672363281
+        ]
+      },
+      "median_peak_traced_mib": {
+        "rational": 0.009242057800292969,
+        "integer": 0.01074981689453125,
+        "hybrid": 0.25417327880859375,
+        "hybrid_filter_off": 0.03882026672363281
+      },
+      "decision_and_label_agreement": true
+    },
+    {
+      "n": 256,
+      "d": 24,
+      "requested_fallback_fraction": 0.25,
+      "interval_rows": 192,
+      "exact_rows": 64,
+      "total_rows": 256,
+      "certified": 234,
+      "raw_ms": {
+        "rational": [
+          49.5326,
+          58.7106,
+          51.2075,
+          53.2788,
+          52.7977
+        ],
+        "integer": [
+          4.2751,
+          4.1232,
+          3.6716,
+          5.0677,
+          4.1304
+        ],
+        "hybrid": [
+          2.9189,
+          2.8411,
+          2.4671,
+          3.7198,
+          2.8761
+        ],
+        "hybrid_filter_off": [
+          4.3977,
+          4.1614,
+          3.6421,
+          4.9335,
+          4.1441
+        ]
+      },
+      "median_ms": {
+        "rational": 52.7977,
+        "integer": 4.1304,
+        "hybrid": 2.8761,
+        "hybrid_filter_off": 4.1614
+      },
+      "raw_peak_traced_mib": {
+        "rational": [
+          0.012813568115234375,
+          0.012813568115234375,
+          0.012813568115234375
+        ],
+        "integer": [
+          0.012447357177734375,
+          0.012447357177734375,
+          0.012447357177734375
+        ],
+        "hybrid": [
+          0.259857177734375,
+          0.259857177734375,
+          0.259857177734375
+        ],
+        "hybrid_filter_off": [
+          0.040325164794921875,
+          0.040325164794921875,
+          0.040325164794921875
+        ]
+      },
+      "median_peak_traced_mib": {
+        "rational": 0.012813568115234375,
+        "integer": 0.012447357177734375,
+        "hybrid": 0.259857177734375,
+        "hybrid_filter_off": 0.040325164794921875
+      },
+      "decision_and_label_agreement": true
+    },
+    {
+      "n": 256,
+      "d": 24,
+      "requested_fallback_fraction": 0.5,
+      "interval_rows": 128,
+      "exact_rows": 128,
+      "total_rows": 256,
+      "certified": 213,
+      "raw_ms": {
+        "rational": [
+          46.379,
+          48.1955,
+          49.7293,
+          47.7145,
+          44.8794
+        ],
+        "integer": [
+          3.738,
+          3.7649,
+          3.6473,
+          4.0328,
+          3.7174
+        ],
+        "hybrid": [
+          3.5194,
+          3.4675,
+          3.2921,
+          3.9929,
+          3.4285
+        ],
+        "hybrid_filter_off": [
+          3.8102,
+          3.8039,
+          3.9266,
+          3.759,
+          3.6814
+        ]
+      },
+      "median_ms": {
+        "rational": 47.7145,
+        "integer": 3.738,
+        "hybrid": 3.4675,
+        "hybrid_filter_off": 3.8039
+      },
+      "raw_peak_traced_mib": {
+        "rational": [
+          0.012813568115234375,
+          0.012813568115234375,
+          0.012813568115234375
+        ],
+        "integer": [
+          0.012447357177734375,
+          0.012447357177734375,
+          0.012447357177734375
+        ],
+        "hybrid": [
+          0.26015758514404297,
+          0.26015758514404297,
+          0.26015758514404297
+        ],
+        "hybrid_filter_off": [
+          0.040325164794921875,
+          0.040325164794921875,
+          0.040325164794921875
+        ]
+      },
+      "median_peak_traced_mib": {
+        "rational": 0.012813568115234375,
+        "integer": 0.012447357177734375,
+        "hybrid": 0.26015758514404297,
+        "hybrid_filter_off": 0.040325164794921875
+      },
+      "decision_and_label_agreement": true
+    },
+    {
+      "n": 256,
+      "d": 24,
+      "requested_fallback_fraction": 0.75,
+      "interval_rows": 64,
+      "exact_rows": 192,
+      "total_rows": 256,
+      "certified": 192,
+      "raw_ms": {
+        "rational": [
+          46.076,
+          44.5935,
+          46.039,
+          47.0297,
+          46.9156
+        ],
+        "integer": [
+          3.601,
+          3.9838,
+          3.7828,
+          4.0175,
+          3.851
+        ],
+        "hybrid": [
+          4.2531,
+          4.6992,
+          4.3558,
+          4.5147,
+          4.4914
+        ],
+        "hybrid_filter_off": [
+          3.9005,
+          4.1883,
+          3.888,
+          3.8691,
+          4.0664
+        ]
+      },
+      "median_ms": {
+        "rational": 46.076,
+        "integer": 3.851,
+        "hybrid": 4.4914,
+        "hybrid_filter_off": 3.9005
+      },
+      "raw_peak_traced_mib": {
+        "rational": [
+          0.012813568115234375,
+          0.012813568115234375,
+          0.012813568115234375
+        ],
+        "integer": [
+          0.012447357177734375,
+          0.012447357177734375,
+          0.012447357177734375
+        ],
+        "hybrid": [
+          0.26041507720947266,
+          0.26041507720947266,
+          0.26041507720947266
+        ],
+        "hybrid_filter_off": [
+          0.040325164794921875,
+          0.040325164794921875,
+          0.040325164794921875
+        ]
+      },
+      "median_peak_traced_mib": {
+        "rational": 0.012813568115234375,
+        "integer": 0.012447357177734375,
+        "hybrid": 0.26041507720947266,
+        "hybrid_filter_off": 0.040325164794921875
+      },
+      "decision_and_label_agreement": true
+    },
+    {
+      "n": 256,
+      "d": 24,
+      "requested_fallback_fraction": 1,
+      "interval_rows": 0,
+      "exact_rows": 256,
+      "total_rows": 256,
+      "certified": 170,
+      "raw_ms": {
+        "rational": [
+          48.2214,
+          48.1632,
+          48.2534,
+          48.4971,
+          49.523
+        ],
+        "integer": [
+          3.9711,
+          4.0306,
+          4.0512,
+          4.0554,
+          3.9504
+        ],
+        "hybrid": [
+          5.4382,
+          5.3931,
+          5.4484,
+          5.4656,
+          5.4838
+        ],
+        "hybrid_filter_off": [
+          4.0576,
+          4.0684,
+          4.1264,
+          4.0976,
+          4.0635
+        ]
+      },
+      "median_ms": {
+        "rational": 48.2534,
+        "integer": 4.0306,
+        "hybrid": 5.4484,
+        "hybrid_filter_off": 4.0684
+      },
+      "raw_peak_traced_mib": {
+        "rational": [
+          0.012813568115234375,
+          0.012813568115234375,
+          0.012813568115234375
+        ],
+        "integer": [
+          0.012447357177734375,
+          0.012447357177734375,
+          0.012447357177734375
+        ],
+        "hybrid": [
+          0.26068115234375,
+          0.26068115234375,
+          0.26068115234375
+        ],
+        "hybrid_filter_off": [
+          0.040325164794921875,
+          0.040325164794921875,
+          0.040325164794921875
+        ]
+      },
+      "median_peak_traced_mib": {
+        "rational": 0.012813568115234375,
+        "integer": 0.012447357177734375,
+        "hybrid": 0.26068115234375,
+        "hybrid_filter_off": 0.040325164794921875
+      },
+      "decision_and_label_agreement": true
+    },
+    {
+      "n": 256,
+      "d": 64,
+      "requested_fallback_fraction": 0,
+      "interval_rows": 256,
+      "exact_rows": 0,
+      "total_rows": 256,
+      "certified": 256,
+      "raw_ms": {
+        "rational": [
+          104.5988,
+          108.642,
+          115.5533,
+          118.7352,
+          112.5156
+        ],
+        "integer": [
+          7.2958,
+          7.1614,
+          9.0623,
+          8.3506,
+          7.1959
+        ],
+        "hybrid": [
+          3.3303,
+          3.1695,
+          3.435,
+          3.753,
+          3.3165
+        ],
+        "hybrid_filter_off": [
+          7.6699,
+          7.6184,
+          7.6471,
+          8.8422,
+          7.3289
+        ]
+      },
+      "median_ms": {
+        "rational": 112.5156,
+        "integer": 7.2958,
+        "hybrid": 3.3303,
+        "hybrid_filter_off": 7.6471
+      },
+      "raw_peak_traced_mib": {
+        "rational": [
+          0.01779460906982422,
+          0.01779460906982422,
+          0.01779460906982422
+        ],
+        "integer": [
+          0.02130889892578125,
+          0.02130889892578125,
+          0.02130889892578125
+        ],
+        "hybrid": [
+          0.6447525024414062,
+          0.6447525024414062,
+          0.6447525024414062
+        ],
+        "hybrid_filter_off": [
+          0.09131050109863281,
+          0.09131050109863281,
+          0.09131050109863281
+        ]
+      },
+      "median_peak_traced_mib": {
+        "rational": 0.01779460906982422,
+        "integer": 0.02130889892578125,
+        "hybrid": 0.6447525024414062,
+        "hybrid_filter_off": 0.09131050109863281
+      },
+      "decision_and_label_agreement": true
+    },
+    {
+      "n": 256,
+      "d": 64,
+      "requested_fallback_fraction": 0.25,
+      "interval_rows": 192,
+      "exact_rows": 64,
+      "total_rows": 256,
+      "certified": 234,
+      "raw_ms": {
+        "rational": [
+          125.3204,
+          111.2822,
+          120.5039,
+          120.7632,
+          112.7326
+        ],
+        "integer": [
+          8.6873,
+          7.1137,
+          7.1406,
+          8.4507,
+          7.2653
+        ],
+        "hybrid": [
+          6.4339,
+          5.1672,
+          5.5358,
+          6.2388,
+          5.4971
+        ],
+        "hybrid_filter_off": [
+          8.3594,
+          7.0675,
+          7.8608,
+          7.6079,
+          7.5385
+        ]
+      },
+      "median_ms": {
+        "rational": 120.5039,
+        "integer": 7.2653,
+        "hybrid": 5.5358,
+        "hybrid_filter_off": 7.6079
+      },
+      "raw_peak_traced_mib": {
+        "rational": [
+          0.019484519958496094,
+          0.019484519958496094,
+          0.019484519958496094
+        ],
+        "integer": [
+          0.022823333740234375,
+          0.022823333740234375,
+          0.022823333740234375
+        ],
+        "hybrid": [
+          0.6589813232421875,
+          0.6589813232421875,
+          0.6589813232421875
+        ],
+        "hybrid_filter_off": [
+          0.09131050109863281,
+          0.09131050109863281,
+          0.09131050109863281
+        ]
+      },
+      "median_peak_traced_mib": {
+        "rational": 0.019484519958496094,
+        "integer": 0.022823333740234375,
+        "hybrid": 0.6589813232421875,
+        "hybrid_filter_off": 0.09131050109863281
+      },
+      "decision_and_label_agreement": true
+    },
+    {
+      "n": 256,
+      "d": 64,
+      "requested_fallback_fraction": 0.5,
+      "interval_rows": 128,
+      "exact_rows": 128,
+      "total_rows": 256,
+      "certified": 213,
+      "raw_ms": {
+        "rational": [
+          213.4254,
+          133.7064,
+          580.3397,
+          473.1854,
+          154.2842
+        ],
+        "integer": [
+          9.2332,
+          9.1678,
+          56.56,
+          33.5143,
+          9.2401
+        ],
+        "hybrid": [
+          9.1904,
+          8.9865,
+          9.0057,
+          24.0923,
+          9.0072
+        ],
+        "hybrid_filter_off": [
+          9.2214,
+          9.3291,
+          9.3087,
+          57.4354,
+          8.9991
+        ]
+      },
+      "median_ms": {
+        "rational": 213.4254,
+        "integer": 9.2401,
+        "hybrid": 9.0072,
+        "hybrid_filter_off": 9.3087
+      },
+      "raw_peak_traced_mib": {
+        "rational": [
+          0.019484519958496094,
+          0.019484519958496094,
+          0.019484519958496094
+        ],
+        "integer": [
+          0.022823333740234375,
+          0.022823333740234375,
+          0.022823333740234375
+        ],
+        "hybrid": [
+          0.6591873168945312,
+          0.6591873168945312,
+          0.6591873168945312
+        ],
+        "hybrid_filter_off": [
+          0.09131050109863281,
+          0.09131050109863281,
+          0.09131050109863281
+        ]
+      },
+      "median_peak_traced_mib": {
+        "rational": 0.019484519958496094,
+        "integer": 0.022823333740234375,
+        "hybrid": 0.6591873168945312,
+        "hybrid_filter_off": 0.09131050109863281
+      },
+      "decision_and_label_agreement": true
+    },
+    {
+      "n": 256,
+      "d": 64,
+      "requested_fallback_fraction": 0.75,
+      "interval_rows": 64,
+      "exact_rows": 192,
+      "total_rows": 256,
+      "certified": 192,
+      "raw_ms": {
+        "rational": [
+          180.7343,
+          136.5145,
+          137.9348,
+          125.3831,
+          237.7636
+        ],
+        "integer": [
+          9.6507,
+          9.5942,
+          8.6002,
+          9.269,
+          8.747
+        ],
+        "hybrid": [
+          11.6651,
+          11.5099,
+          11.6284,
+          11.3674,
+          15.1395
+        ],
+        "hybrid_filter_off": [
+          9.7439,
+          9.7763,
+          9.7378,
+          8.9986,
+          15.8666
+        ]
+      },
+      "median_ms": {
+        "rational": 137.9348,
+        "integer": 9.269,
+        "hybrid": 11.6284,
+        "hybrid_filter_off": 9.7439
+      },
+      "raw_peak_traced_mib": {
+        "rational": [
+          0.019484519958496094,
+          0.019484519958496094,
+          0.019484519958496094
+        ],
+        "integer": [
+          0.022823333740234375,
+          0.022823333740234375,
+          0.022823333740234375
+        ],
+        "hybrid": [
+          0.6595220565795898,
+          0.6595220565795898,
+          0.6595220565795898
+        ],
+        "hybrid_filter_off": [
+          0.09131050109863281,
+          0.09131050109863281,
+          0.09131050109863281
+        ]
+      },
+      "median_peak_traced_mib": {
+        "rational": 0.019484519958496094,
+        "integer": 0.022823333740234375,
+        "hybrid": 0.6595220565795898,
+        "hybrid_filter_off": 0.09131050109863281
+      },
+      "decision_and_label_agreement": true
+    },
+    {
+      "n": 256,
+      "d": 64,
+      "requested_fallback_fraction": 1,
+      "interval_rows": 0,
+      "exact_rows": 256,
+      "total_rows": 256,
+      "certified": 170,
+      "raw_ms": {
+        "rational": [
+          144.196,
+          351.5672,
+          163.3966,
+          208.7093,
+          183.9576
+        ],
+        "integer": [
+          10.0942,
+          9.6171,
+          9.8811,
+          10.1098,
+          42.8629
+        ],
+        "hybrid": [
+          13.9797,
+          17.04,
+          12.8977,
+          14.254,
+          13.9822
+        ],
+        "hybrid_filter_off": [
+          9.7762,
+          64.1544,
+          9.523,
+          10.2127,
+          10.0425
+        ]
+      },
+      "median_ms": {
+        "rational": 183.9576,
+        "integer": 10.0942,
+        "hybrid": 13.9822,
+        "hybrid_filter_off": 10.0425
+      },
+      "raw_peak_traced_mib": {
+        "rational": [
+          0.019484519958496094,
+          0.019484519958496094,
+          0.019484519958496094
+        ],
+        "integer": [
+          0.022823333740234375,
+          0.022823333740234375,
+          0.022823333740234375
+        ],
+        "hybrid": [
+          0.6598052978515625,
+          0.6598052978515625,
+          0.6598052978515625
+        ],
+        "hybrid_filter_off": [
+          0.09131050109863281,
+          0.09131050109863281,
+          0.09131050109863281
+        ]
+      },
+      "median_peak_traced_mib": {
+        "rational": 0.019484519958496094,
+        "integer": 0.022823333740234375,
+        "hybrid": 0.6598052978515625,
+        "hybrid_filter_off": 0.09131050109863281
+      },
+      "decision_and_label_agreement": true
+    }
+  ]
+}
