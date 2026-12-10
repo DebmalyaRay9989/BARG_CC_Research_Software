@@ -12,7 +12,6 @@ The published package is v0.1.3; install with `python -m pip install bargcc==0.1
 
 Do not cite an unverified version DOI; confirm the Zenodo archive and add the actual DOI to citation metadata. Existing author names are retained pending contribution/consent checks. No assertion of completed human review, independent external uptake or JOSS eligibility is made.
 
-
 ## Experimental Benchmark Results
 
 The following results summarize the archived V3 experiments across five seeds.
@@ -61,4 +60,12 @@ Additional MLOSS benchmark evidence, including exact integer certification, hybr
 - [Public installation validation](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/blob/main/evidence/public_install_validation_v016_post1.txt)
 - [Research software repository](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software)
 
+<!-- bargcc-figures:coverage:start -->
 
+## Certification coverage figure
+
+![Certification coverage versus perturbation radius](assets/benchmarks/certification_coverage.svg)
+
+Mean ± sample standard deviation across five archived runs. Overlapping splits limit inferential interpretation; zero-radius checks are not independent new evidence.
+
+<!-- bargcc-figures:coverage:end -->
