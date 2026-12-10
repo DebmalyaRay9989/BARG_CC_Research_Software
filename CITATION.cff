@@ -1,37 +1,37 @@
-
-version: "0.1.6.post1"
+﻿cff-version: 1.2.0
+type: software
 message: "If you use BARG-CC in your research, please cite this software and the specific version used."
+
 title: "BARG-CC: Python Software for Reliability-Aware Multi-View Clustering and Numerically Verified Conditional Stability Audits"
-date-released: "2026-12-09"
-repository-code: "https://github.com/DebmalyaRay9989/BARG_CC_Research_Software"
-url: "https://pypi.org/project/bargcc/0.1.6.post1/"
 
 authors:
   - family-names: Ray
     given-names: Debmalya
 
-version: "0.1.6"
+version: "0.1.6.post1"
 date-released: "2026-12-09"
-doi: "10.5281/zenodo.25010392"
 license: MIT
 
 repository-code: "https://github.com/DebmalyaRay9989/BARG_CC_Research_Software"
 
-url: "https://pypi.org/project/bargcc/"
+repository-artifact: "https://pypi.org/project/bargcc/0.1.6.post1/"
+
+url: "https://debmalyaray9989.github.io/BARG_CC_Research_Software/"
 
 abstract: >-
   BARG-CC is an open-source Python research software package
-  for reliability-aware multi-view clustering, availability-masked
-  reliability gating, dimension-balanced feature fusion and
-  numerically verified conditional stability certification.
-  The software incorporates conservative perturbation bounds,
-  exact rational arithmetic, optimized dyadic-integer certification,
-  hybrid interval filtering and exact arithmetic fallback.
-  It includes command-line interfaces, a PyTorch neural reference
+  for reliability-aware multi-view clustering,
+  availability-masked reliability gating, dimension-balanced
+  feature fusion and numerically verified conditional
+  stability certification. The software incorporates
+  conservative perturbation bounds, exact rational arithmetic,
+  optimized dyadic-integer certification, hybrid interval
+  filtering and exact arithmetic fallback. It includes
+  command-line interfaces, a PyTorch neural reference
   implementation, automated regression tests and reproducible
   computational experiments. Certification remains conditional
-  on fixed embeddings, availability masks, centroids and valid
-  displacement bounds.
+  on fixed embeddings, availability masks, centroids and
+  valid displacement bounds.
 
 keywords:
   - Artificial Intelligence
