@@ -1,0 +1,3 @@
+parent_v36.zip -text -diff
+*.py text eol=lf
+requirements.txt text eol=lf
