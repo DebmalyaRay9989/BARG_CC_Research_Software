@@ -1,0 +1,79 @@
+name: BARG-CC V3.5.2 Linux benchmark
+"on":
+  push:
+    branches: [mloss-v352-linux-benchmark]
+    paths:
+      - '.github/workflows/bargcc-v352-linux.yml'
+      - 'benchmarks/v352-linux/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bargcc-v352-linux-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install released BARG-CC and dependencies
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/bargcc-v352"
+          python -m venv "$RUNNER_TEMP/bargcc-v352-venv"
+          PY="$RUNNER_TEMP/bargcc-v352-venv/bin/python"
+          "$PY" -m pip install -r benchmarks/v352-linux/requirements.txt 2>&1 | tee "$RUNNER_TEMP/bargcc-v352/install.log"
+          "$PY" -m pip check
+      - name: Execute original standalone benchmark and validate
+        run: |
+          set -euo pipefail
+          PY="$RUNNER_TEMP/bargcc-v352-venv/bin/python"
+          ROOT="$RUNNER_TEMP/bargcc-v352"
+          "$PY" -u benchmarks/v352-linux/Run_BARG_CC_V352.py --workspace "$ROOT" 2>&1 | tee "$ROOT/launcher.log"
+          shopt -s nullglob
+          archives=("$ROOT"/results_v352_real_*.zip)
+          if (( ${#archives[@]} != 1 )); then
+            echo "Expected exactly one validated real results archive" >&2
+            exit 1
+          fi
+          "$PY" benchmarks/v352-linux/Run_BARG_CC_V352.py --workspace "$ROOT" --validate "${archives[0]}"
+      - name: Upload validated scientific results
+        uses: actions/upload-artifact@v4
+        with:
+          name: BARG-CC-V352-Validated-Results
+          path: ${{ runner.temp }}/bargcc-v352/results_v352_real_*.zip
+          if-no-files-found: error
+          retention-days: 30
+      - name: Generate descriptive scientific analysis
+        run: |
+          set -euo pipefail
+          PY="$RUNNER_TEMP/bargcc-v352-venv/bin/python"
+          ROOT="$RUNNER_TEMP/bargcc-v352"
+          shopt -s nullglob
+          archives=("$ROOT"/results_v352_real_*.zip)
+          test "${#archives[@]}" -eq 1
+          "$PY" -u benchmarks/v352-linux/Analyze_BARG_CC_V352.py "${archives[0]}" --output "$ROOT/analysis" 2>&1 | tee "$ROOT/analysis.log"
+      - name: Upload analysis
+        uses: actions/upload-artifact@v4
+        with:
+          name: BARG-CC-V352-Scientific-Analysis
+          path: ${{ runner.temp }}/bargcc-v352/analysis/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Upload diagnostic logs
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: BARG-CC-V352-Diagnostic-Logs
+          path: ${{ runner.temp }}/bargcc-v352/*.log
+          if-no-files-found: warn
+          retention-days: 14
