@@ -1,0 +1,98 @@
+{
+  "protocol": "V3.5.2-checkpointed-disk-vocabulary",
+  "parent_v351_sha256": "71320e6677572914df44da77bedf6d31375c6049b42d567e2c63afbf9d5f2124",
+  "checkpoint_key": "b0f631a1a07c38b270c5605914e73fc92be17eea177eb1465564ce911a329f13",
+  "checkpoint_identity": {
+    "protocol": "V3.5.2-checkpointed-disk-vocabulary",
+    "script_sha256": "7c1caa2c7e8cf1d68fb23c5695f50125c2ff9d79317cb4aff3308450c34a149e",
+    "parent_sha256": "71320e6677572914df44da77bedf6d31375c6049b42d567e2c63afbf9d5f2124",
+    "train_text_sha256": "5e3825b7f6338afb2742dd4628d63c7c429c7aa777545d9495f7551c0c7734c6",
+    "test_text_sha256": "3fe5ebf3ee93d8752ca5c45af291b75434f7716f8e854c2f8df307982584cf86",
+    "test_label_sha256": "4ed619e7fa7949dc9802c8042405efe308822c5076cd25d7fae619d1442ce9ec",
+    "smoke": false,
+    "python": "3.11.18 (main, Oct 26 2026, 02:48:34) [GCC 13.3.0]",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1",
+    "joblib": "1.6.0",
+    "bargcc": "0.1.6.post1",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "pip_freeze_sha256": "dcc17da7df64ab0db9e40b495c822e36bd0d54fedfec15dfe406e12222b09b31"
+  },
+  "transform_batch_size": 64,
+  "original_script_sha256": "2039d9a058ee0700fade9a4f92ac553cbf8044c0fc22cddf94dfc4c28c41c735",
+  "dataset": "20newsgroups_all_categories",
+  "n_train": 11314,
+  "n_test": 7532,
+  "n_clusters": 20,
+  "train_text_sha256": "5e3825b7f6338afb2742dd4628d63c7c429c7aa777545d9495f7551c0c7734c6",
+  "test_text_sha256": "3fe5ebf3ee93d8752ca5c45af291b75434f7716f8e854c2f8df307982584cf86",
+  "test_label_sha256": "4ed619e7fa7949dc9802c8042405efe308822c5076cd25d7fae619d1442ce9ec",
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113
+  ],
+  "rho": 0.1,
+  "kappa_cap": 1.0986122886681098,
+  "scenarios": [
+    [
+      "clean",
+      null,
+      0.0
+    ],
+    [
+      "word_0.15",
+      "word",
+      0.15
+    ],
+    [
+      "word_0.35",
+      "word",
+      0.35
+    ],
+    [
+      "word_0.60",
+      "word",
+      0.6
+    ],
+    [
+      "char_0.15",
+      "char",
+      0.15
+    ],
+    [
+      "char_0.35",
+      "char",
+      0.35
+    ],
+    [
+      "char_0.60",
+      "char",
+      0.6
+    ]
+  ],
+  "methods": [
+    "word_only",
+    "char_only",
+    "uniform",
+    "gated_half",
+    "gated_full",
+    "shuffled_half"
+  ],
+  "primary_method": "gated_half",
+  "primary_comparator": "uniform",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "python": "3.11.18 (main, Oct 26 2026, 02:48:34) [GCC 13.3.0]",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "sklearn": "1.9.1",
+  "bargcc": "0.1.6.post1",
+  "bargcc_module": "/home/runner/work/_temp/bargcc-v352-venv/lib/python3.11/site-packages/bargcc/__init__.py",
+  "script_sha256": "7c1caa2c7e8cf1d68fb23c5695f50125c2ff9d79317cb4aff3308450c34a149e",
+  "scope": "Labels used only after prediction for ARI/NMI; cluster count from known benchmark categories. Train-only fitting; fixed clean-trained centroids per method; repeated seeds on same test set, not independent datasets. Corruption artificial; views derived from the same text. Retained projection energy percentile is a heuristic, not calibrated reliability. V3.5.1 uses disk-backed vocabulary counting and batched held-out transformation; floating-point equivalence is not guaranteed. Timings exclude text encoding and score computation; not end-to-end. Checkpointed runs may combine sessions/hosts; do not use as controlled timing evidence. No certification claim for changing feature blocks.",
+  "smoke": false
+}

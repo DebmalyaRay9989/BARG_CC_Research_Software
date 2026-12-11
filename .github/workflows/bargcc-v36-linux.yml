@@ -1,0 +1,67 @@
+name: BARG-CC V3.6 real-document certification
+"on":
+  push:
+    branches: [mloss-v36-certification]
+    paths:
+      - '.github/workflows/bargcc-v36-linux.yml'
+      - 'benchmarks/v36-linux/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bargcc-v36-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install pinned parent environment
+        run: |
+          set -euo pipefail
+          ROOT="$RUNNER_TEMP/bargcc-v36"
+          mkdir -p "$ROOT"
+          python -m venv "$ROOT/venv"
+          "$ROOT/venv/bin/python" -m pip install -r benchmarks/v36-linux/requirements.txt 2>&1 | tee "$ROOT/install.log"
+          "$ROOT/venv/bin/python" -m pip check
+      - name: Synthetic end-to-end smoke and validation
+        run: |
+          set -euo pipefail
+          ROOT="$RUNNER_TEMP/bargcc-v36"
+          "$ROOT/venv/bin/python" -u benchmarks/v36-linux/Benchmark_BARG_CC_V36.py --smoke --output "$ROOT/smoke" --data-home "$ROOT/data" 2>&1 | tee "$ROOT/smoke.log"
+          "$ROOT/venv/bin/python" benchmarks/v36-linux/Validate_BARG_CC_V36.py "$ROOT/smoke" --smoke 2>&1 | tee "$ROOT/smoke_validation.log"
+      - name: Reconstruct document embeddings and audit assignments
+        run: |
+          set -euo pipefail
+          ROOT="$RUNNER_TEMP/bargcc-v36"
+          "$ROOT/venv/bin/python" -u benchmarks/v36-linux/Benchmark_BARG_CC_V36.py --output "$ROOT/results" --data-home "$ROOT/data" 2>&1 | tee "$ROOT/benchmark.log"
+      - name: Validate all row decisions and exact references
+        run: |
+          set -euo pipefail
+          ROOT="$RUNNER_TEMP/bargcc-v36"
+          "$ROOT/venv/bin/python" -u benchmarks/v36-linux/Validate_BARG_CC_V36.py "$ROOT/results" 2>&1 | tee "$ROOT/validation.log"
+      - name: Upload validated evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: BARG-CC-V36-Validated-Certification
+          path: ${{ runner.temp }}/bargcc-v36/results/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Upload diagnostic logs
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: BARG-CC-V36-Diagnostic-Logs
+          path: ${{ runner.temp }}/bargcc-v36/*.log
+          if-no-files-found: warn
+          retention-days: 14
