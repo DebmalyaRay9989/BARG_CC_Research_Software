@@ -1,0 +1,67 @@
+name: BARG-CC V3.8 controlled scalability
+"on":
+  push:
+    branches: [mloss-v38-scalability]
+    paths:
+      - '.github/workflows/bargcc-v38-linux.yml'
+      - 'benchmarks/v38-linux/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bargcc-v38-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  scalability:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install pinned V3.7 dependencies
+        run: |
+          set -euo pipefail
+          ROOT="$RUNNER_TEMP/bargcc-v38"
+          mkdir -p "$ROOT"
+          python -m venv "$ROOT/venv"
+          "$ROOT/venv/bin/python" -m pip install --only-binary=gmpy2 -r benchmarks/v37-linux/requirements.txt 2>&1 | tee "$ROOT/install.log"
+          "$ROOT/venv/bin/python" -m pip check
+      - name: Synthetic smoke test and validation
+        run: |
+          set -euo pipefail
+          ROOT="$RUNNER_TEMP/bargcc-v38"
+          "$ROOT/venv/bin/python" -u benchmarks/v38-linux/Benchmark_BARG_CC_V38.py --smoke --output "$ROOT/smoke" 2>&1 | tee "$ROOT/smoke.log"
+          "$ROOT/venv/bin/python" benchmarks/v38-linux/Validate_BARG_CC_V38.py "$ROOT/smoke" --smoke 2>&1 | tee "$ROOT/smoke_validation.log"
+      - name: Run controlled scalability experiment
+        run: |
+          set -euo pipefail
+          ROOT="$RUNNER_TEMP/bargcc-v38"
+          "$ROOT/venv/bin/python" -u benchmarks/v38-linux/Benchmark_BARG_CC_V38.py --output "$ROOT/results" 2>&1 | tee "$ROOT/benchmark.log"
+      - name: Validate reference replay and evidence
+        run: |
+          set -euo pipefail
+          ROOT="$RUNNER_TEMP/bargcc-v38"
+          "$ROOT/venv/bin/python" benchmarks/v38-linux/Validate_BARG_CC_V38.py "$ROOT/results" 2>&1 | tee "$ROOT/validation.log"
+      - name: Upload validated scalability evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: BARG-CC-V38-Validated-Scalability
+          path: ${{ runner.temp }}/bargcc-v38/results/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Upload diagnostic logs
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: BARG-CC-V38-Diagnostic-Logs
+          path: ${{ runner.temp }}/bargcc-v38/*.log
+          if-no-files-found: warn
+          retention-days: 14
