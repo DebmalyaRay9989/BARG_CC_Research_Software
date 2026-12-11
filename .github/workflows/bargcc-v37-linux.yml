@@ -1,0 +1,67 @@
+name: BARG-CC V3.7 GMP comparative benchmark
+"on":
+  push:
+    branches: [mloss-v37-gmp]
+    paths:
+      - '.github/workflows/bargcc-v37-linux.yml'
+      - 'benchmarks/v37-linux/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bargcc-v37-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  gmp-audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install pinned BARG-CC and GMP environment
+        run: |
+          set -euo pipefail
+          ROOT="$RUNNER_TEMP/bargcc-v37"
+          mkdir -p "$ROOT"
+          python -m venv "$ROOT/venv"
+          "$ROOT/venv/bin/python" -m pip install --only-binary=gmpy2 -r benchmarks/v37-linux/requirements.txt 2>&1 | tee "$ROOT/install.log"
+          "$ROOT/venv/bin/python" -m pip check
+      - name: GMP boundary smoke and archived input validation
+        run: |
+          set -euo pipefail
+          ROOT="$RUNNER_TEMP/bargcc-v37"
+          "$ROOT/venv/bin/python" -u benchmarks/v37-linux/Benchmark_BARG_CC_V37.py --smoke --output "$ROOT/smoke" 2>&1 | tee "$ROOT/smoke.log"
+          "$ROOT/venv/bin/python" benchmarks/v37-linux/Validate_BARG_CC_V37.py "$ROOT/smoke" --smoke 2>&1 | tee "$ROOT/smoke_validation.log"
+      - name: Run repeated exact arithmetic comparison
+        run: |
+          set -euo pipefail
+          ROOT="$RUNNER_TEMP/bargcc-v37"
+          "$ROOT/venv/bin/python" -u benchmarks/v37-linux/Benchmark_BARG_CC_V37.py --output "$ROOT/results" 2>&1 | tee "$ROOT/benchmark.log"
+      - name: Validate complete timing and decision evidence
+        run: |
+          set -euo pipefail
+          ROOT="$RUNNER_TEMP/bargcc-v37"
+          "$ROOT/venv/bin/python" benchmarks/v37-linux/Validate_BARG_CC_V37.py "$ROOT/results" 2>&1 | tee "$ROOT/validation.log"
+      - name: Upload validated GMP results
+        uses: actions/upload-artifact@v4
+        with:
+          name: BARG-CC-V37-Validated-GMP
+          path: ${{ runner.temp }}/bargcc-v37/results/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Upload diagnostic logs
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: BARG-CC-V37-Diagnostic-Logs
+          path: ${{ runner.temp }}/bargcc-v37/*.log
+          if-no-files-found: warn
+          retention-days: 14
