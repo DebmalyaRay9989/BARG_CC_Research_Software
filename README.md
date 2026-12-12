@@ -79,3 +79,20 @@ Explore reliability-aware multi-view clustering,
 missing-view simulation and numerical certification
 without local installation.
 
+
+## Scientific Benchmark and Reproducibility
+
+### Digits Multi-View Clustering Benchmark
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DebmalyaRay9989/BARG_CC_Research_Software/blob/main/notebooks/BARG_CC_Digits_Benchmark.ipynb)
+
+- 1,797 real handwritten digit images
+- Three constructed complementary views
+- Five random seeds
+- Three simulated missing-view probabilities
+- 30 experimental configurations
+- Uniform and reliability-gated comparisons
+- ARI and NMI evaluation
+- Participation-floor verification
+- Reproducible CSV results
+
