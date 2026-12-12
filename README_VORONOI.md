@@ -1,3 +1,16 @@
+
+> **Version 0.1.7 integration update:** This extension
+> has been integrated into BARG-CC. The prototype notes
+> below are retained as historical development records.
+>
+> Current validation includes 343 regression tests per
+> configuration and 4,116 successful test executions
+> across twelve platform configurations.
+>
+> See the [current README](README.md) and
+> [published scientific evidence](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/releases/tag/mloss-voronoi-evidence-v1)
+> for the completed validation results.
+
 # BARG-CC geometric certification prototype
 
 This additive development kit is not a released PyPI version. The existing BARG-CC APIs and package version should remain unchanged until integration, real-data audits and release review are complete.
