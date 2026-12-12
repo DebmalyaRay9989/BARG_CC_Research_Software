@@ -29,7 +29,7 @@ def test_random(seed, d):
 def test_wide(seed):
     rng = np.random.default_rng(seed)
     def sample(shape):
-        return np.ldexp(rng.uniform(-1,1,shape),rng.integers(-1074,1024,shape))
+        return np.ldexp(rng.uniform(-1,1,shape),rng.integers(-1074,1024,shape,dtype=np.int32))
     x,c,e = sample((30,7)),sample((4,7)),np.abs(sample((30,)))
     a,b,diag = compare(x,c,e)
     p,q = rational(x,c,e)
