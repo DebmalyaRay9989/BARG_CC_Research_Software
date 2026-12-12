@@ -22,7 +22,7 @@ def test_normal(seed):
 def test_wide_exponents(seed):
     rng = np.random.default_rng(seed)
     def sample(shape):
-        return np.ldexp(rng.uniform(-1,1,shape),rng.integers(-1074,1024,shape))
+        return np.ldexp(rng.uniform(-1,1,shape),rng.integers(-1074,1024,shape,dtype=np.int32))
     agree(sample((20,5)),sample((4,5)),np.abs(sample((20,))))
 
 

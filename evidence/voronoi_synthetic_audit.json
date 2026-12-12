@@ -1,0 +1,70 @@
+{
+  "scope": "synthetic demonstration only; legacy predicate evaluated by Fraction, not installed legacy API",
+  "seed": 20261212,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "cohorts": [
+    {
+      "cohort": "d1_k2",
+      "instances": 160,
+      "gap_certified": 60,
+      "voronoi_certified": 118,
+      "additional": 58,
+      "lost": 0,
+      "disagreements": 0
+    },
+    {
+      "cohort": "d2_k3",
+      "instances": 160,
+      "gap_certified": 54,
+      "voronoi_certified": 91,
+      "additional": 37,
+      "lost": 0,
+      "disagreements": 0
+    },
+    {
+      "cohort": "d4_k5",
+      "instances": 160,
+      "gap_certified": 57,
+      "voronoi_certified": 85,
+      "additional": 28,
+      "lost": 0,
+      "disagreements": 0
+    },
+    {
+      "cohort": "d8_k10",
+      "instances": 160,
+      "gap_certified": 39,
+      "voronoi_certified": 77,
+      "additional": 38,
+      "lost": 0,
+      "disagreements": 0
+    },
+    {
+      "cohort": "d16_k20",
+      "instances": 160,
+      "gap_certified": 41,
+      "voronoi_certified": 65,
+      "additional": 24,
+      "lost": 0,
+      "disagreements": 0
+    },
+    {
+      "cohort": "analytic_boundary",
+      "instances": 5,
+      "gap_certified": 1,
+      "voronoi_certified": 3,
+      "additional": 2,
+      "lost": 0,
+      "disagreements": 0
+    }
+  ],
+  "totals": {
+    "instances": 805,
+    "gap_certified": 252,
+    "voronoi_certified": 439,
+    "additional": 187,
+    "lost": 0,
+    "disagreements": 0
+  }
+}
