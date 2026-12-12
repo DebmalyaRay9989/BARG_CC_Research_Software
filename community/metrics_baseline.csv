@@ -1,0 +1,10 @@
+observed_at,source,metric,value,interpretation
+2026-12-12T13:13:27+05:30,GitHub REST,stars,1,Interest indicator only
+2026-12-12T13:13:27+05:30,GitHub REST,forks,0,Public fork count
+2026-12-12T13:13:27+05:30,GitHub REST,watchers,0,Subscribers count
+2026-12-12T13:13:27+05:30,GitHub REST,open_issues_and_prs,2,Combined count
+2026-12-12T13:13:27+05:30,GitHub REST,owner_contributions,87,Only listed contributor in supplied output
+2026-12-12T13:13:27+05:30,PyPI Stats,last_day,42,Downloads not unique users
+2026-12-12T13:13:27+05:30,PyPI Stats,last_week,634,Overlapping download window
+2026-12-12T13:13:27+05:30,PyPI Stats,last_month,936,Overlapping download window
+2026-12-12T13:13:27+05:30,GitHub release API,archive_downloads,2,Independent attribution unknown

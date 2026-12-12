@@ -1,0 +1,24 @@
+name: Bug report
+description: Report a reproducible software or numerical issue
+title: '[Bug]: '
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Package version, Python and OS
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal reproducible example
+      description: Use public or synthetic inputs. Remove credentials and confidential data.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Expected versus observed behavior
+      description: Include actual output and assumptions relevant to the certificate.
+    validations:
+      required: true
