@@ -1,5 +1,34 @@
 # Changelog
 
+## [0.1.7] - Release candidate
+
+### Added
+- Exact Voronoi-based fixed-centroid certification.
+- PreparedVoronoiCertificate reusable API.
+- Cached exact geometric certification.
+- Exact pairwise centroid-distance caching.
+- Document-derived certification and runtime benchmarks.
+
+### Validation
+- 343 passing local regression tests.
+- 805 synthetic certification instances.
+- 22,400 archived document-derived instances.
+- 7,940 additional geometric certifications.
+- Zero observed geometric oracle disagreements.
+- 448,000 repeated optimization evaluations.
+- 1.72-fold amortized geometric speedup.
+- 1.14% amortized overhead versus the legacy
+  distance-gap engine on the evaluated workload.
+
+### Limitations
+- Certification requires fixed centroids and valid
+  displacement bounds.
+- Runtime results are workload-specific.
+- Improved certification does not imply improved
+  semantic clustering accuracy.
+- The prepared cache requires O(K^2) distance storage.
+
+
 ## [0.1.6] - Development candidate
 
 ### Added
