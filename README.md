@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25125413.svg)](https://doi.org/10.5281/zenodo.25125413)
 [![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://debmalyaray9989.github.io/BARG_CC_Research_Software/)
 [![PyPI](https://img.shields.io/pypi/v/bargcc)](https://pypi.org/project/bargcc/)
 [![Monthly Downloads](https://img.shields.io/pypi/dm/bargcc)](https://pypistats.org/packages/bargcc)
