@@ -1,3 +1,16 @@
+
+> **Version 0.1.7 integration update:** This extension
+> has been integrated into BARG-CC. The prototype notes
+> below are retained as historical development records.
+>
+> Current validation includes 343 regression tests per
+> configuration and 4,116 successful test executions
+> across twelve platform configurations.
+>
+> See the [current README](README.md) and
+> [published scientific evidence](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/releases/tag/mloss-voronoi-evidence-v1)
+> for the completed validation results.
+
 # Prepared exact Voronoi certificate (development extension)
 
 Additive files; do not overwrite the prior voronoi.py, reference oracle or document audit. Intended for the existing research-voronoi-certification branch. Requires NumPy and the existing BARG-CC development environment.

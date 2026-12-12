@@ -23,7 +23,86 @@ BARG-CC is an open-source Python research framework for reliability-aware multi-
 - Optional PyTorch neural reference implementation.
 - Reproducible scientific experiments and automated validation.
 
-## Scientific Validation — v0.1.6
+
+## Version 0.1.7 - Exact and Cached Geometric Certification
+
+BARG-CC 0.1.7 introduces exact Voronoi-based certification
+and reusable prepared centroid certification.
+
+### Scientific Validation
+
+| Validation metric | Result |
+|---|---:|
+| Regression tests per configuration | 343 |
+| Operating systems | 3 |
+| Python versions | 4 |
+| Cross-platform configurations | 12 |
+| Successful regression test executions | 4,116 |
+| Failed, errored or skipped tests | 0 |
+| Synthetic instances per configuration | 805 |
+| Synthetic original certifications | 252 |
+| Synthetic geometric certifications | 439 |
+| Synthetic additional certifications | 187 |
+| Document-derived input-radius instances | 22,400 |
+| Original certified instances | 11,547 |
+| Geometrically certified instances | 19,487 |
+| Additional certifications | 7,940 |
+| Original certification coverage | 51.55% |
+| Geometric certification coverage | 87.00% |
+| Previously certified instances lost | 0 |
+| Observed geometric oracle disagreements | 0 |
+| Repeated optimization evaluations | 448,000 |
+| Amortized geometric speedup | 1.72x |
+| Amortized overhead versus distance-gap | 1.14% |
+
+### Python API
+
+    import numpy as np
+    from bargcc.voronoi_cached import PreparedVoronoiCertificate
+
+    centroids = np.array([[0., 0.], [2., 0.]])
+    embeddings = np.array([[0., 0.], [.5, 0.], [1., 0.]])
+    radii = np.array([.2, .2, 0.])
+
+    prepared = PreparedVoronoiCertificate(centroids)
+    certified, labels = prepared.certify(embeddings, radii)
+
+    print(certified)
+
+Expected certification decisions: True, True, False.
+
+### Public Scientific Evidence
+
+- [Complete scientific evidence](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/releases/tag/mloss-voronoi-evidence-v1)
+- [Cross-platform validation workflow](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/runs/48975104888)
+- [Cross-platform evidence archive](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/releases/download/mloss-voronoi-evidence-v1/BARG_CC_017_Cross_Platform_Evidence.zip)
+- [Executable geometric certification example](examples/geometric_certification.py)
+- [Exact geometric implementation](src/bargcc/voronoi.py)
+- [Cached geometric implementation](src/bargcc/voronoi_cached.py)
+
+### Scientific Limitations
+
+Certification is exact for the stored binary64 inputs,
+conditional on fixed centroids and valid displacement
+bounds. Strict ties remain uncertified.
+
+The document-derived experiment uses boundary-enriched
+archived inputs. Runtime improvements are specific to
+the evaluated workload.
+
+The prepared centroid cache requires O(K^2) pairwise
+distance storage and O(K^2 D) preparation.
+
+Improved certification does not imply improved semantic
+clustering accuracy.
+
+The cross-platform validation represents 343 tests
+repeated across twelve configurations at release
+candidate commit aef074b, rather than 4,116 distinct tests.
+
+Independent external reproduction remains outstanding.
+
+## Historical Scientific Validation - v0.1.6
 
 | Validation metric | Result |
 |---|---:|
