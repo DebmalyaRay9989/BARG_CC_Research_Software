@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bargcc"
-version = "0.1.6.post1"
+version = "0.1.7"
 description = "BARG-CC: Reliability-aware multi-view clustering, exact numerical certification and conditional stability audits."
 readme = "README.md"
 requires-python = ">=3.10"
