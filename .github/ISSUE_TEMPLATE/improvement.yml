@@ -1,0 +1,17 @@
+name: Improvement proposal
+description: Suggest a documentation, API, testing or usability improvement
+title: '[Improvement]: '
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Problem and proposed improvement
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Suggested validation and scientific scope
+      description: Explain how the improvement could be checked and whether it affects existing guarantees.
+    validations:
+      required: false

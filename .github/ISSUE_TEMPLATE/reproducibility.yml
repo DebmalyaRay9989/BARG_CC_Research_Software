@@ -1,0 +1,48 @@
+name: Independent evaluation or reproduction
+description: Share actual installation, smoke-test or replay results
+title: '[Evaluation]: '
+body:
+  - type: markdown
+    attributes:
+      value: Report only work actually performed. Negative results are welcome. Do not include confidential data or credentials.
+  - type: dropdown
+    id: relationship
+    attributes:
+      label: Relationship to BARG-CC
+      options:
+        - Independent evaluator (no prior involvement)
+        - Collaborator or previous contributor
+        - Maintainer or author
+        - Other or prefer not to say
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Package version, OS, Python, dependencies, date and commit/tag if applicable
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Commands and evaluation scope
+      description: What was actually executed? Distinguish smoke tests, archive integrity and experiment replay.
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Actual outputs and limitations
+      description: Include failures, discrepancies, expected results and sanitized logs.
+    validations:
+      required: true
+  - type: dropdown
+    id: consent
+    attributes:
+      label: Permission for named acknowledgement (optional)
+      options:
+        - No named acknowledgement
+        - Contact me before acknowledgement
+    validations:
+      required: false
