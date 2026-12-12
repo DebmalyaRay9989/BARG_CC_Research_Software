@@ -96,3 +96,17 @@ without local installation.
 - Participation-floor verification
 - Reproducible CSV results
 
+
+### UCI Multiple Features Scientific Benchmark
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DebmalyaRay9989/BARG_CC_Research_Software/blob/main/notebooks/BARG_CC_Multiple_Features_Benchmark.ipynb)
+
+- 2,000 real-world samples
+- Six native feature views
+- 649 feature dimensions
+- Ten reproducible random seeds
+- Six comparative methods
+- 240 experimental evaluations
+- Validation-selected bounded gating
+- Automated scientific evidence export
+
