@@ -16,3 +16,6 @@ __all__ += ["PreparedVoronoiCertificate", "filtered_voronoi_centroid_assignment_
 
 from .numerical_assurance import RadiusResult, certified_radius, storage_error_bounds, quantize_storage
 __all__ += ["RadiusResult", "certified_radius", "storage_error_bounds", "quantize_storage"]
+
+from .unified_assurance import CentroidAuditor, QuantizationAudit, certify_center_uncertainty, audit_center_quantization
+__all__ += ["CentroidAuditor", "QuantizationAudit", "certify_center_uncertainty", "audit_center_quantization"]
