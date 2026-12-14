@@ -1,177 +1,43 @@
-[![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://debmalyaray9989.github.io/BARG_CC_Research_Software/)
-[![PyPI](https://img.shields.io/pypi/v/bargcc)](https://pypi.org/project/bargcc/)
-[![Monthly Downloads](https://img.shields.io/pypi/dm/bargcc)](https://pypistats.org/packages/bargcc)
-[![Weekly Downloads](https://img.shields.io/pypi/dw/bargcc)](https://pypistats.org/packages/bargcc)
-[![Daily Downloads](https://img.shields.io/pypi/dd/bargcc)](https://pypistats.org/packages/bargcc)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Public PyPI Validation](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/workflows/public-package.yml/badge.svg)](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/workflows/public-package.yml)
-[![GitHub stars](https://img.shields.io/github/stars/DebmalyaRay9989/BARG_CC_Research_Software?style=social)](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/stargazers)
+# BARG-CC — Exact Certification of Nearest-Centroid Assignments in Python
 
-# BARG-CC — Reliability-Aware Multi-View Clustering and Numerical Certification
+BARG-CC provides numerical assurance for Euclidean nearest-centroid assignments under bounded perturbations of feature representations. The enhanced research source combines an exact integer predicate, a conservative interval filter with exact fallback, exact admissible-radius calculations, storage-rounding bounds and conservative certification under moving centroids. The package also retains the earlier reliability-aware multi-view fusion functionality.
 
-BARG-CC is an open-source Python research framework for reliability-aware multi-view clustering, conditional stability certification, uncertainty quantification and numerically verified decision assurance.
+## Which source should I install?
 
-## Key Features
+**Enhanced research snapshot:** version `0.1.7`, commit [`0cc114e8cbfa73dd0afd83867588337245ccad83`](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/tree/0cc114e8cbfa73dd0afd83867588337245ccad83). This is the source evaluated in the enhanced experiments. Use a separate virtual environment and install the exact commit:
 
-- Reliability-aware multi-view clustering.
-- Bounded reliability gating and availability masking.
-- Dimension-balanced feature fusion.
-- Exact rational arithmetic certification.
-- Optimized dyadic integer certification.
-- Hybrid interval filtering with exact arithmetic fallback.
-- Conservative displacement bounds.
-- Optional PyTorch neural reference implementation.
-- Reproducible scientific experiments and automated validation.
+```bash
+python -m pip install "bargcc @ git+https://github.com/DebmalyaRay9989/BARG_CC_Research_Software.git@0cc114e8cbfa73dd0afd83867588337245ccad83"
+```
 
+The original [PyPI 0.1.7 distribution](https://pypi.org/project/bargcc/0.1.7/) is a different, earlier snapshot. Installing that distribution alone does not install the enhanced APIs or their lossless-input correction. The original release tag and archive are not replaced. Cite the exact enhanced commit when using these results. An enhanced-source archival DOI has not been established here.
 
-## Version 0.1.7 - Exact and Cached Geometric Certification
+## Quick start
 
-BARG-CC 0.1.7 introduces exact Voronoi-based certification
-and reusable prepared centroid certification.
+```python
+from bargcc import CentroidAuditor
 
-### Scientific Validation
+model = CentroidAuditor([[0., 0.], [4., 0.]])
+flags, labels = model.certify([[.5, 0.], [2., 0.]], .1)
+print(flags, labels)  # [ True False] [0 0]
+```
 
-| Validation metric | Result |
-|---|---:|
-| Regression tests per configuration | 343 |
-| Operating systems | 3 |
-| Python versions | 4 |
-| Cross-platform configurations | 12 |
-| Successful regression test executions | 4,116 |
-| Failed, errored or skipped tests | 0 |
-| Synthetic instances per configuration | 805 |
-| Synthetic original certifications | 252 |
-| Synthetic geometric certifications | 439 |
-| Synthetic additional certifications | 187 |
-| Document-derived input-radius instances | 22,400 |
-| Original certified instances | 11,547 |
-| Geometrically certified instances | 19,487 |
-| Additional certifications | 7,940 |
-| Original certification coverage | 51.55% |
-| Geometric certification coverage | 87.00% |
-| Previously certified instances lost | 0 |
-| Observed geometric oracle disagreements | 0 |
-| Repeated optimization evaluations | 448,000 |
-| Amortized geometric speedup | 1.72x |
-| Amortized overhead versus distance-gap | 1.14% |
+`True` establishes that the unique nearest centroid remains uniquely nearest throughout the supplied closed Euclidean uncertainty ball, for the given fixed centers. `False` means the certificate does not hold (fixed centers) or is not established by the sufficient test (moving centers). Ties use the lowest nominal index and remain uncertified. Neither result establishes semantic clustering quality.
 
-### Python API
+## Research documentation
 
-    import numpy as np
-    from bargcc.voronoi_cached import PreparedVoronoiCertificate
+- [Quick start and API examples](research_docs/QUICKSTART.md)
+- [Mathematical guarantees and limitations](research_docs/NUMERICAL_GUARANTEES.md)
+- [Benchmark results and evidence scope](research_docs/BENCHMARKS.md)
+- [Reproduction and source provenance](research_docs/REPRODUCIBILITY.md)
+- [FAISS interoperability](research_docs/FAISS_INTEROPERABILITY.md)
 
-    centroids = np.array([[0., 0.], [2., 0.]])
-    embeddings = np.array([[0., 0.], [.5, 0.], [1., 0.]])
-    radii = np.array([.2, .2, 0.])
+## Validation of the enhanced snapshot
 
-    prepared = PreparedVoronoiCertificate(centroids)
-    certified, labels = prepared.certify(embeddings, radii)
+The author-reported regression suite contains 476 tests, all passed on Windows, Linux and macOS with Python 3.10–3.13 (5,712 repeated executions, no failures, errors or skips). See the [cross-platform workflow](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/runs/49230883027). Local combined statement/branch coverage was reported as 98% (rounded). The quantization experiments and FAISS comparison are author-run evaluations; see the benchmark document for their scope and pending evidence audit. Independent external replication and adoption are not established.
 
-    print(certified)
+## Earlier research, contribution and license
 
-Expected certification decisions: True, True, False.
+The [original README at the validated source commit](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/blob/0cc114e8cbfa73dd0afd83867588337245ccad83/README.md) preserves the earlier multi-view functionality, tutorials, historical release metrics and research links. The [documentation site](https://debmalyaray9989.github.io/BARG_CC_Research_Software/) may describe earlier releases. Please report reproducible issues and both positive and negative evaluations through the [issue tracker](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/issues), including the exact source commit, environment and minimal example.
 
-### Public Scientific Evidence
-
-- [Complete scientific evidence](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/releases/tag/mloss-voronoi-evidence-v1)
-- [Cross-platform validation workflow](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/runs/48975104888)
-- [Cross-platform evidence archive](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/releases/download/mloss-voronoi-evidence-v1/BARG_CC_017_Cross_Platform_Evidence.zip)
-- [Executable geometric certification example](examples/geometric_certification.py)
-- [Exact geometric implementation](src/bargcc/voronoi.py)
-- [Cached geometric implementation](src/bargcc/voronoi_cached.py)
-
-### Scientific Limitations
-
-Certification is exact for the stored binary64 inputs,
-conditional on fixed centroids and valid displacement
-bounds. Strict ties remain uncertified.
-
-The document-derived experiment uses boundary-enriched
-archived inputs. Runtime improvements are specific to
-the evaluated workload.
-
-The prepared centroid cache requires O(K^2) pairwise
-distance storage and O(K^2 D) preparation.
-
-Improved certification does not imply improved semantic
-clustering accuracy.
-
-The cross-platform validation represents 343 tests
-repeated across twelve configurations at release
-candidate commit aef074b, rather than 4,116 distinct tests.
-
-Independent external reproduction remains outstanding.
-
-## Historical Scientific Validation - v0.1.6
-
-| Validation metric | Result |
-|---|---:|
-| Regression tests passed | 270 |
-| Statement coverage | 96.45% |
-| Archived experimental configurations | 80 |
-| Archived dataset decisions | 147,920 |
-| Certified dataset decisions | 86,006 |
-| Numerical boundary stress cases | 2,412 |
-| Direct rational boundary checks | 1,512 |
-| Observed boundary audit disagreements | 0 |
-
-## Installation
-
-`pip install bargcc`
-
-Optional neural functionality:
-
-`pip install "bargcc[torch]"`
-
-## Research Scope
-
-Certification remains conditional on fixed feature representations, availability masks, reference centroids and valid displacement bounds. Numerical agreement does not establish universal correctness or semantic clustering superiority. Archived dataset summaries have been checked for consistency rather than independently reproduced in full.
-
-## Research Software Repository
-
-https://github.com/DebmalyaRay9989/BARG_CC_Research_Software
-
-## Research Impact and Validation
-
-See [Research Impact and Scientific Validation](RESEARCH_IMPACT.md)
-for experimental evidence, reproducibility information,
-scientific limitations and research applications.
-
-## Author and Maintainer
-
-Debmalya Ray
-
-International Institute of Information Technology Bangalore (IIIT Bangalore), India.
-
-## License
-
-MIT License.
-
-
-
-
-## Interactive Research Tutorial
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DebmalyaRay9989/BARG_CC_Research_Software/blob/main/notebooks/BARG_CC_Interactive_Tutorial.ipynb)
-
-Explore reliability-aware multi-view clustering,
-missing-view simulation and numerical certification
-without local installation.
-
-
-## Scientific Benchmark and Reproducibility
-
-### Digits Multi-View Clustering Benchmark
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DebmalyaRay9989/BARG_CC_Research_Software/blob/main/notebooks/BARG_CC_Digits_Benchmark.ipynb)
-
-- 1,797 real handwritten digit images
-- Three constructed complementary views
-- Five random seeds
-- Three simulated missing-view probabilities
-- 30 experimental configurations
-- Uniform and reliability-gated comparisons
-- ARI and NMI evaluation
-- Participation-floor verification
-- Reproducible CSV results
-
+Maintainer: Debmalya Ray, IIIT Bangalore, India. MIT license.
