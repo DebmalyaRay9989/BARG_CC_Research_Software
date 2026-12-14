@@ -6,6 +6,7 @@ validate how that bound was computed, nor guarantee semantic correctness.
 from fractions import Fraction
 
 import numpy as np
+from ._binary64 import lossless_binary64
 
 
 def _fraction(v):
@@ -15,20 +16,20 @@ def _fraction(v):
 def exact_centroid_assignment_certificate(embeddings, centroids, error_bounds):
     """Return (certified, indices) using exact rational arithmetic.
 
-    Inputs are converted to finite float64 values before exact evaluation.
+    Inputs must convert losslessly to finite float64 before exact evaluation.
     A scalar error bound or a vector of length N is accepted. Ties select
     the lowest centroid index and are never certified. Unlike the fast
     API, no approximate distance gap is returned. Runtime is O(N*K*D)
     rational operations; use this as an opt-in reference for small audits.
     """
-    x = np.asarray(embeddings, dtype=np.float64)
-    c = np.asarray(centroids, dtype=np.float64)
+    x = lossless_binary64(embeddings, 'embeddings')
+    c = lossless_binary64(centroids, 'centroids')
     if (x.ndim != 2 or c.ndim != 2 or x.shape[0] == 0
             or x.shape[1] == 0 or c.shape[0] < 2
             or x.shape[1] != c.shape[1]
             or not np.isfinite(x).all() or not np.isfinite(c).all()):
         raise ValueError('expected finite nonempty (N,D) and (K,D), K>=2')
-    eps = np.asarray(error_bounds, dtype=np.float64)
+    eps = lossless_binary64(error_bounds, 'error_bounds')
     if eps.ndim == 0:
         eps = np.full(x.shape[0], eps.item(), dtype=np.float64)
     if (eps.shape != (x.shape[0],) or not np.isfinite(eps).all()

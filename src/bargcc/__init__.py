@@ -9,3 +9,10 @@ __all__ = ["ParticipationCertificate", "certified_strength", "masked_softmax",
 "certified_weights", "fuse_blocks", "block_perturbation_bound", "centroid_assignment_certificate",
 "validate_multiview", "BARGCCTransformer", "BARGCCKMeans", "SelectionDecision",
 "conservative_adopt", "bonferroni_normal_bounds"]
+
+from .voronoi_cached import PreparedVoronoiCertificate
+from .filtered_geometry import filtered_voronoi_centroid_assignment_certificate
+__all__ += ["PreparedVoronoiCertificate", "filtered_voronoi_centroid_assignment_certificate"]
+
+from .numerical_assurance import RadiusResult, certified_radius, storage_error_bounds, quantize_storage
+__all__ += ["RadiusResult", "certified_radius", "storage_error_bounds", "quantize_storage"]

@@ -1,5 +1,6 @@
 """Exact fixed-centroid decisions for stored float64 inputs and supplied bounds."""
 import numpy as np
+from ._binary64 import lossless_binary64
 
 
 def _dyadic(value):
@@ -14,14 +15,14 @@ def exact_integer_centroid_assignment_certificate(embeddings, centroids, error_b
     index and are uncertified. Does not establish upstream bound validity.
     Integer bit complexity depends on input exponent range.
     """
-    x = np.asarray(embeddings, dtype=np.float64)
-    c = np.asarray(centroids, dtype=np.float64)
+    x = lossless_binary64(embeddings, 'embeddings')
+    c = lossless_binary64(centroids, 'centroids')
     if (x.ndim != 2 or c.ndim != 2 or x.shape[0] == 0
             or x.shape[1] == 0 or c.shape[0] < 2
             or x.shape[1] != c.shape[1]
             or not np.isfinite(x).all() or not np.isfinite(c).all()):
         raise ValueError('expected finite nonempty (N,D) and (K,D), K>=2')
-    eps = np.asarray(error_bounds, dtype=np.float64)
+    eps = lossless_binary64(error_bounds, 'error_bounds')
     if eps.ndim == 0:
         eps = np.full(x.shape[0], eps.item(), dtype=np.float64)
     if (eps.shape != (x.shape[0],) or not np.isfinite(eps).all()

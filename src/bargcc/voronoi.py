@@ -4,6 +4,7 @@ The caller supplies a valid Euclidean displacement bound. This does not
 cover centroid refitting, changes in masks, or upstream numerical errors.
 """
 import numpy as np
+from ._binary64 import lossless_binary64
 
 
 def _dyadic(value):
@@ -14,20 +15,20 @@ def _dyadic(value):
 def exact_voronoi_centroid_assignment_certificate(embeddings, centroids, error_bounds):
     """Return (certified, indices) for strict stability on closed L2 balls.
 
-    Inputs are converted to finite binary64; require N,D>=1 and K>=2.
+    Inputs must convert losslessly to finite binary64; require N,D>=1 and K>=2.
     Bounds are a nonnegative scalar or vector of length N. The lowest
     centroid index wins a nominal tie, which is always uncertified.
     True iff the unique nominal nearest centroid remains uniquely nearest
     throughout the specified closed Euclidean ball. Python integer arithmetic
     evaluates the predicate exactly; no square root or tolerance is used.
     """
-    x = np.asarray(embeddings, dtype=np.float64)
-    c = np.asarray(centroids, dtype=np.float64)
+    x = lossless_binary64(embeddings, 'embeddings')
+    c = lossless_binary64(centroids, 'centroids')
     if (x.ndim != 2 or c.ndim != 2 or x.shape[0] == 0 or x.shape[1] == 0
             or c.shape[0] < 2 or x.shape[1] != c.shape[1]
             or not np.isfinite(x).all() or not np.isfinite(c).all()):
         raise ValueError('expected finite nonempty (N,D) and (K,D), K>=2')
-    eps = np.asarray(error_bounds, dtype=np.float64)
+    eps = lossless_binary64(error_bounds, 'error_bounds')
     if eps.ndim == 0:
         eps = np.full(x.shape[0], eps.item(), dtype=np.float64)
     if eps.shape != (len(x),) or not np.isfinite(eps).all() or (eps < 0).any():
