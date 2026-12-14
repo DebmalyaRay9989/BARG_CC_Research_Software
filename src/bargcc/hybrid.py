@@ -7,6 +7,7 @@ The supplied displacement bounds must already be valid.
 """
 import operator
 import numpy as np
+from ._binary64 import lossless_binary64
 from .exact_integer import exact_integer_centroid_assignment_certificate
 
 
@@ -48,16 +49,16 @@ def hybrid_centroid_assignment_certificate(embeddings, centroids, error_bounds,
     Only resolve a row by the interval filter when the nearest centroid is
     uniquely established and the strict gap predicate is proven true or false.
     All other rows use exact dyadic integers, including ties and nonfinite
-    interval endpoints. No approximate gap is returned. Input conversion to
-    float64 precedes both paths, as in the existing exact APIs.
+    interval endpoints. No approximate gap is returned. Lossless input conversion to
+    float64 precedes both paths.
     """
-    x = np.asarray(embeddings, dtype=np.float64)
-    c = np.asarray(centroids, dtype=np.float64)
+    x = lossless_binary64(embeddings, 'embeddings')
+    c = lossless_binary64(centroids, 'centroids')
     if (x.ndim != 2 or c.ndim != 2 or x.shape[0] == 0 or x.shape[1] == 0
             or c.shape[0] < 2 or x.shape[1] != c.shape[1]
             or not np.isfinite(x).all() or not np.isfinite(c).all()):
         raise ValueError('expected finite nonempty (N,D) and (K,D), K>=2')
-    eps = np.asarray(error_bounds, dtype=np.float64)
+    eps = lossless_binary64(error_bounds, 'error_bounds')
     if eps.ndim == 0:
         eps = np.full(len(x), eps.item(), dtype=np.float64)
     if eps.shape != (len(x),) or not np.isfinite(eps).all() or (eps < 0).any():

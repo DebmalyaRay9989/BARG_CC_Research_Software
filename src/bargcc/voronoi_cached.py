@@ -4,6 +4,7 @@ All comparisons use Python integers; no upstream error-bound guarantee.
 Centroids are snapshotted on construction. Storage O(KD+K^2).
 """
 import numpy as np
+from ._binary64 import lossless_binary64
 
 
 def _dyadic(v):
@@ -19,7 +20,7 @@ class PreparedVoronoiCertificate:
     refit: construct a new object. The input centroid array is not retained.
     """
     def __init__(self, centroids):
-        c = np.asarray(centroids, dtype=np.float64)
+        c = lossless_binary64(centroids, 'centroids')
         if c.ndim != 2 or c.shape[0] < 2 or c.shape[1] == 0 or not np.isfinite(c).all():
             raise ValueError('expected finite (K,D), K>=2, D>=1')
         self._dimension = c.shape[1]
@@ -34,10 +35,10 @@ class PreparedVoronoiCertificate:
         self._distances = tuple(tuple(row) for row in distances)
 
     def certify(self, embeddings, error_bounds):
-        x = np.asarray(embeddings, dtype=np.float64)
+        x = lossless_binary64(embeddings, 'embeddings')
         if x.ndim != 2 or len(x)==0 or x.shape[1]!=self._dimension or not np.isfinite(x).all():
             raise ValueError('expected finite nonempty (N,D) matching centroids')
-        eps = np.asarray(error_bounds, dtype=np.float64)
+        eps = lossless_binary64(error_bounds, 'error_bounds')
         if eps.ndim == 0:
             eps = np.full(len(x),eps.item(),dtype=np.float64)
         if eps.shape != (len(x),) or not np.isfinite(eps).all() or (eps<0).any():
