@@ -145,6 +145,41 @@ class CentroidAuditor:
         check_is_fitted(model, 'cluster_centers_')
         return cls(model.cluster_centers_)
 
+    @classmethod
+    def from_faiss(cls, index):
+        """Snapshot a CPU FAISS IndexFlatL2 centroid index.
+
+        Certification concerns the exact Euclidean geometry
+        of reconstructed stored vectors, not the numerical
+        accuracy of FAISS search itself. Create a new auditor
+        after changing the index.
+        """
+        try:
+            import faiss
+        except ImportError as exc:
+            raise ImportError(
+                "FAISS is required for this adapter"
+            ) from exc
+
+        if type(index) is not faiss.IndexFlatL2:
+            raise TypeError(
+                "Expected a CPU FAISS IndexFlatL2 index"
+            )
+
+        if index.metric_type != faiss.METRIC_L2:
+            raise ValueError("Expected the squared-L2 metric")
+
+        if index.ntotal < 2 or index.d < 1:
+            raise ValueError(
+                "At least two indexed vectors are required"
+            )
+
+        centers = index.reconstruct_n(
+            0, int(index.ntotal)
+        )
+
+        return cls(centers)
+
     def certify(self, embeddings, error_bounds, center_error_bounds=0., *, use_filter=True):
         return certify_center_uncertainty(embeddings,self._centroids,error_bounds,
                                           center_error_bounds,use_filter=use_filter)
