@@ -176,3 +176,40 @@ without local installation.
 - Participation-floor verification
 - Reproducible CSV results
 
+
+
+<!-- BARGCC-COMMUNITY-V2-START -->
+
+## Independent Research Evaluation and Community Adoption
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DebmalyaRay9989/BARG_CC_Research_Software/blob/main/community_adoption_v2/Independent_Evaluation.ipynb)
+
+[![Community Validation](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/workflows/community-validation-v2.yml/badge.svg?branch=main)](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/workflows/community-validation-v2.yml)
+
+BARG-CC welcomes independent scientific evaluation,
+reproducibility studies and external dataset applications.
+
+### Research resources
+
+- [Interactive Google Colab notebook](https://colab.research.google.com/github/DebmalyaRay9989/BARG_CC_Research_Software/blob/main/community_adoption_v2/Independent_Evaluation.ipynb)
+- [Community evaluation toolkit](community_adoption_v2/README.md)
+- [Independent evaluation protocol](community_adoption_v2/EXTERNAL_EVALUATION_PROTOCOL.md)
+- [Numerical smoke test](community_adoption_v2/numerical_smoke_test.py)
+- [External evaluation report](community_adoption_v2/EXTERNAL_EVALUATION_REPORT.md)
+- [Adoption evidence register](community_adoption_v2/ADOPTION_EVIDENCE.csv)
+- [Community evidence policy](community_adoption_v2/COMMUNITY_EVIDENCE_POLICY.md)
+- [Automated community validation](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/workflows/community-validation-v2.yml)
+- [Submit feedback](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/issues)
+
+### Scientific integrity
+
+The toolkit installs the exact reviewed BARG-CC source
+and evaluates a documented numerical certification example.
+
+Positive, negative and inconclusive findings are equally welcome.
+
+Automated tests and repository engagement metrics are
+distinguished from independent scientific adoption.
+
+<!-- BARGCC-COMMUNITY-V2-END -->
+
