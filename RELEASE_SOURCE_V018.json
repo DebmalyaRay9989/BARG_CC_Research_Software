@@ -1,0 +1,26 @@
+{
+  "version": "0.1.8",
+  "reviewed_commit": "2167f5c6fc27b5cd57861b448481923f2d304d97",
+  "package_hashes": {
+    "audit.py": "48cb24b5dce42c95de39fac605d089d6605371feab192bfcbd705feaa0fe6493",
+    "audit_cli.py": "2c386d19e388b7b44fb8aa352d76746d10c3b20ce9df96fd33241c4029757127",
+    "cli.py": "f7f6e92bc06eb29f2f91e386eb021137e7b0836c8a22194cf96b4e758470f27d",
+    "conservative_bounds.py": "1df46b5546b80e382649291f2da9c546b2f7709d3872d0fd2f1e249b287a43fa",
+    "core.py": "ccbc6ed358c000abdabe78d8fda560179cb06c807174418ff6f149cb503798c2",
+    "estimators.py": "99997dc716b641e6b25719bcacaba0913e5ea7780f89f3a40a9ea0d17ce8935d",
+    "exact.py": "37b00f7e33e0ecc28d0720c3cf0c1bb390558acad0309daed6a0bfe7d1ffd20c",
+    "exact_integer.py": "5b8d4d8aef76291ced001f0c8e6cbac423b3ffecae304ddf46358415bb24a537",
+    "filtered_geometry.py": "616f32bcda222c3b7d1226a55ce6e549e8a2ec34dcdd13439904b0026c11bef9",
+    "hybrid.py": "31ab0539cd408541cfc5334d2ba3ae4766bfd4f8c9dcfd8bc1c99221cdc7aa1f",
+    "neural.py": "a85e99a6b60c4fad29c9800c0ca7c0aabe7cbdc3e8284dcaf120c413236c5be9",
+    "numerical_assurance.py": "d93b80368ef029eb9b76d061215843062c539c151d265cc0d57849b7f7d6a403",
+    "selection.py": "9ad796a4b0e3a82aa832eb4d6fb30d797dac53d7b1c6f8cd4b2249671e8a3069",
+    "unified_assurance.py": "a0bb29bed7f8b0013940c8128bdde60c8f69bf55957f76b20c3f3b365ed69d5f",
+    "voronoi.py": "bbb225ae7f58662a6df8798344651298795ddacf404c572128e7b90e0b830bc1",
+    "voronoi_cached.py": "d029deb68722b0681ca0ec376b8a1fc3680dfc6cb6c528027a6cb4b64f46a783",
+    "_binary64.py": "6df2caed61909dc10e92b5d7168bc6e2358379b67c2f8b74bd7ecdc28d4995f0",
+    "__init__.py": "dbbb6d3e7fd4842b7f03f0a979876f04290ff51a034cb31a482f3dc1e1ba0339"
+  },
+  "reviewed_test_files": 18,
+  "expected_regression_tests": 485
+}

@@ -21,7 +21,18 @@ def main(argv=None):
     f.add_argument("--rho",type=float)
     f.add_argument("--dimension-balance",action="store_true")
     f.add_argument("--row-normalize",action="store_true")
+    a=sub.add_parser("audit",help="certify Euclidean assignments from an NPZ")
+    a.add_argument("input",help="input NPZ: embeddings, centroids, error_bounds, optional center_error_bounds")
+    a.add_argument("output",help="new output NPZ: certified, labels")
+    a.add_argument("--exact",action="store_true",help="bypass the fixed-center floating filter")
     args=p.parse_args(argv)
+    if args.cmd=="audit":
+        from .audit_cli import run_audit
+        try:
+            run_audit(args.input,args.output,exact=args.exact)
+        except (ValueError,OSError,TypeError,AttributeError,KeyError) as exc:
+            p.error(str(exc))
+        return
     if args.cmd=="certify":
         print(json.dumps({"rho":args.rho,"max_available":args.views,"kappa_limit":certified_strength(args.rho,args.views)},indent=2))
     elif args.cmd=="fuse":
