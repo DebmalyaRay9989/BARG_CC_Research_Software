@@ -1,0 +1,143 @@
+name: BARG-CC Community Validation V2
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 1"
+  push:
+    branches:
+      - main
+      - community-adoption-v2
+    paths:
+      - "community_adoption_v2/**"
+      - ".github/workflows/community-validation-v2.yml"
+
+permissions:
+  contents: read
+
+env:
+  PYTHONNOUSERSITE: "1"
+  PYTHONPATH: ""
+  BARGCC_COMMIT: "2167f5c6fc27b5cd57861b448481923f2d304d97"
+
+jobs:
+  community-validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Configure Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Install exact reviewed software
+        run: |
+          python -m pip install "git+https://github.com/DebmalyaRay9989/BARG_CC_Research_Software.git@$BARGCC_COMMIT"
+          python -m pip check
+
+      - name: Verify reviewed source and isolation
+        run: |
+          python - <<'PY'
+          import os
+          import sys
+          import site
+          import json
+          from pathlib import Path
+          from importlib.metadata import distribution
+          import numpy
+          import scipy
+          import sklearn
+          import bargcc
+
+          d = distribution("bargcc")
+          provenance = json.loads(d.read_text("direct_url.json"))
+          commit = provenance["vcs_info"]["commit_id"]
+
+          assert commit == os.environ["BARGCC_COMMIT"]
+          assert not site.ENABLE_USER_SITE
+
+          prefix = Path(sys.prefix).resolve()
+
+          for module in [numpy, scipy, sklearn, bargcc]:
+              assert Path(module.__file__).resolve().is_relative_to(prefix)
+
+          output = Path("community_output")
+          output.mkdir(exist_ok=True)
+
+          report = {
+              "software_version": d.version,
+              "commit": commit,
+              "dependency_isolation": "PASS",
+              "independent_adoption_verified": False
+          }
+
+          (output / "source_validation.json").write_text(
+              json.dumps(report, indent=2)
+          )
+
+          print(json.dumps(report, indent=2))
+          PY
+
+      - name: Execute numerical smoke test
+        run: |
+          cd community_output
+          python ../community_adoption_v2/numerical_smoke_test.py
+
+      - name: Record installed dependencies
+        run: |
+          python -m pip freeze > community_output/requirements.txt
+
+      - name: Collect genuine repository metrics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY" \
+            --jq '{repository: .full_name, stars: .stargazers_count, forks: .forks_count, subscribers: .subscribers_count, open_issues_and_pull_requests: .open_issues_count}' \
+            > community_output/repository_metrics_raw.json
+
+      - name: Generate community report
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from datetime import datetime, timezone
+
+          root = Path("community_output")
+
+          report = {
+              "timestamp_utc": datetime.now(timezone.utc).isoformat(),
+              "metrics": json.loads(
+                  (root / "repository_metrics_raw.json").read_text()
+              ),
+              "source": "GitHub API",
+              "evaluation_type": "Automated author-side validation",
+              "independent_adoption_verified": False,
+              "interpretation": "Repository engagement is not proof of independent research adoption."
+          }
+
+          (root / "Community_Adoption_Report.json").write_text(
+              json.dumps(report, indent=2) + "\n"
+          )
+
+          print(json.dumps(report, indent=2))
+          PY
+
+      - name: Generate integrity manifest
+        run: |
+          cd community_output
+          sha256sum *.json requirements.txt > SHA256_MANIFEST.txt
+          sha256sum -c SHA256_MANIFEST.txt
+
+      - name: Upload community evidence
+        uses: actions/upload-artifact@v6
+        with:
+          name: BARG_CC_Community_V2_Evidence
+          path: community_output/
+          if-no-files-found: error
+          retention-days: 90
