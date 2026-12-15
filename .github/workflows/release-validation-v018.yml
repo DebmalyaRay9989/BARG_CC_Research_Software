@@ -1,0 +1,59 @@
+name: BARG-CC v0.1.8 Release Validation
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - release-v0.1.8-corrective
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "src/bargcc/**"
+      - "tests/**"
+      - "pyproject.toml"
+      - ".github/scripts/validate_v018.py"
+      - ".github/workflows/release-validation-v018.yml"
+
+permissions:
+  contents: read
+
+env:
+  PYTHONNOUSERSITE: "1"
+  PYTHONPATH: ""
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  MKL_NUM_THREADS: "1"
+
+jobs:
+  validate:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.11", "3.12"]
+
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - name: Preserve checkout source bytes
+        run: git config --global core.autocrlf false
+
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Build and validate actual release distributions
+        run: python .github/scripts/validate_v018.py
+
+      - name: Preserve release validation evidence
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: bargcc-v018-${{ matrix.os }}-py${{ matrix.python-version }}
+          path: |
+            dist/*
+            release_ci_evidence/*
+          retention-days: 90

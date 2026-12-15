@@ -4,7 +4,7 @@ from .core import (ParticipationCertificate, certified_strength, masked_softmax,
     centroid_assignment_certificate, validate_multiview)
 from .estimators import BARGCCTransformer, BARGCCKMeans
 from .selection import SelectionDecision, conservative_adopt, bonferroni_normal_bounds
-__version__ = "0.1.7"
+__version__ = "0.1.8"
 __all__ = ["ParticipationCertificate", "certified_strength", "masked_softmax",
 "certified_weights", "fuse_blocks", "block_perturbation_bound", "centroid_assignment_certificate",
 "validate_multiview", "BARGCCTransformer", "BARGCCKMeans", "SelectionDecision",
@@ -16,3 +16,6 @@ __all__ += ["PreparedVoronoiCertificate", "filtered_voronoi_centroid_assignment_
 
 from .numerical_assurance import RadiusResult, certified_radius, storage_error_bounds, quantize_storage
 __all__ += ["RadiusResult", "certified_radius", "storage_error_bounds", "quantize_storage"]
+
+from .unified_assurance import CentroidAuditor, QuantizationAudit, certify_center_uncertainty, audit_center_quantization
+__all__ += ["CentroidAuditor", "QuantizationAudit", "certify_center_uncertainty", "audit_center_quantization"]

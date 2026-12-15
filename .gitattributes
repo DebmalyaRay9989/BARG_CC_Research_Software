@@ -1,0 +1,3 @@
+
+# Preserve validated scientific package bytes.
+src/bargcc/** -text
