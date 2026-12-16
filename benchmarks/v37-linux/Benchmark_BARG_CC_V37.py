@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Exact backend comparison on immutable V3.6 inputs; Linux execution only.
 Timings include input conversion and distance computation, exclude file IO and checks.
 """

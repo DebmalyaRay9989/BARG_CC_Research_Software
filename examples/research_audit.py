@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Run multi-seed digits or user-supplied aligned-feature NPZ audits."""
 import argparse
 import hashlib

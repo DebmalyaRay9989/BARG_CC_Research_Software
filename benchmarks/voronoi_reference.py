@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Independent Fraction midpoint oracle and legacy gap predicate."""
 from fractions import Fraction as F
 

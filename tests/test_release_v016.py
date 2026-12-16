@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Additional behavioral tests for the BARG-CC v0.1.6 release candidate."""
 import numpy as np
 import pytest

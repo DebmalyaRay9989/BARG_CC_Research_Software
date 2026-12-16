@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Exact strict fixed-centroid stability on stored binary64 inputs.
 
 The caller supplies a valid Euclidean displacement bound. This does not

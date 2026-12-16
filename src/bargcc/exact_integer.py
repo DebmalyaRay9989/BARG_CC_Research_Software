@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Exact fixed-centroid decisions for stored float64 inputs and supplied bounds."""
 import numpy as np
 from ._binary64 import lossless_binary64

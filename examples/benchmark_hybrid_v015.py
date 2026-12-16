@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Reproduce synthetic hybrid vs exact-integer benchmark (not a proof)."""
 import argparse
 import hashlib

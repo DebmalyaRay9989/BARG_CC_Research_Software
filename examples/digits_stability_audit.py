@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Reproducible fixed-mask audit on a derived three-view digit representation.
 Not a natural multimodal benchmark or a guarantee for changing masks/centroids.
 """

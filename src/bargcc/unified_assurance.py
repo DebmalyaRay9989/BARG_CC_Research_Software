@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Conservative exact certification with bounded point and center uncertainty.
 
 Certificates concern Euclidean nearest-center geometry, not arbitrary model

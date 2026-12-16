@@ -1,5 +1,27 @@
 # Changelog
 
+## [0.1.9]
+
+### Licensing and packaging
+
+- Added explicit MIT licensing and copyright identifiers
+  to original Python source files.
+- Added file-specific repository licensing annotations.
+- Separated identified CC BY 4.0 research evidence from
+  the MIT Python software distributions.
+- Included the Voronoi reference helper required by
+  packaged regression tests.
+- Preserved historical research evidence and archive checksums.
+
+### Validation
+
+- Verified AST equivalence of all 82 Python files against
+  v0.1.8 before updating the current version declaration.
+- No numerical algorithm changes are intended.
+- Historical benchmark replay and archive redistribution
+  permissions remain separate verification matters.
+
+
 ## [0.1.7] - Release candidate
 
 ### Added

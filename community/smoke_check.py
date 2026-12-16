@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Small analytic smoke checks for the pinned public package. No data downloads."""
 import platform
 from importlib.metadata import distribution, version

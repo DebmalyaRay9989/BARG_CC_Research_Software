@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Exact fixed-center radius and representation-storage bounds.
 
 Finite losslessly converted binary64 inputs only. All decisive comparisons

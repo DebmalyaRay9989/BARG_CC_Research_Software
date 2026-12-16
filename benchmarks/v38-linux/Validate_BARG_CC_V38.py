@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Replay exact reference and validate complete trial coverage, summaries and input bytes."""
 import argparse,csv,json,math,random
 from pathlib import Path

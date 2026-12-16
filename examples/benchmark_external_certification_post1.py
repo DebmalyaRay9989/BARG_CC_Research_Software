@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Matched fixed-centroid comparison; external-library adapters, not full competitor packages."""
 import argparse
 import hashlib

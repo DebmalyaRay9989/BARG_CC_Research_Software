@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """MFEAT audit for BARG-CC 0.1.3. Human review required before research use."""
 import argparse
 import hashlib

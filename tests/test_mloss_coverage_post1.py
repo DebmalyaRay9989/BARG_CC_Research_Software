@@ -1,3 +1,4 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
 # SPDX-License-Identifier: MIT
 """Behavioral regression tests for the v0.1.6.post1 coverage gaps."""
 import builtins

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 import numpy as np
 from bargcc import certified_strength, fuse_blocks, BARGCCKMeans, block_perturbation_bound
 

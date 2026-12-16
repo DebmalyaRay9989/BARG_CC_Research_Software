@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Prepared exact Voronoi certification for fixed binary64 centroids.
 
 All comparisons use Python integers; no upstream error-bound guarantee.

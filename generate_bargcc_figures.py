@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Generate BARG-CC documentation figures from archived evidence, not new experiments.
 Run from repository root: python generate_bargcc_figures.py
 """

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Paired timing on immutable V3.6 inputs and verified geometric audit results.
 Copy next to voronoi_document_audit.py. No new certification results inferred.
 """

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Compare saved FUNSD v0.1.3 and singleton-aware candidate JSON records.
 Run from repository root. This checks records, not independent experiment provenance.
 """

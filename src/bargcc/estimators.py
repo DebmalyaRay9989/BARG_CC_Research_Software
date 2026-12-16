@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """scikit-learn-style convenience wrappers, not learned reliability estimators."""
 import numpy as np
 from sklearn.base import BaseEstimator, TransformerMixin, ClusterMixin

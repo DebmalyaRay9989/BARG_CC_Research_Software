@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Manuscript-aligned *fixed-mask, fixed-embedding* BARG-CC primitives.
 
 The guarantees do not cover changing masks, retrained encoders, reclustered

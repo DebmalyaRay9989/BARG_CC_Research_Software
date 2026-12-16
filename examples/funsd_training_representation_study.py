@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Exploratory FUNSD representation study; official test files are never read.
 Run from any directory. Requires numpy, scikit-learn, Pillow and bargcc==0.1.4.
 Validation labels are evaluation/model-selection only, not fitting inputs.

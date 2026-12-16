@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Run from BARG-CC repository root. No install, git commit, push or release."""
 import argparse
 import hashlib

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Simple CLI: validate and fuse NPZ files without accessing network/services."""
 import argparse
 import json

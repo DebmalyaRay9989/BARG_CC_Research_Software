@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Exploratory FUNSD geometry ablation for BARG-CC 0.1.4.
 Requires funsd_research_audit_v014.py beside this file, Pillow, and bargcc.
 Official document split; no labels in fitting; no test-driven model selection.

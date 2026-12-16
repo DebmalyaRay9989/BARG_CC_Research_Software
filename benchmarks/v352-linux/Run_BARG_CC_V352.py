@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """BARG-CC V3.5.2 standalone runner, for Windows PowerShell or Linux.
 
 Requires Python >=3.11 and genuine installed bargcc==0.1.6.post1.
