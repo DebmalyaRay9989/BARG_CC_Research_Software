@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """FUNSD entity clustering with BARG-CC 0.1.4; controlled corruption, not measured OCR reliability.
 Uses official document split. Review before scientific use. Requires Pillow.
 """

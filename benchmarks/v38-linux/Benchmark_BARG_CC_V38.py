@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Controlled one-factor-at-a-time scalability benchmark; synthetic dyadic geometry."""
 import argparse, csv, json, math, random, statistics, subprocess, sys, time
 from pathlib import Path

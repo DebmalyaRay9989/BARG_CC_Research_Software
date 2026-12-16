@@ -1,0 +1,862 @@
+version = 1
+
+# Explicitly reviewed file-level licensing metadata.
+# Historical evidence files remain unmodified.
+
+[[annotations]]
+path = ".gitattributes"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/ISSUE_TEMPLATE/bug.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/ISSUE_TEMPLATE/improvement.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/ISSUE_TEMPLATE/reproducibility.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/workflows/bargcc-v352-linux.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/workflows/bargcc-v36-linux.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/workflows/bargcc-v37-linux.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/workflows/bargcc-v38-linux.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/workflows/ci.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/workflows/community-validation-v2.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/workflows/docs.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/workflows/draft-pdf.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/workflows/mkdocs-pages.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/workflows/public-package.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/workflows/publish-pypi.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/workflows/release-validation-v018.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/workflows/voronoi-cross-platform.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".gitignore"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "ARCHITECTURE_MAPPING.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "CHANGELOG.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "CITATION.cff"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "CODE_OF_CONDUCT.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "COMMUNITY.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "CONTRIBUTING.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "HUMAN_VERIFICATION.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "INDEPENDENT_EVALUATION.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "LOCAL_VALIDATION.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "MANIFEST.in"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "PACKAGE_SHA256.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "PUBLISH_PYPI.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "README.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "README_CACHED_VORONOI.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "README_VORONOI.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "RELEASE_NOTES_V018.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "RELEASE_SOURCE_V018.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "REPRODUCIBILITY_V5.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "RESEARCH_IMPACT.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "REVIEW_BEFORE_SUBMISSION_V5.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "ROADMAP.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "SUPPORT.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "WINDOWS_INSTALL.ps1"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "benchmark_evidence/archived_integration_tests.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "benchmark_evidence/boundary_audit_v015_archived.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "benchmark_evidence/exact_integer_benchmark_container.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "benchmark_evidence/hybrid_benchmark_container.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "benchmarks/v352-linux/README.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "benchmarks/v352-linux/requirements.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "benchmarks/v36-linux/.gitattributes"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "benchmarks/v36-linux/README.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "benchmarks/v36-linux/parent_metadata.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "benchmarks/v36-linux/parent_per_seed.csv"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "benchmarks/v36-linux/requirements.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "benchmarks/v37-linux/.gitattributes"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "benchmarks/v37-linux/README.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "benchmarks/v37-linux/requirements.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "benchmarks/v38-linux/README.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "community/INDEPENDENT_TEST_GUIDE.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "community/METRICS.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "community/STARTER_TASKS.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "community/metrics_baseline.csv"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "community_adoption_v2/ADOPTION_EVIDENCE.csv"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "community_adoption_v2/COMMUNITY_EVIDENCE_POLICY.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "community_adoption_v2/EXTERNAL_EVALUATION_PROTOCOL.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "community_adoption_v2/EXTERNAL_EVALUATION_REPORT.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "community_adoption_v2/Independent_Evaluation.ipynb"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "community_adoption_v2/README.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "docs/api-reference.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "docs/api.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "docs/assets/benchmarks/certification_coverage.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/assets/benchmarks/certification_coverage.svg"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/assets/benchmarks/certification_speedup.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/assets/benchmarks/certification_speedup.svg"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/assets/benchmarks/gating_sensitivity.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/assets/benchmarks/gating_sensitivity.svg"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/assets/benchmarks/memory_consumption.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/assets/benchmarks/memory_consumption.svg"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/index.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "docs/performance.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "docs/release_checklist.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "docs/research_audit.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "docs/robustness.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "docs/scope.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "docs/v3_benchmark_notes.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "evidence/README.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "evidence/boundary_audit_public_v015_windows.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/boundary_audit_v016_windows.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/digits_multiseed_summary_v013.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/digits_multiseed_v013.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/digits_multiseed_windows_v013.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/digits_stability_audit.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/environment_v012.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/environment_v013.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/environment_windows_v013.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/funsd_geometry_ablation_v013.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/funsd_geometry_ablation_v014_candidate.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/funsd_multiseed_v013.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/funsd_multiseed_v014_candidate.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/funsd_public_release_v014_smoke.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/funsd_training_representation_v014.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/integrated_funsd_public_v015_windows.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/integrated_mfeat_public_v015_windows.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mfeat_multiseed_v013.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_external_certification/external_certification_windows.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_post1_regression/coverage_enhanced.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_post1_regression/pytest_enhanced.xml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_post1_regression/regression_enhanced.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_v016_post1/exact_integer_benchmark.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_v016_post1/external_digits_benchmark.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_v016_post1/gating_sensitivity_benchmark.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_v016_post1/hardware_cpu.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_v016_post1/hardware_memory.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_v016_post1/hybrid_benchmark.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_v016_post1/memory_benchmark.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_v3_windows/dependency_validation.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_v3_windows/fallback_local.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_v3_windows/hardware_cpu.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_v3_windows/hardware_memory.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_v3_windows/python_version.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/mloss_v3_windows/requirements_validated.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/public_install_validation_v016_post1.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/release_validation_v015_windows.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/statistical_summary_v3.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/test_coverage_v015_candidate.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/test_coverage_v016_windows.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/test_results.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/test_results_v012.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/test_results_v013.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/test_results_windows_v013.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/test_results_windows_v016.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/voronoi_synthetic_audit.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "evidence/voronoi_synthetic_audit_local.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "mkdocs.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "notebooks/BARG_CC_Digits_Benchmark.ipynb"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "notebooks/BARG_CC_Interactive_Tutorial.ipynb"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "paper/BEFORE_SUBMISSION.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "paper/architecture.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "paper/coverage.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "paper/figures/architecture.pdf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "paper/figures/architecture.png"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "paper/figures/architecture.svg"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "paper/paper.bib"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "paper/paper.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "pyproject.toml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"

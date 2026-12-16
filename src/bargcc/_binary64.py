@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Lossless conversion at certificate boundaries (candidate, MIT)."""
 import numpy as np
 

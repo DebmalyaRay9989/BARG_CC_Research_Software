@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """FUNSD conditional numerical audit, preserving v0.1.4 preprocessing.
 Synthetic corruption and availability; no end-to-end fusion-rounding guarantee.
 """

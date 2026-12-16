@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Compare conditional centroid decisions on a real dataset, not a fusion proof."""
 import argparse
 import hashlib

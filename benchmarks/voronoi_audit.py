@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Deterministic synthetic audit; not a real-data benchmark or performance test."""
 import argparse
 import json

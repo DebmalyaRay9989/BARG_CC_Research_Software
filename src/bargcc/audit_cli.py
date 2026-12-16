@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """NPZ-only numerical audit command. No pickle or model deserialization."""
 import json
 from pathlib import Path

@@ -8,7 +8,7 @@ authors:
   - family-names: Ray
     given-names: Debmalya
 
-version: "0.1.8"
+version: "0.1.9"
 license: MIT
 
 repository-code: "https://github.com/DebmalyaRay9989/BARG_CC_Research_Software"

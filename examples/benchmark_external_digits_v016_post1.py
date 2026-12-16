@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Matched scikit-learn clustering baseline for BARG-CC (synthetic view corruption)."""
 import argparse
 import json

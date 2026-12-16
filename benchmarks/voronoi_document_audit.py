@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Replay immutable V3.6 document-derived inputs; no new data generation."""
 import argparse
 import csv

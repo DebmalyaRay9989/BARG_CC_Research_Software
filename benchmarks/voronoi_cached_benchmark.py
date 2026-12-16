@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Paired timing of cold and prepared geometric APIs on V3.6 inputs.
 Requires existing voronoi_document_audit.py and voronoi_efficiency_benchmark.py.
 """

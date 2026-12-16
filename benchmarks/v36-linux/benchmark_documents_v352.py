@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Pre-specified real-document benchmark; labels used only in evaluation.
 Requires installed bargcc==0.1.6.post1. --smoke uses synthetic toy documents.
 """

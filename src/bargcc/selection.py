@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Fail-closed decision logic. Confidence bounds MUST be justified externally."""
 from dataclasses import dataclass
 import math

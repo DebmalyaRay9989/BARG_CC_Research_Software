@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Interval-filtered exact fixed-centroid certification for binary64 inputs.
 
 The interval path assumes IEEE-754 binary64 round-to-nearest basic arithmetic,

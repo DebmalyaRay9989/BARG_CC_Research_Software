@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Fixed-centroid certification on reconstructed 20Newsgroups embeddings.
 No guarantee is made for text changes, re-fitting centroids or semantic correctness.
 """

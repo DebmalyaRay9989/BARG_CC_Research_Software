@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Recreate Figure 1 as vector PDF/SVG and high-resolution PNG."""
 from pathlib import Path
 import matplotlib.pyplot as plt

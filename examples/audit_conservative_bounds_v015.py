@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Compare the original analytical expression with its exact upward rounding."""
 import hashlib
 import json

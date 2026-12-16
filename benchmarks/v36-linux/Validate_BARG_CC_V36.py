@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Validate manifest, complete case grid, stored row decisions and exact reference."""
 import argparse,csv,hashlib,json,math
 from pathlib import Path

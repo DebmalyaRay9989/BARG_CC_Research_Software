@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Conservative filter for exact fixed-center Voronoi audits (candidate, MIT).
 
 Assumes IEEE binary64 round-to-nearest basic arithmetic and correctly rounded

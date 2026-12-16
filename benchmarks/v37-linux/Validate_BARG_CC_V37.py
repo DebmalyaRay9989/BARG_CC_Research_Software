@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Independent coverage/integrity check against the immutable V3.6 parent."""
 import argparse,csv,json,math,random
 from pathlib import Path

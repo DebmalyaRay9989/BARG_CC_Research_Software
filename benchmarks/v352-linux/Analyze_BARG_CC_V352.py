@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """BARG-CC V3.5.2 descriptive analysis. Python 3.11+, standard library only.
 Usage: python Analyze_BARG_CC_V352.py RESULTS.zip [--output NEW_DIRECTORY]
 Validates original protocol and archive manifest before any analysis.

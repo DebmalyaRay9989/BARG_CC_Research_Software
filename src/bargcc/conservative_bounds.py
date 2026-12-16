@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Conservative binary64 bounds for ideal fixed-mask BARG-CC fusion.
 
 Inputs are converted to stored binary64 values before exact arithmetic.

@@ -1,3 +1,4 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
 # SPDX-License-Identifier: MIT
 """Controlled exact-fallback workload. Not a full-package or external-library test."""
 import argparse, hashlib, importlib, importlib.metadata, json, platform, statistics, sys, time, tracemalloc, gc

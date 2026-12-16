@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Fixed-mask, frozen-feature, fixed-centroid research audits.
 
 Scores and masks are supplied by the caller. Labels are used only for optional

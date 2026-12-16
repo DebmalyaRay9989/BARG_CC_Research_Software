@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Exact fixed-centroid decisions for stored binary64 inputs.
 
 The caller must supply a valid displacement bound. This module does not

@@ -8,3 +8,60 @@ include CONTRIBUTING.md CHANGELOG.md CITATION.cff
 recursive-include paper *.md *.bib *.png
 recursive-include evidence *.json *.txt *.md
 include LOCAL_VALIDATION.md
+include REUSE.toml
+recursive-include LICENSES *.txt
+exclude benchmarks/v37-linux/parent_v36.zip
+
+# Research material distributed separately
+exclude evidence/boundary_audit_public_v015_windows.json
+exclude evidence/boundary_audit_v016_windows.json
+exclude evidence/digits_multiseed_summary_v013.txt
+exclude evidence/digits_multiseed_v013.json
+exclude evidence/digits_multiseed_windows_v013.json
+exclude evidence/digits_stability_audit.json
+exclude evidence/environment_v012.txt
+exclude evidence/environment_v013.txt
+exclude evidence/environment_windows_v013.txt
+exclude evidence/funsd_geometry_ablation_v013.json
+exclude evidence/funsd_geometry_ablation_v014_candidate.json
+exclude evidence/funsd_multiseed_v013.json
+exclude evidence/funsd_multiseed_v014_candidate.json
+exclude evidence/funsd_public_release_v014_smoke.json
+exclude evidence/funsd_training_representation_v014.json
+exclude evidence/integrated_funsd_public_v015_windows.json
+exclude evidence/integrated_mfeat_public_v015_windows.json
+exclude evidence/mfeat_multiseed_v013.json
+exclude evidence/mloss_external_certification/external_certification_windows.json
+exclude evidence/mloss_post1_regression/coverage_enhanced.json
+exclude evidence/mloss_post1_regression/regression_enhanced.txt
+exclude evidence/mloss_v016_post1/exact_integer_benchmark.json
+exclude evidence/mloss_v016_post1/external_digits_benchmark.json
+exclude evidence/mloss_v016_post1/gating_sensitivity_benchmark.json
+exclude evidence/mloss_v016_post1/hardware_cpu.json
+exclude evidence/mloss_v016_post1/hardware_memory.json
+exclude evidence/mloss_v016_post1/hybrid_benchmark.json
+exclude evidence/mloss_v016_post1/memory_benchmark.json
+exclude evidence/mloss_v3_windows/dependency_validation.txt
+exclude evidence/mloss_v3_windows/fallback_local.json
+exclude evidence/mloss_v3_windows/hardware_cpu.json
+exclude evidence/mloss_v3_windows/hardware_memory.json
+exclude evidence/mloss_v3_windows/python_version.txt
+exclude evidence/mloss_v3_windows/requirements_validated.txt
+exclude evidence/public_install_validation_v016_post1.txt
+exclude evidence/release_validation_v015_windows.txt
+exclude evidence/statistical_summary_v3.json
+exclude evidence/test_coverage_v015_candidate.json
+exclude evidence/test_coverage_v016_windows.json
+exclude evidence/test_results.txt
+exclude evidence/test_results_v012.txt
+exclude evidence/test_results_v013.txt
+exclude evidence/test_results_windows_v013.txt
+exclude evidence/test_results_windows_v016.txt
+exclude evidence/voronoi_synthetic_audit.json
+exclude evidence/voronoi_synthetic_audit_local.json
+exclude paper/architecture.png
+exclude paper/coverage.png
+exclude paper/figures/architecture.png
+exclude paper/paper.bib
+exclude paper/paper.md
+include benchmarks/voronoi_reference.py

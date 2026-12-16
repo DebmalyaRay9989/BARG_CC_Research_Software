@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Exploratory paired Digits sensitivity audit; no parameter selection or accuracy guarantee."""
 import argparse
 import json

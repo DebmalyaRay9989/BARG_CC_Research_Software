@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Reproducible stress and fallback-cost audit for BARG-CC exact APIs.
 Synthetic cases; not estimates of errors in real datasets. No file overwrite.
 Run from a reviewed repository or installed release; hashes identify actual modules.

@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Optional torch reference architecture, not an archived-checkpoint reproduction.
 
 The neural training recipe and objectives in the paper are not fully specified

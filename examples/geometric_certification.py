@@ -1,4 +1,7 @@
-﻿# Exact geometric certification
+﻿# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
+# Exact geometric certification
 
 import numpy as np
 

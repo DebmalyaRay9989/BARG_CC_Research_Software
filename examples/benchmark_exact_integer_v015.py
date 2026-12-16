@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """Reproduce rational-versus-integer comparison using synthetic inputs."""
 import argparse
 import hashlib

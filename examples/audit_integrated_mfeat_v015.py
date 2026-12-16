@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
 """MFEAT conditional decision audit; no end-to-end fusion guarantee.
 Uses six supplied views and the prior train-only standardization protocol.
 """

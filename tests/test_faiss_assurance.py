@@ -1,4 +1,7 @@
-﻿import numpy as np
+﻿# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+
+import numpy as np
 import pytest
 
 faiss = pytest.importorskip("faiss")
