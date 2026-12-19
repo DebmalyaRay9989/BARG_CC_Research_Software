@@ -860,3 +860,63 @@ path = "pyproject.toml"
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Debmalya Ray"
 SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "notebooks/SROIE2019/v0.1.9/BARG_CC_SROIE2019_Advanced_Research_Tutorial.ipynb"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "notebooks/SROIE2019/v0.1.9/BARG_CC_SROIE2019_Advanced_Research_Tutorial.pdf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "notebooks/SROIE2019/v0.1.9/BARG_CC_SROIE2019_Detailed_Research_Tutorial.ipynb"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "notebooks/SROIE2019/v0.1.9/README.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "notebooks/SROIE2019/v0.1.9/SHA256SUMS.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/sroie2019/BARG_CC_SROIE2019_Detailed_Research_Tutorial.ipynb"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/sroie2019/BARG_CC_SROIE_Complete_PCA.pdf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/sroie2019/PCA_Cluster_Visualization.pdf"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/sroie2019/README.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/sroie2019/SHA256SUMS.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
