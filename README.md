@@ -213,3 +213,14 @@ distinguished from independent scientific adoption.
 
 <!-- BARGCC-COMMUNITY-V2-END -->
 
+
+## BARG-CC 0.1.9: Extended Research Validation
+
+Internal experiments on SROIE2019 and BEIR SciFact comprise
+519,525 document-model-depth evaluation cases.
+
+- SROIE2019: 309,600 evaluations; 63.260% storage reduction.
+- SciFact: 209,925 evaluations; 59.046% storage reduction.
+
+[Research reports, Jupyter tutorial and scientific scope](research-evidence/v0.1.9/sroie2019/README.md)
+
