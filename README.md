@@ -216,3 +216,18 @@ distinguished from independent scientific adoption.
 ## SROIE2019 research supplement for v0.1.9
 
 See the [SROIE2019 research tutorial and evidence](notebooks/SROIE2019/v0.1.9/README.md) for the historical receipt benchmark and separate executable synthetic demonstration, or download the assets from the [existing v0.1.9 release](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/releases/tag/v0.1.9). BARG-CC package version and core software are unchanged. Historical results are not independently replicated.
+
+
+## BARG-CC 0.1.9: Extended Research Validation
+
+Internal experiments on SROIE2019 and BEIR SciFact comprise
+519,525 dependent document-model-depth evaluation cases.
+
+- SROIE2019: 309,600 evaluations; 63.260% reported storage reduction.
+- SciFact: 209,925 evaluations; 59.046% reported storage reduction.
+
+These evaluations are not independent document samples.
+Results concern fixed-centroid certification under the
+evaluated protocols. Independent replication remains outstanding.
+
+[Research reports and scientific scope](research-evidence/v0.1.9/sroie2019/README.md)
