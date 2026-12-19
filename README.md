@@ -213,3 +213,6 @@ distinguished from independent scientific adoption.
 
 <!-- BARGCC-COMMUNITY-V2-END -->
 
+## SROIE2019 research supplement for v0.1.9
+
+See the [SROIE2019 research tutorial and evidence](notebooks/SROIE2019/v0.1.9/README.md) for the historical receipt benchmark and separate executable synthetic demonstration, or download the assets from the [existing v0.1.9 release](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/releases/tag/v0.1.9). BARG-CC package version and core software are unchanged. Historical results are not independently replicated.
