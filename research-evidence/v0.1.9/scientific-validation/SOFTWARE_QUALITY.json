@@ -1,0 +1,24 @@
+{
+  "software_version": "0.1.9",
+  "audit": "Historical author-run Windows Python 3.12.16 audit",
+  "tests_passed": 463,
+  "tests_skipped": 14,
+  "tests_failed": 0,
+  "tests_errors": 0,
+  "statement_coverage_percent": 92.61,
+  "branch_coverage_percent": 88.31,
+  "combined_coverage_percent": 91.59,
+  "statement_counts": [
+    915,
+    988
+  ],
+  "branch_counts": [
+    272,
+    308
+  ],
+  "count_order": [
+    "covered",
+    "total"
+  ],
+  "independent_replication_established": false
+}

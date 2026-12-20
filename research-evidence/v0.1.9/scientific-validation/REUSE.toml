@@ -1,0 +1,7 @@
+version = 1
+
+[[annotations]]
+path = ["AGGREGATE_RESULTS.csv", "COMMUNITY_METRICS.json", "DATA_AVAILABILITY.md", "LICENSING.md", "README.md", "REPRODUCIBILITY_PROTOCOL.md", "SCIENTIFIC_LIMITATIONS.md", "SCIENTIFIC_VALIDATION.md", "SHA256SUMS.csv", "SOFTWARE_QUALITY.json"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"

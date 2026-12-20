@@ -1,0 +1,15 @@
+Workload,Metric,Value,Unit
+SciFact,evaluation_cases,209925,cases
+SciFact-Open,evaluation_cases,2025000,cases
+SROIE2019,evaluation_cases,309600,cases
+SciFact-Open,box_coverage,88.28,percent
+SciFact-Open,ball_coverage,82.42,percent
+SROIE2019,exact_coverage,75.92,percent
+SROIE2019,gap_coverage,62.82,percent
+SROIE2019,coverage_gain,13.10,percentage_points
+SciFact-Open,storage_saving,59.06,percent
+SROIE2019,storage_saving,63.26,percent
+SROIE2019,paired_runtime_speedup,1.850,ratio
+Software,tests_passed,463,tests
+Software,tests_skipped,14,tests
+Software,combined_coverage,91.59,percent

@@ -1,0 +1,15 @@
+{
+  "reconciliation_date": "2026-12-20",
+  "scope": "Historical project snapshot. Observation windows are as recorded, not live counts.",
+  "pypi_last_month": 1103,
+  "pypi_last_week": 256,
+  "pypi_last_day": 21,
+  "github_stars": 1,
+  "github_forks": 0,
+  "unique_recovered_records": 36,
+  "owner_submissions": 36,
+  "non_owner_non_bot_submissions_in_recovered_records": 0,
+  "pagination_completeness_established": false,
+  "version_specific_downloads": false,
+  "independent_adoption_established": false
+}
