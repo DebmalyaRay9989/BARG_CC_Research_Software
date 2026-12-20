@@ -1,0 +1,200 @@
+{
+  "dataset": "SciFact-Open 50K deterministic additional-document subset",
+  "url": "https://github.com/dwadden/scifact-open",
+  "source_archive_sha256": "8f4dc238b2eff422bab5c7918fcbddb6996b29d37cb887942ef6ee1a16fb3415",
+  "source_corpus_sha256": "ae01ebc375974110b7e672ce1a1866ba56ec15e450f4aededfd2f263aa1b640a",
+  "corpus_sha256": "ae660232b2a566ae9ef839b1ad67e1c8f86a8de80c3b63fdaa8d136a4fa98e46",
+  "split_sha256": "fe2a96c1dd2491843074834b1ccbd2362db7b1cca9bacd9a798877163b5f8ce2",
+  "previous_split_sha256": "65c8a402b41abb64ced2be09e1600112b32b064660e517bfaa883b148bdf8161",
+  "representation": {
+    "encoder": "train-only TF-IDF plus 128-component randomized SVD, L2 normalized",
+    "vocabulary": 20000,
+    "explained_variance": 0.10203778743743896,
+    "train": 35000,
+    "test": 15000,
+    "dimension": 128,
+    "exact_normalized_text_groups": 50000,
+    "zero_train": 0,
+    "zero_test": 0
+  },
+  "seeds": [
+    11,
+    23,
+    37,
+    47,
+    59
+  ],
+  "cluster_counts": [
+    20,
+    50,
+    100
+  ],
+  "fits": 15,
+  "bit_depths": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "batch_size": 512,
+  "total_document_fit_depth_pairs": 2025000,
+  "ball_policy_comparisons": 4050000,
+  "exact_oracle_mismatches": 0,
+  "scale_api_positive_original_label_discrepancy": 0,
+  "storage": {
+    "float32": {
+      "bytes": 7695008,
+      "sha256": "93de85c42040ecf1fed09fb94b29ef57e42c45a3e2f83b35a47b7da29b76c691",
+      "compressed": 0,
+      "fallback": 15000
+    },
+    "fixed8": {
+      "bytes": 6042112,
+      "sha256": "50eeef33efe045551450e94369bf7cd618ce10d7f15f6dc558bac081ad2504d7",
+      "compressed": 4396,
+      "fallback": 10604
+    },
+    "fixed12": {
+      "bytes": 3710144,
+      "sha256": "12a2974a55f382db569dcc517866e8b91e763d3cbca228d2768979d6cff59d42",
+      "compressed": 12772,
+      "fallback": 2228
+    },
+    "adaptive": {
+      "bytes": 3150112,
+      "sha256": "2b5a6d45d3f726f31b651ffe23174c8cbf2e682e4ed26df497150fd74676efc7",
+      "compressed": 12772,
+      "fallback": 2228,
+      "saving_vs_float32_percent": 59.0629145544748,
+      "saving_vs_fixed12_percent": 15.094616273654072,
+      "depth_histogram": {
+        "0": 2228,
+        "4": 5,
+        "5": 228,
+        "6": 843,
+        "7": 1517,
+        "8": 1803,
+        "9": 2194,
+        "10": 2378,
+        "11": 2173,
+        "12": 1631
+      }
+    }
+  },
+  "summary": {
+    "4": {
+      "n": 225000,
+      "scale": 4610,
+      "measured": 25840,
+      "box": 20601,
+      "changed": 15825,
+      "simple": 97,
+      "simple_false": 0,
+      "bisector": 4610,
+      "bisector_false": 0
+    },
+    "5": {
+      "n": 225000,
+      "scale": 40371,
+      "measured": 86701,
+      "box": 77309,
+      "changed": 7455,
+      "simple": 1949,
+      "simple_false": 0,
+      "bisector": 40371,
+      "bisector_false": 0
+    },
+    "6": {
+      "n": 225000,
+      "scale": 101177,
+      "measured": 143007,
+      "box": 135731,
+      "changed": 3532,
+      "simple": 17803,
+      "simple_false": 0,
+      "bisector": 101177,
+      "bisector_false": 0
+    },
+    "7": {
+      "n": 225000,
+      "scale": 152489,
+      "measured": 179897,
+      "box": 175322,
+      "changed": 1779,
+      "simple": 66543,
+      "simple_false": 0,
+      "bisector": 152489,
+      "bisector_false": 0
+    },
+    "8": {
+      "n": 225000,
+      "scale": 185454,
+      "measured": 201251,
+      "box": 198634,
+      "changed": 807,
+      "simple": 124234,
+      "simple_false": 0,
+      "bisector": 185454,
+      "bisector_false": 0
+    },
+    "9": {
+      "n": 225000,
+      "scale": 204335,
+      "measured": 212899,
+      "box": 211505,
+      "changed": 409,
+      "simple": 167098,
+      "simple_false": 0,
+      "bisector": 204335,
+      "bisector_false": 0
+    },
+    "10": {
+      "n": 225000,
+      "scale": 214480,
+      "measured": 218964,
+      "box": 218231,
+      "changed": 241,
+      "simple": 193903,
+      "simple_false": 0,
+      "bisector": 214480,
+      "bisector_false": 0
+    },
+    "11": {
+      "n": 225000,
+      "scale": 219748,
+      "measured": 221994,
+      "box": 221629,
+      "changed": 106,
+      "simple": 208889,
+      "simple_false": 0,
+      "bisector": 219748,
+      "bisector_false": 0
+    },
+    "12": {
+      "n": 225000,
+      "scale": 222359,
+      "measured": 223480,
+      "box": 223298,
+      "changed": 51,
+      "simple": 216871,
+      "simple_false": 0,
+      "bisector": 222359,
+      "bisector_false": 0
+    }
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "bargcc": "0.1.9",
+    "threadpoolctl": "3.6.0"
+  },
+  "scope": "Author-side evaluation on additional SciFact-Open documents. Fixed-centroid certification, not retrieval relevance, independent adoption, or independent observations across fits/depths. Timings descriptive: package_seconds includes two ball calls, baseline_combined_seconds excludes center-separation preparation, oracle excludes bounds construction; not comparable as a speedup."
+}

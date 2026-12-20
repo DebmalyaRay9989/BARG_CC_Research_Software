@@ -1,0 +1,34 @@
+{
+  "status": "PASSED",
+  "timestamp": "20261217_203439",
+  "evaluation_cases": 209925,
+  "exact_oracle_mismatches": 0,
+  "certified_label_discrepancies": 0,
+  "scalar_checks": 36,
+  "scalar_mismatches": 0,
+  "packed_files_verified": {
+    "float32.bin": {
+      "bytes": 797723,
+      "sha256": "11a2ff873b9d7c40f8976dbb5b4e98bbc17ca3fecf904e706d03b6f31a4f43af",
+      "byte_identical_to_previous_windows_run": true
+    },
+    "fixed8.bin": {
+      "bytes": 636795,
+      "sha256": "82d99292c3b9ab4931782c884e4e5870ef1187bd2382ccf1da17d82db3382135",
+      "byte_identical_to_previous_windows_run": true
+    },
+    "fixed12.bin": {
+      "bytes": 383387,
+      "sha256": "5a70a23750c52fadca96e1d2a53ee624ae61b7bb30d269beac9633444bdd6d1f",
+      "byte_identical_to_previous_windows_run": true
+    },
+    "adaptive.bin": {
+      "bytes": 326699,
+      "sha256": "a7f20b57d0f7ddc1e609d9d5bde64512df1ed4a4e9d6eeda86dd74f1438e4604",
+      "byte_identical_to_previous_windows_run": true
+    }
+  },
+  "storage_reduction_percent": 59.046059847841924,
+  "dataset_sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165",
+  "scope": "Author-side Windows experimental repeatability on the same dataset and protocol; not independent researcher replication."
+}
