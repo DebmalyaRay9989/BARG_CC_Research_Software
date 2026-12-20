@@ -231,3 +231,40 @@ Results concern fixed-centroid certification under the
 evaluated protocols. Independent replication remains outstanding.
 
 [Research reports and scientific scope](research-evidence/v0.1.9/sroie2019/README.md)
+
+<!-- BARGCC-019-LARGE-DATASET-EVIDENCE -->
+
+## Large-dataset research evidence — BARG-CC 0.1.9
+
+The curated research evidence collection documents
+author-reported numerical validation across BEIR SciFact,
+SciFact-Open and SROIE2019.
+
+| Research workload | Repeated evaluation cases |
+|---|---:|
+| BEIR SciFact | 209,925 |
+| SciFact-Open | 2,025,000 |
+| SROIE2019 | 309,600 |
+| Total | 2,544,525 |
+
+The collection includes:
+
+- Six research and reproducibility Python scripts.
+- Scientific benchmark reports and per-fit results.
+- SciFact repeatability evidence.
+- Software testing and coverage evidence.
+- File-level licensing and SHA256 provenance.
+- Portable execution instructions.
+- Scientific limitations and redistribution conditions.
+
+[Explore the research evidence](research-evidence/v0.1.9/large-dataset-reproducibility/README.md)
+
+The reported evaluation counts include repeated fits
+and precision levels, not independent observations.
+
+Independent external researcher replication is not established.
+Some original research materials remain private pending
+redistribution and privacy clearance.
+
+This documentation and evidence update does not modify
+the existing BARG-CC 0.1.9 PyPI distributions.

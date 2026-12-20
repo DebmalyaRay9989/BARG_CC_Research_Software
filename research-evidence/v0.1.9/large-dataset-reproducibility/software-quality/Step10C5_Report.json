@@ -1,0 +1,10 @@
+{
+  "manuscript_version": "V36.2",
+  "software_version": "0.1.9",
+  "github_commit": "0ccfd259fe90cfe3b5709080098dca4d56045c42",
+  "test_exit_code": 0,
+  "environment": "Fresh Python virtual environment",
+  "test_status": "PASS",
+  "independent_research_replication": false,
+  "historical_environment_equivalence": "NOT_ESTABLISHED"
+}

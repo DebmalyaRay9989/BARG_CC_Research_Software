@@ -1,0 +1,195 @@
+{
+  "dataset": "BEIR SciFact corpus",
+  "url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip",
+  "archive_sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165",
+  "corpus_sha256": "dec31c8182f3d744c7d2c09423756fd1d17cbef75808db13ba01cc0aab4d1ac6",
+  "representation": {
+    "encoder": "train-only TF-IDF plus 128-component randomized SVD, L2 normalized",
+    "vocabulary": 20000,
+    "explained_variance": 0.1523476094007492,
+    "train": 3628,
+    "test": 1555,
+    "dimension": 128,
+    "exact_normalized_text_groups": 5183,
+    "zero_train": 0,
+    "zero_test": 0
+  },
+  "seeds": [
+    11,
+    23,
+    37,
+    47,
+    59
+  ],
+  "cluster_counts": [
+    20,
+    50,
+    100
+  ],
+  "fits": 15,
+  "bit_depths": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "total_document_fit_depth_pairs": 209925,
+  "exact_oracle_mismatches": 0,
+  "scale_api_positive_original_label_discrepancy": 0,
+  "storage": {
+    "float32": {
+      "bytes": 797723,
+      "sha256": "11a2ff873b9d7c40f8976dbb5b4e98bbc17ca3fecf904e706d03b6f31a4f43af",
+      "compressed": 0,
+      "fallback": 1555
+    },
+    "fixed8": {
+      "bytes": 636795,
+      "sha256": "82d99292c3b9ab4931782c884e4e5870ef1187bd2382ccf1da17d82db3382135",
+      "compressed": 428,
+      "fallback": 1127
+    },
+    "fixed12": {
+      "bytes": 383387,
+      "sha256": "5a70a23750c52fadca96e1d2a53ee624ae61b7bb30d269beac9633444bdd6d1f",
+      "compressed": 1328,
+      "fallback": 227
+    },
+    "adaptive": {
+      "bytes": 326699,
+      "sha256": "a7f20b57d0f7ddc1e609d9d5bde64512df1ed4a4e9d6eeda86dd74f1438e4604",
+      "compressed": 1328,
+      "fallback": 227,
+      "saving_vs_float32_percent": 59.046059847841924,
+      "saving_vs_fixed12_percent": 14.786103858503285,
+      "depth_histogram": {
+        "0": 227,
+        "4": 1,
+        "5": 23,
+        "6": 91,
+        "7": 115,
+        "8": 198,
+        "9": 218,
+        "10": 281,
+        "11": 245,
+        "12": 156
+      }
+    }
+  },
+  "summary": {
+    "4": {
+      "n": 23325,
+      "scale": 550,
+      "measured": 3290,
+      "box": 2546,
+      "changed": 1503,
+      "simple": 3,
+      "simple_false": 0,
+      "bisector": 550,
+      "bisector_false": 0
+    },
+    "5": {
+      "n": 23325,
+      "scale": 4958,
+      "measured": 9767,
+      "box": 8680,
+      "changed": 746,
+      "simple": 326,
+      "simple_false": 0,
+      "bisector": 4958,
+      "bisector_false": 0
+    },
+    "6": {
+      "n": 23325,
+      "scale": 11204,
+      "measured": 15324,
+      "box": 14457,
+      "changed": 356,
+      "simple": 3040,
+      "simple_false": 0,
+      "bisector": 11204,
+      "bisector_false": 0
+    },
+    "7": {
+      "n": 23325,
+      "scale": 16291,
+      "measured": 19004,
+      "box": 18455,
+      "changed": 180,
+      "simple": 8538,
+      "simple_false": 0,
+      "bisector": 16291,
+      "bisector_false": 0
+    },
+    "8": {
+      "n": 23325,
+      "scale": 19514,
+      "measured": 21078,
+      "box": 20759,
+      "changed": 83,
+      "simple": 13980,
+      "simple_false": 0,
+      "bisector": 19514,
+      "bisector_false": 0
+    },
+    "9": {
+      "n": 23325,
+      "scale": 21327,
+      "measured": 22135,
+      "box": 21981,
+      "changed": 47,
+      "simple": 18048,
+      "simple_false": 0,
+      "bisector": 21327,
+      "bisector_false": 0
+    },
+    "10": {
+      "n": 23325,
+      "scale": 22308,
+      "measured": 22744,
+      "box": 22646,
+      "changed": 18,
+      "simple": 20521,
+      "simple_false": 0,
+      "bisector": 22308,
+      "bisector_false": 0
+    },
+    "11": {
+      "n": 23325,
+      "scale": 22822,
+      "measured": 23038,
+      "box": 22986,
+      "changed": 12,
+      "simple": 21858,
+      "simple_false": 0,
+      "bisector": 22822,
+      "bisector_false": 0
+    },
+    "12": {
+      "n": 23325,
+      "scale": 23063,
+      "measured": 23185,
+      "box": 23160,
+      "changed": 6,
+      "simple": 22607,
+      "simple_false": 0,
+      "bisector": 23063,
+      "bisector_false": 0
+    }
+  },
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "bargcc": "0.1.9",
+    "threadpoolctl": "3.6.0"
+  },
+  "scope": "Internal source-independent dataset validation; no external researcher replication, RAG accuracy, refitting guarantee, retrieval latency, or independent samples over fits/depths. Timings exclude preprocessing, bounds, and index overhead; baseline combined timing is descriptive, not a fair speedup."
+}

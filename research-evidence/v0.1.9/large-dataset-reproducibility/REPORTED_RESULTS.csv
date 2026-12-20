@@ -1,0 +1,5 @@
+﻿workload,evaluation_cases,evidence_type
+SciFact,209925,author_reported
+SciFact-Open,2025000,author_reported
+SROIE2019,309600,author_reported
+TOTAL,2544525,aggregate_repeated_evaluations
