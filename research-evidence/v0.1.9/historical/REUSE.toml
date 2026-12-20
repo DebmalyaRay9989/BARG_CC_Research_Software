@@ -1,0 +1,25 @@
+version = 1
+
+[[annotations]]
+path = [
+    "README.md",
+    "SHA256SUMS.txt",
+    "redacted/benchmarks/v36-linux/parent_metadata.json",
+    "redacted/evidence/mloss_post1_regression/coverage_enhanced.json",
+    "redacted/evidence/mloss_post1_regression/pytest_enhanced.xml",
+    "redacted/evidence/mloss_post1_regression/regression_enhanced.txt",
+    "redacted/evidence/public_install_validation_v016_post1.txt",
+    "redacted/evidence/release_validation_v015_windows.txt",
+    "redacted/evidence/test_results_v012.txt",
+    "redacted/evidence/test_results_windows_v013.txt",
+    "redacted/evidence/test_results_windows_v016.txt",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ".gitattributes"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
