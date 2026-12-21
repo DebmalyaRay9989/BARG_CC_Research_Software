@@ -1,8 +1,8 @@
 ﻿# BARG-CC API Reference
 
-Scientific implementation: v0.1.6
+Historical scientific implementation: v0.1.6
 
-Current distribution: v0.1.6.post1
+Current distribution: v0.1.9
 
 ## Core Operations
 
