@@ -59,6 +59,7 @@ nav:
   - API guide: api.md
   - Release checklist (not a certification of eligibility): release_checklist.md
   - Research audit protocol: research_audit.md
+  - Security requirements and limits: security-requirements.md
   - Scope and limitations: scope.md
   - V3Benchmark: v3_benchmark_notes.md
   - Performance: performance.md
