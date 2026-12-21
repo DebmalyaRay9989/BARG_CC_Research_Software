@@ -31,3 +31,11 @@ Use the [external evaluation protocol](community_adoption_v2/EXTERNAL_EVALUATION
 | Months 10–12 | Assess qualified maintainers, shared decision rights and continuity | Consented appointments and approved governance changes, if achieved |
 
 Review quarterly alongside the canonical roadmap proposed in PR #43. No staffing, funding, response-time guarantee or affiliation is implied. No deputy or independent conduct reviewer is currently confirmed.
+
+## Active public opportunities (2026-12-21)
+
+- [Independent evaluation of 0.1.9 — issue #8](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/issues/8): updated existing invitation, with historical version retained.
+- [Tutorial accessibility and clarity — issue #45](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/issues/45): newcomer documentation task.
+- [Mentorship and cross-institutional participation — issue #46](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/issues/46): voluntary invitation, not an appointment.
+
+These are invitations, not evidence of participation. Keep the existing adoption register empty until qualifying evidence is verified. Issue #4 remains historical.
