@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   regression:
-    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    name: Regression / ${{ matrix.os }} / Python ${{ matrix.python }}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
 
