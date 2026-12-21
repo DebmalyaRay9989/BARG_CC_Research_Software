@@ -4,6 +4,7 @@ permissions:
   contents: read
 jobs:
   tests:
+    name: Python CI / ${{ github.event_name }} / ${{ matrix.python }}
     runs-on: ubuntu-latest
     strategy:
       matrix:
@@ -21,6 +22,7 @@ jobs:
           OMP_NUM_THREADS: "1"
           OPENBLAS_NUM_THREADS: "1"
   neural:
+    name: Neural CI / ${{ github.event_name }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
