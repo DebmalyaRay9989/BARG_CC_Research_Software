@@ -19,10 +19,10 @@ jobs:
       run:
         shell: bash
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.11'
       - name: Install released BARG-CC and dependencies
@@ -47,7 +47,7 @@ jobs:
           fi
           "$PY" benchmarks/v352-linux/Run_BARG_CC_V352.py --workspace "$ROOT" --validate "${archives[0]}"
       - name: Upload validated scientific results
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: BARG-CC-V352-Validated-Results
           path: ${{ runner.temp }}/bargcc-v352/results_v352_real_*.zip
@@ -63,7 +63,7 @@ jobs:
           test "${#archives[@]}" -eq 1
           "$PY" -u benchmarks/v352-linux/Analyze_BARG_CC_V352.py "${archives[0]}" --output "$ROOT/analysis" 2>&1 | tee "$ROOT/analysis.log"
       - name: Upload analysis
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: BARG-CC-V352-Scientific-Analysis
           path: ${{ runner.temp }}/bargcc-v352/analysis/
@@ -71,7 +71,7 @@ jobs:
           retention-days: 30
       - name: Upload diagnostic logs
         if: ${{ always() }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: BARG-CC-V352-Diagnostic-Logs
           path: ${{ runner.temp }}/bargcc-v352/*.log
