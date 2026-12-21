@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: MIT -->
 # Community development and contributor onboarding
 
-This guide complements the existing [contribution rules](CONTRIBUTING.md) and the governance, maintainer, continuity and DCO proposals in [PR #43](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/pull/43). It does not replace those policies or confer authority. Follow the adopted versions when available.
+This guide complements the existing [contribution rules](CONTRIBUTING.md) and the adopted governance, maintainer, continuity and DCO policies in [PR #43](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/pull/43). It does not replace those policies or confer authority. Follow the adopted versions on the default branch.
 
 ## First contribution
 
@@ -30,7 +30,7 @@ Use the [external evaluation protocol](community_adoption_v2/EXTERNAL_EVALUATION
 | Months 7–9 | Encourage sustained review participation and cross-institutional collaboration | Substantive contributions and review records |
 | Months 10–12 | Assess qualified maintainers, shared decision rights and continuity | Consented appointments and approved governance changes, if achieved |
 
-Review quarterly alongside the canonical roadmap proposed in PR #43. No staffing, funding, response-time guarantee or affiliation is implied. No deputy or independent conduct reviewer is currently confirmed.
+Review quarterly alongside the canonical [roadmap](ROADMAP.md) adopted through PR #43. No staffing, funding, response-time guarantee or affiliation is implied. No deputy or independent conduct reviewer is currently confirmed.
 
 ## Active public opportunities (2026-12-21)
 

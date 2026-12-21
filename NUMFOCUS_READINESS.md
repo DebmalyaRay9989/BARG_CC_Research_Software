@@ -48,3 +48,32 @@ PR #44 improves [conduct reporting and enforcement](CODE_OF_CONDUCT.md) and adds
 ## Step 8 — public participation opportunities (2026-12-21)
 
 Audited existing issues #4 and #8; updated #8 for the published 0.1.9 package while retaining its historical invitation. Created distinct starter task #45 and mentorship invitation #46; see [community growth](COMMUNITY_GROWTH.md). No external participants were assigned or contacted directly. The adoption register remains header-only; invitations are not adoption evidence. No scientific tests were executed or software distributions changed.
+
+## Step 12 - Technical integration audit (2026-12-21)
+
+PR #43 has been merged into main at commit
+1d391211b26e5dbe04ebf92a1c3c95fda7158c54.
+
+PR #44 was synchronized at commit
+f85322d79d1cfc93e0d0db5b85d19b46c5e7a7e4.
+
+All 37 CI jobs for that synchronization snapshot passed,
+including regression and release validation across Windows,
+Ubuntu and macOS with Python 3.10-3.13.
+
+The six-file documentation scope, package metadata and
+MIT license were verified against main.
+
+The maintainer's personal DCO 1.1 attestation for the
+synchronization commit was verified:
+
+https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/pull/44#issuecomment-7903782162
+
+Earlier sections are retained as historical audit snapshots.
+Final documentation reconciliation requires fresh CI.
+Historical contribution-rights coverage remains subject
+to review.
+
+Independent adoption, an alternate conduct reviewer,
+a deputy maintainer and distributed leadership remain
+unestablished. No NumFOCUS affiliation is claimed.

@@ -33,3 +33,37 @@ Proposed outreach: NumFOCUS, PyData, FOSS United, RSE communities and external u
 
 ## Release gate
 Review PR #43 first; reconcile PR #44 against updated main, review final-head CI and licensing, and obtain maintainer approval before merging. Confirm current NumFOCUS application availability and criteria before applying. No new package release, algorithm change or affiliation claim is authorized by this dossier.
+
+## Updated technical audit - 2026-12-21
+
+The earlier audit snapshot is retained for provenance.
+
+- PR #43: merged; governance and roadmap adopted.
+- Main commit: 1d391211b26e5dbe04ebf92a1c3c95fda7158c54.
+- PR #44 synchronization commit:
+  f85322d79d1cfc93e0d0db5b85d19b46c5e7a7e4.
+- CI: 37 successful, zero failed, zero cancelled,
+  zero skipped and zero pending at that snapshot.
+- DCO attestation for the synchronization contribution:
+  https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/pull/44#issuecomment-7903782162
+- Package version: 0.1.9, unchanged.
+- Scientific algorithms and numerical evidence: unchanged.
+- MIT software license: unchanged.
+
+CI evidence:
+
+- Regression: https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/runs/50741031273
+- Release validation: https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/runs/50741031319
+- Security: https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/runs/50741031280
+- Documentation: https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/runs/50741031279
+- PR tests: https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/runs/50741031271
+- Push tests: https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/runs/50741028686
+
+These checks apply to the identified synchronization
+snapshot, not subsequent documentation commits.
+
+Final-head CI, contribution-rights review and maintainer
+approval remain required before merging PR #44.
+
+No independent research adoption, distributed leadership
+or NumFOCUS acceptance is claimed.

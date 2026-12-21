@@ -15,7 +15,7 @@ Contributors should maintain accurate records of procedures, limitations and res
 
 ## Confidential reporting
 
-The identified maintainer is Debmalya Ray (@DebmalyaRay9989). If a verified private contact channel is available, use it. Otherwise request a private contact channel through a public issue containing only "Please provide a private conduct reporting channel." Do not include names of affected people, allegations or other sensitive details in public. Verify the recipient before sharing details. Security vulnerabilities follow the separate security reporting procedure when adopted; do not use vulnerability reporting for conduct complaints.
+The identified maintainer is Debmalya Ray (@DebmalyaRay9989). If a verified private contact channel is available, use it. Otherwise request a private contact channel through a public issue containing only "Please provide a private conduct reporting channel." Do not include names of affected people, allegations or other sensitive details in public. Verify the recipient before sharing details. Security vulnerabilities follow the adopted [security reporting procedure](SECURITY.md); do not use vulnerability reporting for conduct complaints.
 
 A report may describe the behaviour, context, relevant evidence and immediate safety needs. Share only necessary information. The maintainer should acknowledge receipt as soon as practicable, restrict access to those necessary for handling the report, and avoid retaliation. No absolute confidentiality or response deadline is promised.
 
