@@ -1,31 +1,96 @@
-<!-- SPDX-License-Identifier: MIT -->
-# BARG-CC research software sustainability roadmap
+\# BARG-CC Research Software Development Roadmap
 
-Baseline: December 2026; current published version: 0.1.9. This is a proposed twelve-month plan, not a claim of completed work or guaranteed service levels.
 
-| Period | Priority | Evidence of completion |
-|---|---|---|
-| Months 1–3 | Documentation, governance, onboarding, licensing and citation review | Reviewed documentation PRs, confirmed reporting contacts, versioned evidence index |
-| Months 4–6 | Reproducibility and dependency compatibility | Recorded clean-environment tests, optional dependency checks, benchmark protocols and limitations |
-| Months 7–9 | External evaluation and community development | Genuine public contributions, consented evaluation reports, transparent review decisions |
-| Months 10–12 | Sustainability review and distributed leadership | Maintenance review, consented active maintainers where available, documented decision rights, updated readiness assessment |
 
-## Ongoing maintenance
+\## Current release: v0.1.3
 
-Review issues and dependency/security alerts regularly on a best-effort basis. Prioritize numerical correctness, reproducibility and security. Review changes through focused pull requests with appropriate tests and licensing checks. Record unresolved risks and skipped checks rather than treating them as passes.
 
-The current identified maintainer is Debmalya Ray. Additional maintainers and shared decision rights require genuine participation, consent and documented governance; no appointments are made by this roadmap.
 
-## Research priorities
+Completed milestones include reliability-aware fusion, participation-floor diagnostics, conditional stability auditing, automated testing, PyPI distribution, cross-platform reproducibility, and Digits and MFEAT benchmark experiments.
 
-Maintain Digits, MFEAT, FUNSD, SROIE2019 and SciFact evidence; evaluate further datasets such as RVL-CDIP only where resources and rights permit. Investigate dimension balancing, missing-view settings, reliability calibration and suitable baselines. Preserve positive, negative and inconclusive outcomes. Distinguish internal replay from independent reproduction.
 
-## Community and sustainability measures
 
-Track actual reviewed contributions, unresolved issues, independent evaluation reports and documented maintainer participation. Review progress quarterly. Downloads and stars measure visibility, not scientific adoption. No funding, staffing or response-time guarantees are implied.
+\## Development priorities
 
-Maintain citation metadata, archival links, executable tutorials and accessible documentation. Consider JOSS resubmission only after applicable eligibility requirements are satisfied. Review NumFOCUS criteria and application availability before submitting any application.
 
-## Change control
 
-This documentation programme leaves the published PyPI 0.1.9 distribution, algorithms and historical numerical evidence unchanged. Any future software release requires separate review and authorization. See [research impact](RESEARCH_IMPACT.md), [ecosystem integration](ECOSYSTEM_INTEGRATION.md) and [NumFOCUS readiness](NUMFOCUS_READINESS.md).
+\### 1. Documentation and maintainability
+
+
+
+\- Improve API reference documentation and executable tutorials.
+
+\- Document mathematical assumptions and numerical limitations.
+
+\- Verify software citation and archival metadata.
+
+\- Establish clear maintenance and contribution procedures.
+
+
+
+\### 2. Applied research validation
+
+
+
+\- Evaluate aligned document representations using FUNSD.
+
+\- Investigate scalability using RVL-CDIP, subject to data availability.
+
+\- Study dimension balancing, missing-view configurations and reliability-score calibration.
+
+\- Compare reliability-aware fusion against appropriate baselines.
+
+\- Document positive, negative and inconclusive findings.
+
+
+
+\### 3. Research adoption and community engagement
+
+
+
+\- Encourage researchers to evaluate BARG-CC in relevant research workflows.
+
+\- Record genuine bug reports, usability feedback and feature requests.
+
+\- Improve the implementation in response to observed research requirements.
+
+\- Maintain reproducible examples and research evidence.
+
+
+
+\### 4. Software verification
+
+
+
+\- Expand tests where new functionality or discovered limitations justify them.
+
+\- Review AI-assisted implementation and documentation.
+
+\- Validate numerical assumptions and dependency compatibility.
+
+\- Publish meaningful versioned releases with documented changes.
+
+
+
+\### 5. Research dissemination
+
+
+
+\- Document research applications enabled by BARG-CC.
+
+\- Maintain accessible software citations and archival releases.
+
+\- Update the JOSS manuscript using verified research evidence.
+
+
+
+\## Development principles
+
+
+
+Development milestones are driven by genuine scientific and software engineering requirements. Planned experiments are not represented as completed results. Contributions, issues, releases and commit histories must accurately reflect actual work.
+
+
+
+JOSS resubmission will be considered only after the applicable editorial eligibility requirements have been satisfied.
+
