@@ -139,6 +139,12 @@ See [Research Impact and Scientific Validation](RESEARCH_IMPACT.md)
 for experimental evidence, reproducibility information,
 scientific limitations and research applications.
 
+## Project policies
+
+- [Governance](GOVERNANCE.md), [maintainer duties](MAINTAINERS.md) and [continuity plan](CONTINUITY.md)
+- [Roadmap](ROADMAP.md), [contribution guide](CONTRIBUTING.md) and [DCO sign-off](DCO.md)
+- [Security requirements](docs/security-requirements.md), [reporting procedure](SECURITY.md) and [accessibility](ACCESSIBILITY.md)
+
 ## Author and Maintainer
 
 Debmalya Ray

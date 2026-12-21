@@ -30,6 +30,16 @@ Verify the installed version using Python.
     from importlib.metadata import version
     print(version("bargcc"))
 
+## Quick start
+
+After installation, run this command in a terminal. No dataset is needed.
+
+    bargcc certify --rho 0.1 --views 3
+
+The JSON result includes a `kappa_limit` of about 0.752. This is the upper limit for the specified participation floor and number of available views. It is not a clustering accuracy score.
+
+Read the [security requirements and limits](security-requirements.md) before processing data from other sources.
+
 ## Research Capabilities
 
 - Reliability-aware multi-view clustering
