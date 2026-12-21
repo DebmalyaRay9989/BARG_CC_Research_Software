@@ -1,0 +1,32 @@
+# NumFOCUS affiliation readiness V1.0
+
+Baseline: 2026-12-21. This is an internal readiness assessment, not affiliation, endorsement or an application. NumFOCUS currently suspends new applications. Official criteria: https://numfocus.org/projects-overview
+
+## Evidence and gaps
+
+| Criterion | Evidence on main | Assessment |
+|---|---|---|
+| Scientific purpose | [README](README.md), [research impact](RESEARCH_IMPACT.md) | Documented; external impact not established |
+| Ecosystem interoperability | [Package metadata](pyproject.toml): NumPy and scikit-learn; optional PyTorch; README links Jupyter examples | Documented integration; independent workflow evaluation pending |
+| Public source and open license | Public repository, [MIT license](LICENSE) | Present; separate research artifact rights not assessed here |
+| Contributor orientation | [Contributing](CONTRIBUTING.md) | Present; expand newcomer guidance |
+| Public participation | [Issues](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/issues) | Documented channel; activity and discussion settings not audited |
+| Active contributor community | [Adoption register](community_adoption_v2/ADOPTION_EVIDENCE.csv) contains header only | Not established by this audit; contributor history requires separate verification |
+| Distributed leadership | README identifies one maintainer; root governance and maintainers files absent | Not demonstrated; recruit genuine cross-institutional leadership before application |
+| Inclusive community | [Code of Conduct](CODE_OF_CONDUCT.md) | Present; private reporting route, accountable contact, conflict handling and response process need confirmation |
+| Sustainability | [Roadmap](ROADMAP.md) | Present but references v0.1.3; refresh for v0.1.9 |
+
+Governance and roadmap are useful readiness evidence; NumFOCUS explicitly lists formal governance and roadmap as additional fiscal sponsorship requirements. Distributed decision-making applies to openness generally.
+
+## Action plan (proposed)
+
+- Days 1–15: confirm reporting contact and alternate reviewer; coordinate governance documentation with existing OpenSSF work; update contributor onboarding and roadmap.
+- Days 16–30: invite real contributions through scoped documentation, reproducibility and usability tasks; record actual outcomes.
+- Days 31–60: seek independent evaluations through existing [evaluation protocol](community_adoption_v2/EXTERNAL_EVALUATION_PROTOCOL.md); preserve negative and inconclusive findings.
+- Days 61–90: evaluate sustained contributors for genuine shared leadership, with consent and transparent decision rights; review application eligibility again.
+
+No target is a claimed achievement. Do not count bots, author-side tests, downloads or stars as independent adoption. Follow the [community evidence policy](community_adoption_v2/COMMUNITY_EVIDENCE_POLICY.md).
+
+## Change control
+
+This programme does not modify scientific algorithms, numerical results, package metadata or the published PyPI 0.1.9 distribution. Do not use NumFOCUS branding or claim affiliation before acceptance. Review all proposed governance changes with maintainers before adoption.
