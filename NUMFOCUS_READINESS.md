@@ -38,3 +38,9 @@ This programme does not modify scientific algorithms, numerical results, package
 - [Sustainability roadmap](ROADMAP.md) now covers twelve months from the v0.1.9 baseline.
 
 These are proposed branch changes pending review. The baseline table above describes the original main-branch audit. No new tests or independent evaluations were executed. Governance, reporting contacts, external contributors and distributed leadership remain outstanding.
+
+## Step 7 — governance coordination (2026-12-21)
+
+[OpenSSF PR #43](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/pull/43) is open and proposes the canonical governance, maintainer register, contribution rules, DCO, security policy, continuity plan and dated roadmap. These are not yet adopted on main. PR #44 deliberately restores the original ROADMAP.md to avoid competing changes; the Step 6 roadmap proposal is superseded by the canonical PR #43 roadmap plus the complementary community milestones in [COMMUNITY_GROWTH.md](COMMUNITY_GROWTH.md).
+
+PR #44 improves [conduct reporting and enforcement](CODE_OF_CONDUCT.md) and adds contributor onboarding, mentorship and a pathway toward genuine distributed leadership. No alternate conduct contact, deputy, independent adoption or cross-institutional leadership is confirmed. Review PR #43 first, then reconcile and validate PR #44 against main before merging. No change to existing maintainer authority is made here.
