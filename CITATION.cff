@@ -9,6 +9,8 @@ authors:
     given-names: Debmalya
 
 version: "0.1.9"
+doi: "10.5281/zenodo.25296508"
+date-released: 2026-12-16
 license: MIT
 
 repository-code: "https://github.com/DebmalyaRay9989/BARG_CC_Research_Software"

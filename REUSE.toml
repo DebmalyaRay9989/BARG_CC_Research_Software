@@ -124,7 +124,7 @@ SPDX-FileCopyrightText = "2026 Debmalya Ray"
 SPDX-License-Identifier = "MIT"
 
 [[annotations]]
-path = "CITATION.cff"
+path = ["CITATION.cff", "codemeta.json"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Debmalya Ray"
 SPDX-License-Identifier = "MIT"

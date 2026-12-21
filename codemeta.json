@@ -1,0 +1,36 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "BARG-CC: Python Software for Reliability-Aware Multi-View Clustering and Numerically Verified Conditional Stability Audits",
+  "version": "0.1.9",
+  "identifier": "https://doi.org/10.5281/zenodo.25296508",
+  "datePublished": "2026-12-16",
+  "codeRepository": "https://github.com/DebmalyaRay9989/BARG_CC_Research_Software",
+  "url": "https://debmalyaray9989.github.io/BARG_CC_Research_Software/",
+  "downloadUrl": "https://pypi.org/project/bargcc/0.1.9/",
+  "description": "BARG-CC is an open-source Python research software package for reliability-aware multi-view clustering, availability-masked reliability gating, dimension-balanced feature fusion and numerically verified conditional stability certification. The software incorporates conservative perturbation bounds, exact rational arithmetic, optimized dyadic-integer certification, hybrid interval filtering and exact arithmetic fallback. It includes command-line interfaces, a PyTorch neural reference implementation, automated regression tests and reproducible computational experiments. Certification remains conditional on fixed embeddings, availability masks, centroids and valid displacement bounds.",
+  "programmingLanguage": "Python",
+  "license": "https://spdx.org/licenses/MIT",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Debmalya",
+      "familyName": "Ray"
+    }
+  ],
+  "keywords": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Multi-View Clustering",
+    "Reliability-Aware Learning",
+    "Conditional Stability Certification",
+    "Exact Arithmetic",
+    "Interval Arithmetic",
+    "Numerical Verification",
+    "Uncertainty Quantification",
+    "Scientific Computing",
+    "Reproducible Research",
+    "Research Software",
+    "Python"
+  ]
+}
