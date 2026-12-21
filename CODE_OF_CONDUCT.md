@@ -1,52 +1,28 @@
-﻿# BARG-CC Code of Conduct
+<!-- SPDX-License-Identifier: MIT -->
+# BARG-CC Code of Conduct
 
-## Our Commitment
+## Commitment and scope
 
-We are committed to providing a respectful, inclusive,
-professional and collaborative environment for everyone
-participating in the BARG-CC research software project.
+We welcome participants regardless of background, identity, disability, experience or institutional affiliation. This policy applies to repositories, issues, pull requests, discussions and official project interactions.
 
-## Expected Behaviour
+## Expected behaviour
 
-- Treat contributors and users with respect.
-- Provide constructive and evidence-based feedback.
-- Respect different scientific perspectives.
-- Acknowledge individual contributions appropriately.
-- Maintain transparency in research and software development.
-- Respect privacy and intellectual property.
+Treat others respectfully, offer constructive evidence-based feedback, acknowledge contributions, respect privacy and intellectual property, and maintain scientific transparency. Disagreement about methods or negative evaluation results is welcome when expressed respectfully.
 
-## Unacceptable Behaviour
+Harassment, discrimination, threats, personal attacks, publication of private information without consent, deliberate scientific misrepresentation and disruptive abuse are unacceptable.
 
-- Harassment, discrimination or personal attacks.
-- Publishing private information without permission.
-- Deliberate misrepresentation of scientific results.
-- Fabrication of contributions or experimental evidence.
-- Disruptive or abusive behaviour.
+Contributors should maintain accurate records of procedures, limitations and results. AI-assisted contributions require human review and appropriate disclosure where applicable.
 
-## Research Integrity
+## Confidential reporting
 
-Contributors should maintain accurate records of software
-changes, experimental procedures, limitations and results.
+The identified maintainer is Debmalya Ray (@DebmalyaRay9989). If a verified private contact channel is available, use it. Otherwise request a private contact channel through a public issue containing only "Please provide a private conduct reporting channel." Do not include names of affected people, allegations or other sensitive details in public. Verify the recipient before sharing details. Security vulnerabilities follow the separate security reporting procedure when adopted; do not use vulnerability reporting for conduct complaints.
 
-AI-assisted contributions must be appropriately reviewed
-by humans and disclosed where applicable.
+A report may describe the behaviour, context, relevant evidence and immediate safety needs. Share only necessary information. The maintainer should acknowledge receipt as soon as practicable, restrict access to those necessary for handling the report, and avoid retaliation. No absolute confidentiality or response deadline is promised.
 
-## Reporting
+## Review and enforcement
 
-Concerns may be reported privately to the repository
-maintainer through an available private contact channel.
+Assess immediate safety, seek relevant information fairly, and document the rationale privately. Proportionate actions may include a private warning, content removal, temporary restriction or exclusion. Where safe and appropriate, notify affected parties of the outcome without disclosing unnecessary personal details. Retaliation is prohibited.
 
-Sensitive personal information must not be posted in
-public GitHub issues.
+A participant may request reconsideration privately with new evidence or procedural concerns. If the maintainer is implicated, an independent reviewer should handle the matter with the parties' consent. No independent reviewer or alternate confidential contact is currently confirmed; this is an unresolved governance gap, not a functioning escalation service. Do not require a complainant to disclose sensitive information to a person they consider unsafe.
 
-## Enforcement
-
-The maintainer may remove inappropriate content,
-restrict participation or take other proportionate
-actions to protect the project community.
-
-## Scope
-
-This Code of Conduct applies to project repositories,
-issues, pull requests, discussions and other official
-project-related interactions.
+Review this procedure when an alternate contact is appointed and at least annually. Publish only anonymized process improvements where safe.
