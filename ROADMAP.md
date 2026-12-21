@@ -1,96 +1,19 @@
-\# BARG-CC Research Software Development Roadmap
+# BARG-CC roadmap
 
+**Planning period: 21 December 2026 to 31 December 2027.** The published baseline is [BARG-CC 0.1.9](https://pypi.org/project/bargcc/0.1.9/). The lead maintainer reviews priorities quarterly. The milestones are intentions and depend on contributor capacity and access to suitable data.
 
+| Period | Intended work | Evidence of progress |
+| --- | --- | --- |
+| December 2026 to March 2027 | Review outstanding static analysis alerts by scope. Check release and contribution procedures. Reconcile documentation and archive citations. | Triage summaries, reviewed pull requests and corrected documentation. |
+| April to June 2027 | Expand boundary and input tests, improve CLI localization and check documentation accessibility. Invite independent researchers to evaluate the fixed-center examples. | Test cases, accessibility findings and reproducible evaluation instructions. |
+| July to September 2027 | Compare storage, runtime and certificate coverage on permitted workloads. Study missing views and score calibration under explicit assumptions. | Versioned protocols, limits, and positive, negative or inconclusive results. |
+| October to December 2027 | Review dependency support and documentation, recruit a deputy, rehearse the continuity plan if qualified access is available and assess release readiness. | Updated support guidance, a handover status report and a recorded release decision. |
 
-\## Current release: v0.1.3
+## Outside this planning period's scope
 
+- No replacement of published 0.1.9 files, moving its tag or rewriting archived evidence.
+- No redistribution of restricted datasets or private documents.
+- No hosted account service, automated high-stakes decision service or guaranteed production support.
+- No claim that fixed-center certificates establish semantic correctness, robustness after refitting, or general retrieval accuracy.
 
-
-Completed milestones include reliability-aware fusion, participation-floor diagnostics, conditional stability auditing, automated testing, PyPI distribution, cross-platform reproducibility, and Digits and MFEAT benchmark experiments.
-
-
-
-\## Development priorities
-
-
-
-\### 1. Documentation and maintainability
-
-
-
-\- Improve API reference documentation and executable tutorials.
-
-\- Document mathematical assumptions and numerical limitations.
-
-\- Verify software citation and archival metadata.
-
-\- Establish clear maintenance and contribution procedures.
-
-
-
-\### 2. Applied research validation
-
-
-
-\- Evaluate aligned document representations using FUNSD.
-
-\- Investigate scalability using RVL-CDIP, subject to data availability.
-
-\- Study dimension balancing, missing-view configurations and reliability-score calibration.
-
-\- Compare reliability-aware fusion against appropriate baselines.
-
-\- Document positive, negative and inconclusive findings.
-
-
-
-\### 3. Research adoption and community engagement
-
-
-
-\- Encourage researchers to evaluate BARG-CC in relevant research workflows.
-
-\- Record genuine bug reports, usability feedback and feature requests.
-
-\- Improve the implementation in response to observed research requirements.
-
-\- Maintain reproducible examples and research evidence.
-
-
-
-\### 4. Software verification
-
-
-
-\- Expand tests where new functionality or discovered limitations justify them.
-
-\- Review AI-assisted implementation and documentation.
-
-\- Validate numerical assumptions and dependency compatibility.
-
-\- Publish meaningful versioned releases with documented changes.
-
-
-
-\### 5. Research dissemination
-
-
-
-\- Document research applications enabled by BARG-CC.
-
-\- Maintain accessible software citations and archival releases.
-
-\- Update the JOSS manuscript using verified research evidence.
-
-
-
-\## Development principles
-
-
-
-Development milestones are driven by genuine scientific and software engineering requirements. Planned experiments are not represented as completed results. Contributions, issues, releases and commit histories must accurately reflect actual work.
-
-
-
-JOSS resubmission will be considered only after the applicable editorial eligibility requirements have been satisfied.
-
+Propose changes through [GitHub issues](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/issues). The [governance procedure](GOVERNANCE.md) defines how priorities change. The [previous roadmap](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/blob/2b5a0025cfae288db39140df4b91b09e0d210f6e/ROADMAP.md) remains available for historical context.
