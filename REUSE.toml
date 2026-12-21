@@ -920,3 +920,271 @@ path = "research-evidence/v0.1.9/sroie2019/SHA256SUMS.txt"
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 Debmalya Ray"
 SPDX-License-Identifier = "CC-BY-4.0"
+
+# NumFOCUS readiness: approved file-level metadata.
+# Original research evidence remains unchanged.
+# Historical parent_v36.zip is excluded pending rights review.
+
+[[annotations]]
+path = ".github/SECURITY_REVIEW.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/pull_request_template.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/scripts/security_review.py"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ".github/workflows/security-review.yml"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "ACCESSIBILITY.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "BRANCH_PROTECTION_VALIDATION.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "COMMUNITY_GROWTH.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "CONTINUITY.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "DCO.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "ECOSYSTEM_INTEGRATION.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "GOVERNANCE.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "MAINTAINERS.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "NUMFOCUS_AFFILIATION_DOSSIER.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "NUMFOCUS_READINESS.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "SECURITY.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "docs/numfocus/COMMUNITY_DEVELOPMENT_PLAN.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/numfocus/ELIGIBILITY_MATRIX.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/numfocus/GOVERNANCE_TRANSITION_PLAN.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/numfocus/INDEPENDENT_VALIDATION_PROTOCOL.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/numfocus/README.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/numfocus/SUSTAINABILITY_PLAN.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/security-requirements.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/.gitattributes"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/EVIDENCE_PROVENANCE.csv"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/LICENSING.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/LIMITATIONS.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/PORTABLE_EXECUTION.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/README.md"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/REPORTED_RESULTS.csv"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/SCRIPT_PROVENANCE.csv"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/SHA256SUMS.txt"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/scifact-open/per_fit.csv"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/scifact-open/prepare_scifact_open_50k.py"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/scifact-open/report.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/scifact-open/scifact_open_benchmark.py"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/scifact/per_fit.csv"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/scifact/repeatability_report.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/scifact/report.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/scifact/scifact_benchmark.py"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/software-quality/Coverage.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/software-quality/Step10C5_Report.json"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/sroie2019/Build_SROIE_Full_Replay.py"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/sroie2019/SROIE_Certification_Full_Replay.py"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "research-evidence/v0.1.9/large-dataset-reproducibility/sroie2019/SROIE_Optimized_Full_Replay.py"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Debmalya Ray and Prodipto Das"
+SPDX-License-Identifier = "MIT"
