@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   validate:
-    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    name: Release 0.1.9 / ${{ matrix.os }} / Python ${{ matrix.python }}
 
     runs-on: ${{ matrix.os }}
 
