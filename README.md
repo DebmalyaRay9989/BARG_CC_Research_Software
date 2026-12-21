@@ -5,6 +5,7 @@
 [![Weekly Downloads](https://img.shields.io/pypi/dw/bargcc)](https://pypistats.org/packages/bargcc)
 [![Daily Downloads](https://img.shields.io/pypi/dd/bargcc)](https://pypistats.org/packages/bargcc)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18434/badge)](https://www.bestpractices.dev/projects/18434)
 [![Public PyPI Validation](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/workflows/public-package.yml/badge.svg)](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/actions/workflows/public-package.yml)
 [![GitHub stars](https://img.shields.io/github/stars/DebmalyaRay9989/BARG_CC_Research_Software?style=social)](https://github.com/DebmalyaRay9989/BARG_CC_Research_Software/stargazers)
 
