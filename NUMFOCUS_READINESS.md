@@ -30,3 +30,11 @@ No target is a claimed achievement. Do not count bots, author-side tests, downlo
 ## Change control
 
 This programme does not modify scientific algorithms, numerical results, package metadata or the published PyPI 0.1.9 distribution. Do not use NumFOCUS branding or claim affiliation before acceptance. Review all proposed governance changes with maintainers before adoption.
+
+## Step 6 — documentation improvements (2026-12-21)
+
+- [Research impact](RESEARCH_IMPACT.md) now summarizes v0.1.9 evidence with historical metrics and limitations.
+- [Ecosystem integration](ECOSYSTEM_INTEGRATION.md) documents declared dependencies, existing example and evaluation contract.
+- [Sustainability roadmap](ROADMAP.md) now covers twelve months from the v0.1.9 baseline.
+
+These are proposed branch changes pending review. The baseline table above describes the original main-branch audit. No new tests or independent evaluations were executed. Governance, reporting contacts, external contributors and distributed leadership remain outstanding.
