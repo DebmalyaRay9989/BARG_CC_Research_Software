@@ -20,8 +20,7 @@ benchmark provenance and reproducibility.
 
 ## Redistribution
 
-The author, Debmalya Ray, confirms ownership or verified
-redistribution rights for all included materials.
+An earlier revision recorded an author declaration of ownership or verified redistribution rights. Subsequent review identified 20 Newsgroups-derived representations and unresolved upstream rights and privacy questions. That earlier declaration is not relied upon as current clearance.
 
 This confirmation is an author declaration. It does not
 constitute independent legal verification or establish
@@ -33,8 +32,7 @@ conditions remain in effect.
 ## Distribution policy
 
 The archive is excluded from the Python wheel and source
-distribution. It is retained in the research repository
-for historical benchmark reproducibility.
+distribution. The original is preserved privately with its fingerprint. The active tree no longer distributes it. Historical Git revisions and earlier release copies may still exist; this change does not erase them.
 
 The BARG-CC software is distributed under the MIT License.
 Separately identified research materials retain their
