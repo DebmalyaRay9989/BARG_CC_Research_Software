@@ -9,19 +9,29 @@ permissions:
 
 jobs:
   build:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref_type == 'tag' && startsWith(github.ref_name, 'v') && github.ref_protected
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout reviewed release
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          ref: refs/tags/v0.1.5
+          ref: ${{ github.sha }}
+          persist-credentials: false
 
       - name: Set up Python
         uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: '3.11'
+
+      - name: Check protected release tag against source version
+        run: |
+          python - <<'PY'
+          import os, pathlib, re, tomllib
+          version = tomllib.loads(pathlib.Path("pyproject.toml").read_text())["project"]["version"]
+          if not re.fullmatch(r"[0-9]+[.][0-9]+[.][0-9]+", version) or os.environ["GITHUB_REF_NAME"] != "v" + version:
+              raise SystemExit("Expected a stable vX.Y.Z tag matching pyproject.toml")
+          PY
 
       - name: Install dependencies
         run: |
@@ -30,7 +40,11 @@ jobs:
 
       - name: Verify version
         run: |
-          python -c "import bargcc; assert bargcc.__version__ == '0.1.5'"
+          python - <<'PY'
+          import bargcc, os
+          if "v" + bargcc.__version__ != os.environ["GITHUB_REF_NAME"]:
+              raise SystemExit("Installed version differs from tag")
+          PY
 
       - name: Execute regression tests
         run: python -m pytest -q
@@ -42,7 +56,15 @@ jobs:
         run: python -m build
 
       - name: Validate distributions
-        run: python -m twine check dist/*
+        run: |
+          python -m twine check dist/*
+          python - <<'PY'
+          import os, pathlib
+          v = os.environ["GITHUB_REF_NAME"][1:]
+          if {p.name for p in pathlib.Path("dist").iterdir()} != {f"bargcc-{v}.tar.gz", f"bargcc-{v}-py3-none-any.whl"}:
+              raise SystemExit("Unexpected distribution files")
+          PY
+          sha256sum dist/*
 
       - name: Upload build artifacts
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
@@ -71,3 +93,5 @@ jobs:
 
       - name: Publish to PyPI
         uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # release/v1
+        with:
+          attestations: true
