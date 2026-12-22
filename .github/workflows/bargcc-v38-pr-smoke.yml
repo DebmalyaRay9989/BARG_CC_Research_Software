@@ -1,0 +1,40 @@
+# SPDX-FileCopyrightText: 2026 Debmalya Ray
+# SPDX-License-Identifier: MIT
+name: BARG-CC V3.8 PR synthetic smoke
+"on":
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bargcc-v38-pr-smoke-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  scalability:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.11'
+      - name: Install pinned V3.7 dependencies
+        run: |
+          set -euo pipefail
+          ROOT="$RUNNER_TEMP/bargcc-v38"
+          mkdir -p "$ROOT"
+          python -m venv "$ROOT/venv"
+          "$ROOT/venv/bin/python" -m pip install --only-binary=gmpy2 -r benchmarks/v37-linux/requirements.txt 2>&1 | tee "$ROOT/install.log"
+          "$ROOT/venv/bin/python" -m pip check
+      - name: Synthetic smoke test and validation
+        run: |
+          set -euo pipefail
+          ROOT="$RUNNER_TEMP/bargcc-v38"
+          "$ROOT/venv/bin/python" -u benchmarks/v38-linux/Benchmark_BARG_CC_V38.py --smoke --output "$ROOT/smoke" 2>&1 | tee "$ROOT/smoke.log"
+          "$ROOT/venv/bin/python" benchmarks/v38-linux/Validate_BARG_CC_V38.py "$ROOT/smoke" --smoke 2>&1 | tee "$ROOT/smoke_validation.log"
