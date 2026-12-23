@@ -77,7 +77,7 @@ def certify_center_uncertainty(embeddings, centroids, error_bounds,
         ds = [_sq(z,cj) for cj in centers]
         y = min(range(len(c)), key=ds.__getitem__)
         labels[i] = y
-        def pair(j):
+        def pair(j, y=y, ds=ds, eps=eps):
             if delta[y] == 0 and delta[j] == 0:
                 g = ds[j]-ds[y]
                 return g > 0 and g*g > 4*eps*eps*_sq(centers[y],centers[j])
