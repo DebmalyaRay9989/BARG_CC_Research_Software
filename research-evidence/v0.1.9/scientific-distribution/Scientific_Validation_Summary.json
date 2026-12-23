@@ -1,0 +1,32 @@
+{
+    "project": "BARG-CC",
+    "package": "bargcc",
+    "version": "0.1.9",
+    "scientific_modules_preserved": 18,
+    "original_test_files_preserved": 18,
+    "unique_passing_tests": 485,
+    "core_passing_tests": 463,
+    "additional_passing_tests": 22,
+    "additional_neural_tests": 13,
+    "additional_faiss_tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "environment": {
+        "python": "3.10.22",
+        "numpy": "2.2.6",
+        "scipy": "1.15.2",
+        "scikit-learn": "1.7.2",
+        "torch": "2.10.0",
+        "faiss": "1.14.3"
+    },
+    "source_archive_sha256": "4f192a230afe9e8f626e7a5eb4ac24be84b621d43b8f8e9bb2b17f15b2cfb3b5",
+    "local_conda_binary_sha256": "519b3a72b0c098100850da06df1ca7504876574eec7917d11fe36af1728b0896",
+    "validation_scope": "Author-side scientific distribution regression",
+    "external_replication": false,
+    "conda_forge_publication_verified": false,
+    "software_license": "MIT",
+    "documentation_license": "CC-BY-4.0",
+    "documentation_license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "private_originals_redistributed": false
+}
